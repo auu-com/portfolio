@@ -820,7 +820,7 @@ function loadPoses(){
  Promise.allSettled(['jump','resist','carry','walk','sit','sleep'].filter(pose=>!art[pose]).map(async pose=>{
   const img=new Image();
   img.alt='';img.hidden=true;img.draggable=false;img.dataset.art=pose;
-  img.src='assets/auu-'+pose+'.webp';
+  img.src='assets/auu-'+pose+'.webp'+(pose==='jump'?'?v=2':'');
   await img.decode();return [pose,img];
  })).then(images=>{
   for(const result of images){
@@ -877,7 +877,7 @@ function showPose(dt){
  }
  let height=unit,width=unit*971/1619,down=height*.014;
  if(pose==='jump'){
-  height=unit*.89;width=height*460/767;down=height*.18;
+  height=unit*.82;width=height*art.jump.naturalWidth/art.jump.naturalHeight;down=height*.027;
  }else if(pose==='resist'){
   height=width=unit*.73;down=height*.026;
  }else if(pose==='carry'){
@@ -942,7 +942,7 @@ function updateAction(dt){
  a.time+=dt;
  if(a.kind==='jump'){
   const t=Math.min(1,a.time/.62);
-  a.lift=4*t*(1-t)*Math.min(unit*.32,ground-unit*.74-66);
+  a.lift=4*t*(1-t)*Math.min(unit*.32,ground-unit*.8-74);
   if(t===1)settle(a.x,true);
  }else if(a.kind==='resist'){
   // Keep feet planted through the initial tug, even on a fast swipe.
