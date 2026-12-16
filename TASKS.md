@@ -11,13 +11,12 @@
 |---|---|---|---|---|---|
 | T-023 | ท่ากระโดดชูกำปั้นสองข้างและยกเข่าคู่ | Codex | 2026-12-16 | [PR #7](https://github.com/sirapong-dotcom/portfolio/pull/7) |
 | T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | 2026-12-16 | [PR #6](https://github.com/sirapong-dotcom/portfolio/pull/6) |
-| – | (ว่าง) | | | | |
+| T-001 | ใส่รูปโปรไฟล์จริงแทน placeholder (ตัดคนข้างหลังออก พื้นขาว) | Claude | `task/T-001-profile-photo` | 2026-12-16 22:58 | `#about`, `assets/` |
 
 ## Backlog
 
 | ID | งาน | แตะ section/ไฟล์ | ต้องรอข้อมูลจากเจ้าของ? |
 |---|---|---|---|
-| T-001 | ใส่รูปโปรไฟล์จริงแทน placeholder | `#about`, `assets/` | ใช่ (รูป) |
 | T-002 | เชื่อมปุ่ม Download resume กับไฟล์ PDF จริง | `#hero`, `assets/` | ใช่ (resume PDF) |
 | T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | `#work` (`PJ.seo`) | ใช่ (ตัวเลข) |
 | T-004 | ใส่ผลลัพธ์จริงของ Social Media Traffic Growth | `#work` (`PJ.social`) | ใช่ (ตัวเลข) |
