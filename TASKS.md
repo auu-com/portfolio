@@ -37,7 +37,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-031 | โลโก้ Le Méridien ไฟล์จริง | Claude | 2026-12-16 | PR (pending) |
+| T-031 | โลโก้ Le Méridien ไฟล์จริง | Claude | 2026-12-16 | [PR #17](https://github.com/sirapong-dotcom/portfolio/pull/17) |
 | T-030 | Brands เลื่อนแนวนอน + Le Méridien + พื้นพิกเซลสีตามโลโก้ | Claude | 2026-12-16 | [PR #16](https://github.com/sirapong-dotcom/portfolio/pull/16) |
 | T-029 | คืนพื้นหลังพิกเซลหลังรูป About | Claude | 2026-12-16 | [PR #15](https://github.com/sirapong-dotcom/portfolio/pull/15) |
 | T-028 | คืนดีไซน์เดิมของ Story และ About เปลี่ยนแค่ข้อความ/รูป | Claude | 2026-12-16 | [PR #14](https://github.com/sirapong-dotcom/portfolio/pull/14) |
