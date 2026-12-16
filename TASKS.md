@@ -27,6 +27,7 @@
 | T-010 | ใส่ใบรับรอง | `#education` (`CERT`) | ใช่ |
 | T-011 | ยืนยันปีที่เรียน (resume 2021–25 vs LinkedIn 2022–25) | `#education` | ใช่ |
 | T-012 | ตัวอย่างงานจริงในแต่ละขั้นของ workflow | `#process` (`PR`) | ใช่ |
+| T-014 | Deploy เว็บ (ทำเมื่อเจ้าของสั่งเท่านั้น ห้ามทำ repo เป็น public เอง) | repo settings | ใช่ |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
@@ -41,5 +42,5 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-014 | ตั้งค่า deploy ด้วย GitHub Pages (`.nojekyll` + README) | Claude | 2026-12-16 | เจ้าของต้องเปิด Pages ใน Settings |
+| T-016 | ไฟล์คำสั่งสำหรับ AI ทุกเจ้า (Gemini/Copilot/Cursor) | Claude | 2026-12-16 | – |
 | T-000 | ตั้ง repo + README/TASKS/CHANGELOG สำหรับ agent | Claude | 2026-12-16 | initial commit |

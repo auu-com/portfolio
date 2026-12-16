@@ -10,11 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
-## 2026-12-16 · T-014 · ตั้งค่า deploy ด้วย GitHub Pages
+## 2026-12-16 · T-016 · ให้ AI ทุกเจ้าทำงานบน repo นี้ได้
 - ผู้ทำ: Claude
-- Section ที่แตะ: `README.md`, `TASKS.md`, `.nojekyll`
-- เปลี่ยน: เพิ่ม `.nojekyll`, ระบุใน README ว่า repo นี้คือแหล่งหลักของเว็บ + วิธี deploy และ URL เว็บจริง
-- หมายเหตุ: เปิด Pages ต้องทำใน Settings ของ repo โดยเจ้าของ (repo ต้องเป็น Public ถ้าใช้ GitHub Free)
+- Section ที่แตะ: `README.md`, `TASKS.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.cursorrules`
+- เปลี่ยน: เพิ่มไฟล์คำสั่งของ Gemini/Copilot/Cursor ที่ชี้ไป `AGENTS.md`, ระบุว่า repo นี้คือแหล่งหลัก, ยกเลิกแผน GitHub Pages (ลบ `.nojekyll`)
+- หมายเหตุ: เจ้าของไม่ต้องการเปิดเว็บสาธารณะหรือทำ repo เป็น public
 
 ## 2026-12-16 · T-000 · ตั้ง GitHub repo
 - ผู้ทำ: Claude

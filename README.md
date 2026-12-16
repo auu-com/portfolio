@@ -14,8 +14,8 @@
 |---|---|
 | เวอร์ชันล่าสุด | v9 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (รูปโปรไฟล์, ผลลัพธ์ case study, ผลงาน playground) |
-| เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root) |
-| แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** แก้ที่นี่แล้ว push เข้า `main` = เว็บอัปเดต ไม่ต้องแก้ที่อื่น |
+| พรีวิว | เปิด `index.html` ในเบราว์เซอร์ได้เลย (repo เป็น private และยังไม่ deploy) |
+| แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
 | งานที่ค้าง | ดู `TASKS.md` |
 
 ## Tech stack
@@ -112,13 +112,15 @@ python3 -m http.server 8000   # แล้วเปิด http://localhost:8000
 ```
 
 ต้องต่ออินเทอร์เน็ตเพื่อโหลด Three.js และฟอนต์จาก CDN
-### Deploy (GitHub Pages)
+### Deploy
 
-- เว็บ deploy อัตโนมัติจาก branch `main` โฟลเดอร์ root ทุกครั้งที่ push (รอ 1–2 นาที)
-- URL: https://sirapong-dotcom.github.io/portfolio/
-- มีไฟล์ `.nojekyll` เพื่อให้ GitHub เสิร์ฟไฟล์ตรงๆ ไม่ผ่าน Jekyll
-- ใช้ path แบบ relative เสมอ (`assets/...` ไม่ใช่ `/assets/...`) เพราะเว็บอยู่ใต้ `/portfolio/`
-- งานที่ยังไม่พร้อมขึ้นเว็บจริง ให้ทำใน branch `task/...` อย่าเพิ่ง merge เข้า `main`
+ยังไม่ deploy และ**ห้ามเปิด GitHub Pages หรือเปลี่ยน repo เป็น public** จนกว่าเจ้าของจะสั่ง
+
+### ไฟล์คำสั่งสำหรับ AI แต่ละเจ้า
+
+ทุกไฟล์ชี้มาที่ `AGENTS.md` + README นี้ เพื่อให้ทุกเจ้าใช้กติกาเดียวกัน:
+`AGENTS.md` (Codex/ChatGPT, Cursor และเครื่องมือส่วนใหญ่) · `CLAUDE.md` (Claude Code) · `GEMINI.md` (Gemini CLI) · `.github/copilot-instructions.md` (GitHub Copilot) · `.cursorrules` (Cursor รุ่นเก่า)
+ถ้าแก้กติกา ให้แก้ที่ README/`AGENTS.md` ที่เดียว
 
 ---
 
