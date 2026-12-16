@@ -42,6 +42,7 @@
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
 | T-013 | WebP + lazy-load และตรวจ Lighthouse Performance (มัธยฐานมือถือ 88 / เดสก์ท็อป 99) | Codex | 2026-12-16 | [PR #1](https://github.com/sirapong-dotcom/portfolio/pull/1) |
+| T-017 | กฎ: PR ค้างให้รีวิวแล้ว merge ได้เลย | Claude | 2026-12-16 | README ข้อ 0 |
 | T-014 | เปิดเว็บจริงด้วย GitHub Pages | Claude + เจ้าของ | 2026-12-16 | https://sirapong-dotcom.github.io/portfolio/ |
 | T-016 | ไฟล์คำสั่งสำหรับ AI ทุกเจ้า (Gemini/Copilot/Cursor) | Claude | 2026-12-16 | – |
 | T-000 | ตั้ง repo + README/TASKS/CHANGELOG สำหรับ agent | Claude | 2026-12-16 | initial commit |
