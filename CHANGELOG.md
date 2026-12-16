@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-16 · T-032 · โลโก้ Le Méridien เป็น SVG ให้คม
+- ผู้ทำ: Claude
+- Section ที่แตะ: `assets/logo-lemeridien.svg` (ลบ `.webp`), `BR`
+- เปลี่ยน: ไฟล์โลโก้จากเจ้าของกว้างแค่ ~330px พอขยายบนจอ retina เลยเบลอ จึง trace เป็นเวกเตอร์ (potrace) สีขาว คมทุกขนาด
+
 ## 2026-12-16 · T-031 · โลโก้ Le Méridien ไฟล์จริง
 - ผู้ทำ: Claude
 - Section ที่แตะ: `assets/logo-lemeridien.webp`
