@@ -10,6 +10,14 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-16 · T-010 + T-011 · ใบรับรอง รางวัล และปีที่เรียน
+- ผู้ทำ: Claude (ตามคำขอเจ้าของ จากไฟล์ที่เจ้าของส่ง)
+- Section ที่แตะ: `#education` (markup, CSS `.awards/.aw/.certh/.ce`, ค่าคงที่ `AWARD`, `CTG`, `CERT`, key ใหม่ `ed_c`, `ed_a`, แก้ `ed_d` ทั้ง EN/TH), `README.md`, `docs/spec.md`, `TASKS.md`
+- เปลี่ยน: เพิ่มคอลัมน์ "Honours & awards" (เกียรตินิยมอันดับสอง 2568, รางวัลเรียนดีคณะบริหารธุรกิจ ปีการศึกษา 2566 และ 2567) และตาราง "Certificates & courses" 7 ใบ: Marriotternship ฝ่ายขายและการตลาด Le Méridien เชียงราย (เม.ย.–พ.ค. 2567), CMU MOOC 4 วิชา (Data Analyzing, Data Management, Excel Dashboard, Charts and Advanced Report in Excel · ส.ค. 2568), ภาษาจีนกลางเพื่อการท่องเที่ยวและบริการ 30 ชม. (กรมพัฒนาฝีมือแรงงาน · พ.ค. 2568), CMU-eGrad CEFR A2 (ก.ย. 2567)
+- ปีที่เรียนยืนยันแล้วเป็น 2021–2025 (ตาม resume และรหัสนักศึกษารุ่น 64)
+- ตัดซ้ำ: ไฟล์ PDF/PNG ของใบเดียวกัน และหน้าไทย/อังกฤษของ CMU MOOC นับเป็นใบเดียว
+- ไม่ได้ใส่: transcript, ใบรายงานตัวคาดว่าจะจบ, หนังสือรับรองคุณวุฒิ (ใช้แค่ข้อมูลเกียรตินิยม), ใบรับรอง Thailand Marketing Day on Tour 2024 (เจ้าของเคยสั่งเอา TMD 2024 ออก) และไม่แสดงรหัสนักศึกษา คะแนนสอบ หรือเกรดรายปี
+
 ## 2026-12-16 · T-001 · รูปโปรไฟล์จริงในส่วน About
 - ผู้ทำ: Claude (ตามคำขอเจ้าของ)
 - Section ที่แตะ: `#about` (markup + CSS `.photo img`), `assets/profile.webp`, `README.md`, `docs/spec.md`, `TASKS.md`
