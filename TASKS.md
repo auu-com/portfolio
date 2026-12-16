@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-020 | ท่าเดิน นั่ง นอนบนชื่อ SIRAPONG | Codex | `task/T-020-pixel-poses` | 2026-12-16 21:32 | `#hero` ใน index.html, assets/auu-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -41,6 +41,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-020 | ตัวละครเดิน นั่ง และนอนบนชื่อ SIRAPONG | Codex | 2026-12-16 | [PR #4](https://github.com/sirapong-dotcom/portfolio/pull/4) |
 | T-019 | ตัวละครพิกเซลถือบัตร auu. บนหน้าแรก | Codex | 2026-12-16 | [PR #3](https://github.com/sirapong-dotcom/portfolio/pull/3) |
 | T-018 | สารบัญด้านข้าง กดข้ามไปแต่ละส่วนได้ | Claude | 2026-12-16 | [PR #2](https://github.com/sirapong-dotcom/portfolio/pull/2) |
 | T-013 | WebP + lazy-load และตรวจ Lighthouse Performance (มัธยฐานมือถือ 88 / เดสก์ท็อป 99) | Codex | 2026-12-16 | [PR #1](https://github.com/sirapong-dotcom/portfolio/pull/1) |
