@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-018 | แท็บสารบัญด้านข้าง: แสดงทุก section และกดข้ามไปได้ | Claude | `task/T-018-side-toc` | 2026-12-16 21:20 | `index.html` (nav/TOC ใหม่, `T`, CSS), `README.md`, `docs/spec.md` |
 
 ## Backlog
 
