@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-032 | ตัวละครจิ๋วเดินตามหัวข้อในสารบัญ | Codex | `task/T-032-toc-walker` | 2026-12-17 00:28 | `#toc` ใน index.html, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
