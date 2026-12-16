@@ -951,11 +951,11 @@ function updateAction(dt){
   a.angle=-a.direction*tension*(3+Math.sin(a.time*40)*1.5);
   if(a.time>=.19&&a.distance>=a.limit){
    a.kind='carry';a.time=0;a.lift=unit*.07;
-  }else if(!grip&&a.time>=.15)settle(a.origin);
+  }else if(!grip&&a.distance<a.limit&&a.time>=.15)settle(a.origin);
  }else if(a.kind==='carry'){
   const target=clamp(a.px-unit*.055,minX,maxX);
   const height=clamp(ground-a.py-unit*.63,unit*.14,ground-unit*.8-60);
-  const follow=1-Math.exp(-dt*20);
+  const follow=1-Math.exp(-dt*(grip?20:36));
   a.x+=(target-a.x)*follow;
   a.lift+=(height-a.lift)*follow;
   const swing=clamp((target-a.x)/unit*55,-22,22)+Math.sin(a.time*6)*3;
