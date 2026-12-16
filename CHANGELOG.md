@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-16 · T-014 · เปิดเว็บจริงด้วย GitHub Pages
+- ผู้ทำ: Claude
+- Section ที่แตะ: `README.md`, `TASKS.md`, `.nojekyll`
+- เปลี่ยน: เจ้าของตัดสินใจเปิดเว็บผ่าน GitHub Pages และทำ repo เป็น public, เพิ่ม `.nojekyll`, README มี URL และกติกา deploy
+- หมายเหตุ: การเปลี่ยน visibility และเปิด Pages ทำใน Settings โดยเจ้าของ
+
 ## 2026-12-16 · T-016 · ให้ AI ทุกเจ้าทำงานบน repo นี้ได้
 - ผู้ทำ: Claude
 - Section ที่แตะ: `README.md`, `TASKS.md`, `GEMINI.md`, `.github/copilot-instructions.md`, `.cursorrules`

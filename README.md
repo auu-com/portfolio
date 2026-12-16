@@ -14,7 +14,7 @@
 |---|---|
 | เวอร์ชันล่าสุด | v9 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (รูปโปรไฟล์, ผลลัพธ์ case study, ผลงาน playground) |
-| พรีวิว | เปิด `index.html` ในเบราว์เซอร์ได้เลย (repo เป็น private และยังไม่ deploy) |
+| เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
 | งานที่ค้าง | ดู `TASKS.md` |
 
@@ -114,7 +114,12 @@ python3 -m http.server 8000   # แล้วเปิด http://localhost:8000
 ต้องต่ออินเทอร์เน็ตเพื่อโหลด Three.js และฟอนต์จาก CDN
 ### Deploy
 
-ยังไม่ deploy และ**ห้ามเปิด GitHub Pages หรือเปลี่ยน repo เป็น public** จนกว่าเจ้าของจะสั่ง
+- เว็บ deploy อัตโนมัติด้วย GitHub Pages จาก branch `main` โฟลเดอร์ root ทุกครั้งที่ push (รอ 1–2 นาที)
+- URL: https://sirapong-dotcom.github.io/portfolio/
+- repo เป็น **public**: ห้าม commit ข้อมูลลับ, เบอร์โทร, ไฟล์ส่วนตัว หรือ API key
+- `.nojekyll` ทำให้ GitHub เสิร์ฟไฟล์ตรงๆ ไม่ผ่าน Jekyll
+- ใช้ path แบบ relative เสมอ (`assets/...` ไม่ใช่ `/assets/...`) เพราะเว็บอยู่ใต้ `/portfolio/`
+- งานที่ยังไม่พร้อมขึ้นเว็บจริง ให้ทำใน branch `task/...` อย่าเพิ่ง merge เข้า `main`
 
 ### ไฟล์คำสั่งสำหรับ AI แต่ละเจ้า
 
