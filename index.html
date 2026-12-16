@@ -63,11 +63,11 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 #hero{position:relative;min-height:max(660px,100svh);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
 #gl{position:absolute;inset:0;width:100%;height:100%;display:block}
 .pixel-stage{position:relative;z-index:1;flex:1 0 212px;margin:94px 0 0;pointer-events:none}
-#pixelMe{position:absolute;bottom:0;left:0;border:0;padding:0;background:none;cursor:pointer;pointer-events:auto;touch-action:manipulation;transform-origin:50% 100%;translate:-50% 0}
+#pixelMe{position:absolute;bottom:0;left:0;border:0;padding:0;background:none;cursor:grab;pointer-events:auto;touch-action:none;user-select:none;-webkit-touch-callout:none;transform-origin:50% 100%;translate:-50% 0}
 #pixelMe img{display:block;width:100%;height:100%;pointer-events:none;image-rendering:pixelated}
 #pixelMe img[hidden]{display:none}
-#pixelMe.greet img{animation:helloPixel .65s steps(10)}
-@keyframes helloPixel{0%,100%{transform:translateY(0)}32%{transform:translateY(-6%)}62%{transform:translateY(0)}80%{transform:translateY(-2%)}}
+#pixelMe:active{cursor:grabbing}
+#pixelMe[data-pose="carry"]{transform-origin:62% 18%}
 #pixelMe[data-pose="walk"]{overflow:hidden}
 #pixelMe img[data-art="walk"]{position:absolute;width:auto;top:0;left:50%}
 #pixelMe[data-pose="sleep"]::after,#pixelMe[data-pose="sleep"]::before{content:"z";position:absolute;bottom:74%;left:14%;color:var(--acc);font:bold clamp(14px,1.6vw,24px) monospace;animation:nap 2s steps(10) infinite}
@@ -288,8 +288,8 @@ html[lang=th] .chs h3{line-height:1.3;font-size:clamp(36px,5.4vw,80px)}html[lang
 .hhint{position:absolute;right:max(5vw,18px);top:96px;z-index:2;font-size:13px;color:#bdbdbd;display:flex;gap:8px;align-items:center}
 .hhint i{width:6px;height:6px;border-radius:50%;background:var(--acc);animation:hp 1.6s infinite}
 @keyframes hp{50%{transform:scale(1.8);opacity:.4}}
-#bub{top:var(--bubble-y);left:calc(50% + min(12vw,120px))}
-@media(max-width:620px){.pixel-stage{margin-top:140px;flex-basis:185px}#bub{top:-18px;left:50%;transform:translate(-50%,-100%);border-radius:16px}}
+#bub{top:var(--bubble-y);transform:translateY(-100%)}
+@media(max-width:620px){.pixel-stage{margin-top:140px;flex-basis:185px}#bub{top:-18px;border-radius:16px}}
 @media(max-width:820px){.chui{justify-content:flex-end;padding-bottom:11vh}.chs{max-width:100%;min-height:230px}.hhint{display:none}}
 /* tools */
 .tbox{position:relative;border:1px solid var(--line);border-radius:28px;background:var(--card);padding:clamp(18px,3vw,34px);overflow:hidden}
@@ -544,7 +544,7 @@ s3:'Brands & experience',br_t:'Who I have worked with.',emp:'Employment',
 s4:'Selected projects',pj_t:'Case studies.',all:'All',
 s5:'Creative playground',pg_t:'Things I made.',pg_hint:'Drag to spin. Click a piece to open it.',ph_works:'Sample tiles · add real works',
 s6:'Working process',pr_t:'How I work.',loop:'Repeat: insights from Optimize feed the next Discover',ex_step:'Example of real work for this step goes here.',
-s7:'Tools & technology',tl_t:'What I work with.',tl_h:'Move your cursor across the logos. Tap or click one to see its name.',tl_n:'tools',tl_g:'categories',st_lab:'How I think',toc_t:'Contents',toc_n:'sections',toc_h:'Intro',st_ch:'My approach',hello:'Say hello to Sirapong',h_hint:'Move your mouse, click the character',hi:"Hi, I'm Sirapong!",mani:'Good marketing starts with <b>understanding people,</b> then turns that understanding into ideas, content and <b>results you can measure.</b>',
+s7:'Tools & technology',tl_t:'What I work with.',tl_h:'Move your cursor across the logos. Tap or click one to see its name.',tl_n:'tools',tl_g:'categories',st_lab:'How I think',toc_t:'Contents',toc_n:'sections',toc_h:'Intro',st_ch:'My approach',hello:'Make Sirapong jump and say hello',h_hint:'Click to jump · Drag to pick me up',hi:"Hi, I'm Sirapong!",mani:'Good marketing starts with <b>understanding people,</b> then turns that understanding into ideas, content and <b>results you can measure.</b>',
 s8:'Education & certificates',ed_t:'Always learning.',ed_k:'Bachelor of Business Administration',ed_u:'Chiang Mai University',ed_d:'Major in Marketing, minor in Mass Communication. Graduated 2025.',
 s9:'Contact',ct_p:'Have a project in mind or an opportunity to discuss? I would love to hear from you.',c_mail:'Email',c_loc:'Based in',b_copy:'Copy',copied:'Copied.',copyFail:'Could not copy. Email: Sirapong.wutt@gmail.com',foot:'Mockup v6 · dashed items are placeholders',
 close:'Close',wait:'Awaiting details.'},
@@ -559,7 +559,7 @@ s3:'แบรนด์และประสบการณ์',br_t:'แบร�
 s4:'ผลงานเด่น',pj_t:'Case studies',all:'ทั้งหมด',
 s5:'Creative playground',pg_t:'งานสร้างสรรค์อื่นๆ',pg_hint:'ลากเพื่อหมุน กดที่ชิ้นงานเพื่อเปิดดู',ph_works:'ตัวอย่าง · ใส่ผลงานจริง',
 s6:'กระบวนการทำงาน',pr_t:'ผมทำงานอย่างไร',loop:'วนซ้ำ: สิ่งที่ได้จากการปรับปรุง กลับไปเป็นจุดเริ่มของรอบถัดไป',ex_step:'ใส่ตัวอย่างงานจริงของขั้นตอนนี้',
-s7:'เครื่องมือ',tl_t:'เครื่องมือที่ใช้ได้',tl_h:'ลองเลื่อนเมาส์ผ่านโลโก้ แตะหรือคลิกเพื่อดูชื่อเครื่องมือ',tl_n:'เครื่องมือ',tl_g:'หมวด',st_lab:'วิธีคิดของผม',toc_t:'สารบัญ',toc_n:'ส่วน',toc_h:'หน้าแรก',st_ch:'แนวทางการทำงาน',hello:'ทักทายตัวละคร',h_hint:'ขยับเมาส์ แล้วลองคลิกที่ตัวละคร',hi:'สวัสดีครับ!',mani:'การตลาดที่ดีเริ่มจาก<b>การเข้าใจคน</b> แล้วเปลี่ยนความเข้าใจนั้นเป็นไอเดีย คอนเทนต์ และ<b>ผลลัพธ์ที่วัดได้จริง</b>',
+s7:'เครื่องมือ',tl_t:'เครื่องมือที่ใช้ได้',tl_h:'ลองเลื่อนเมาส์ผ่านโลโก้ แตะหรือคลิกเพื่อดูชื่อเครื่องมือ',tl_n:'เครื่องมือ',tl_g:'หมวด',st_lab:'วิธีคิดของผม',toc_t:'สารบัญ',toc_n:'ส่วน',toc_h:'หน้าแรก',st_ch:'แนวทางการทำงาน',hello:'ให้ตัวละครกระโดดทักทาย',h_hint:'คลิกเพื่อกระโดด · ลากเพื่อหิ้วผม',hi:'สวัสดีครับ!',mani:'การตลาดที่ดีเริ่มจาก<b>การเข้าใจคน</b> แล้วเปลี่ยนความเข้าใจนั้นเป็นไอเดีย คอนเทนต์ และ<b>ผลลัพธ์ที่วัดได้จริง</b>',
 s8:'การศึกษาและใบรับรอง',ed_t:'เรียนรู้ไม่หยุด',ed_k:'บริหารธุรกิจบัณฑิต',ed_u:'มหาวิทยาลัยเชียงใหม่',ed_d:'สาขาการตลาด วิชาโทนิเทศศาสตร์ จบปี 2025',
 s9:'ติดต่อ',ct_p:'มีโปรเจกต์หรือโอกาสที่อยากคุยกัน ทักมาได้เลยครับ',c_mail:'อีเมล',c_loc:'ที่อยู่',b_copy:'คัดลอก',copied:'คัดลอกแล้ว',copyFail:'คัดลอกไม่ได้ อีเมลคือ Sirapong.wutt@gmail.com',foot:'ม็อคอัพ v6 · กรอบเส้นประคือข้อมูลที่รอใส่',
 close:'ปิด',wait:'รอรายละเอียด'}};
@@ -813,19 +813,22 @@ const baseline=document.createElement('i');
 baseline.style.display='inline-block';
 nameLine.append(baseline);
 const art={stand:badge},measure=document.createElement('canvas').getContext('2d');
-let sitHeight=0,ready=false,loading=false,route=[],step=0,elapsed=0,previous=0,unit=0,floor=0,at=0,pressed=false;
+let sitHeight=0,ready=false,loading=false,route=[],step=0,elapsed=0,previous=0,unit=0,floor=0,at=0;
 function loadPoses(){
  if(loading||calm||ready)return;
  loading=true;
- Promise.all(['walk','sit','sleep'].map(async pose=>{
+ Promise.allSettled(['jump','resist','carry','walk','sit','sleep'].filter(pose=>!art[pose]).map(async pose=>{
   const img=new Image();
   img.alt='';img.hidden=true;img.draggable=false;img.dataset.art=pose;
   img.src='assets/auu-'+pose+'.webp';
   await img.decode();return [pose,img];
  })).then(images=>{
-  for(const [pose,img] of images){art[pose]=img;me.append(img)}
-  ready=true;
- }).catch(()=>{loading=false});
+  for(const result of images){
+   if(result.status!=='fulfilled')continue;
+   const [pose,img]=result.value;art[pose]=img;me.append(img);
+  }
+  ready=!!(art.walk&&art.sit&&art.sleep);loading=false;
+ });
 }
 // The marker is on the type baseline. Measure the capitals after each font or layout change.
 function fitRoute(){
@@ -836,6 +839,9 @@ function fitRoute(){
  const center=i=>letters[i].offsetLeft+letters[i].offsetWidth/2+nameLine.offsetParent.offsetLeft;
  const middle=(center(0)+center(7))/2;
  unit=Math.min(stage.clientHeight+floor,innerWidth*.52,410);
+ ground=stage.getBoundingClientRect().bottom-hero.getBoundingClientRect().top+floor;
+ minX=Math.max(unit*.4+4,center(0));maxX=Math.min(stage.clientWidth-unit*.4-4,center(7));
+ if(action)action.x=clamp(action.x,minX,maxX);
  sitHeight=Math.min(unit*.87,parseFloat(style.fontSize)*2.1);
  const left=Math.max(center(2),unit*.53+10),right=Math.min(center(6),stage.clientWidth-unit*.53-10);
  const walk=(from,to)=>['walk',from,to,Math.max(1,Math.abs(to-from)/(unit*.96))];
@@ -843,20 +849,40 @@ function fitRoute(){
  route=[rest('stand',middle,2.5),walk(middle,right),rest('sit',right,3.4),
   walk(right,left),rest('sleep',left,4.6),walk(left,middle),rest('stand',middle,1.6),
   walk(middle,left),rest('sit',left,3.4),walk(left,right),rest('sleep',right,4.6),walk(right,middle)];
+ if(joining){
+  const ratio=elapsed/joining[3],to=route[step][2];
+  joining=walk(clamp(joining[1],minX,maxX),to);elapsed=ratio*joining[3];
+ }
  stage.style.setProperty('--bubble-y',Math.max(0,stage.clientHeight+floor-unit*.74)+'px');
  showPose(0);
 }
 function showPose(dt){
  if(!route.length)return;
- if(ready&&!calm&&!pressed&&!bub.classList.contains('on')){
+ if(grip&&!grip.moved)return;
+ if(action&&!calm)updateAction(dt);
+ else if(ready&&!calm&&!bub.classList.contains('on')){
   elapsed+=dt;
-  if(elapsed>=route[step][3]){elapsed=0;step=(step+1)%route.length}
+  if(elapsed>=(joining||route[step])[3]){elapsed=0;joining=null;step=(step+1)%route.length}
  }
- const [pose,from,to,duration]=route[step];
- at=from+(to-from)*Math.min(1,elapsed/duration);
- if(pose==='stand'&&!calm)at+=tmx*10;
+ const [normal,from,to,duration]=joining||route[step];
+ let pose=normal,flip=to<from?-1:1,angle=0,lift=0;
+ if(action){
+  const a=action;at=a.x;lift=a.lift;angle=a.angle||0;
+  flip=a.kind==='resist'?a.direction:1;
+  pose=a.kind==='land'||a.bounced?'stand':a.kind==='fall'?'carry':a.kind;
+  if(!art[pose])pose='stand';
+ }else{
+  at=from+(to-from)*Math.min(1,elapsed/duration);
+  if(pose==='stand'&&!calm)at+=tmx*10;
+ }
  let height=unit,width=unit*971/1619,down=height*.014;
- if(pose==='walk'){
+ if(pose==='jump'){
+  height=unit*.89;width=height*460/767;down=height*.18;
+ }else if(pose==='resist'){
+  height=width=unit*.73;down=height*.026;
+ }else if(pose==='carry'){
+  height=unit*.8;width=height*410/684;down=height*.014;
+ }else if(pose==='walk'){
   // Four hip centres in the source strip, normalized to its height.
   const stride=Math.floor(elapsed*6.8)%4;
   height=unit*1.02;width=height*.575;down=(stride%2?.042:.044)*height;
@@ -873,29 +899,129 @@ function showPose(dt){
   me.dataset.pose=pose;
  }
  me.style.width=width+'px';me.style.height=height+'px';
- me.style.transform='translate('+Math.round(at)+'px,'+Math.round(floor+down)+'px) scaleX('+(to<from?-1:1)+')';
+ me.style.transform='translate('+Math.round(at)+'px,'+Math.round(floor+down-lift)+'px) rotate('+angle.toFixed(2)+'deg) scaleX('+flip+')';
+}
+// Pointer positions are relative to the stage. Lift is measured up from the capitals.
+let grip=null,action=null,joining=null,minX=0,maxX=0,ground=0,interacted=false;
+function hideHello(){
+ clearTimeout(bubT);bub.classList.remove('on');bub.textContent='';
+}
+function greet(){
+ clearTimeout(bubT);
+ bub.textContent=t('hi');bub.classList.add('on');
+ const width=bub.offsetWidth,space=unit*.23+18;
+ const x=innerWidth<=620?at-width/2:at+space+width<stage.clientWidth?at+space:at-space-width;
+ bub.style.left=clamp(x,10,stage.clientWidth-width-10)+'px';
+ bubT=setTimeout(hideHello,1500);
 }
 function resetPose(){
- step=0;elapsed=0;previous=0;pressed=false;showPose(0);
+ if(grip&&me.hasPointerCapture(grip.id))me.releasePointerCapture(grip.id);
+ grip=action=joining=null;step=0;elapsed=0;previous=0;hideHello();
+ showPose(0);
  if(!calm)loadPoses();
  else letters.forEach(letter=>letter.style.transform='');
 }
-function greet(){
- clearTimeout(bubT);resetPose();
- bub.textContent=t('hi');bub.classList.add('on');
- me.classList.remove('greet');
- if(!calm){void me.offsetWidth;me.classList.add('greet')}
- bubT=setTimeout(()=>{bub.classList.remove('on');bub.textContent='';me.classList.remove('greet')},2200);
+function jumpHere(){
+ if(grip)return;
+ interacted=true;hideHello();
+ if(calm){greet();return}
+ action={kind:'jump',time:0,x:at,lift:0};
+ if(!ready)loadPoses();
+ showPose(0);
 }
-me.addEventListener('pointerdown',()=>{pressed=true});
-for(const event of ['pointerup','pointercancel','blur'])window.addEventListener(event,()=>{pressed=false});
-me.addEventListener('click',greet);
+function settle(x,hello=false){
+ at=clamp(x,minX,maxX);
+ action={kind:'land',x:at,time:0,lift:0};
+ if(hello)greet();
+}
+function startFall(){
+ action.kind='fall';action.time=0;action.speed=0;action.bounced=false;
+}
+function updateAction(dt){
+ const a=action;
+ a.time+=dt;
+ if(a.kind==='jump'){
+  const t=Math.min(1,a.time/.62);
+  a.lift=4*t*(1-t)*Math.min(unit*.32,ground-unit*.74-66);
+  if(t===1)settle(a.x,true);
+ }else if(a.kind==='resist'){
+  // Keep feet planted through the initial tug, even on a fast swipe.
+  const tension=clamp(a.distance/a.limit);
+  a.x=clamp(a.origin+a.direction*unit*.045*tension,minX,maxX);
+  a.angle=-a.direction*tension*(3+Math.sin(a.time*40)*1.5);
+  if(a.time>=.19&&a.distance>=a.limit){
+   a.kind='carry';a.time=0;a.lift=unit*.07;
+  }else if(!grip&&a.time>=.15)settle(a.origin);
+ }else if(a.kind==='carry'){
+  const target=clamp(a.px-unit*.055,minX,maxX);
+  const height=clamp(ground-a.py-unit*.63,unit*.14,ground-unit*.8-60);
+  const follow=1-Math.exp(-dt*20);
+  a.x+=(target-a.x)*follow;
+  a.lift+=(height-a.lift)*follow;
+  const swing=clamp((target-a.x)/unit*55,-22,22)+Math.sin(a.time*6)*3;
+  a.angle+=(swing-a.angle)*(1-Math.exp(-dt*13));
+  if(!grip&&a.time>=.14)startFall();
+ }else if(a.kind==='fall'){
+  const gravity=unit*4.7;
+  a.lift-=a.speed*dt+.5*gravity*dt*dt;
+  a.speed+=gravity*dt;a.angle*=Math.exp(-dt*9);
+  if(a.lift<=0){
+   a.lift=0;
+   if(!a.bounced){a.speed=-a.speed*.28;a.bounced=true}
+   else settle(a.x);
+  }
+ }else if(a.kind==='land'&&a.time>.62&&!bub.classList.contains('on')&&ready){
+  // Walk from the actual landing spot to the next stop instead of teleporting.
+  step=a.x<route[0][1]?1:7;
+  const to=route[step][2];
+  joining=['walk',a.x,to,Math.max(.35,Math.abs(a.x-to)/(unit*.96))];
+  elapsed=0;action=null;
+ }
+}
+function pull(e){
+ if(!grip||grip.id!==e.pointerId)return;
+ const dx=e.clientX-grip.x,dy=e.clientY-grip.y,distance=Math.hypot(dx,dy);
+ if(!grip.moved&&distance<(e.pointerType==='touch'?9:6))return;
+ const box=hero.getBoundingClientRect();
+ if(!grip.moved){
+  grip.moved=true;
+  action={kind:'resist',time:0,x:grip.origin,origin:grip.origin,lift:0,angle:0,
+   limit:clamp(unit*.2,34,64),direction:1};
+ }
+ action.px=e.clientX-box.left;action.py=e.clientY-box.top;
+ action.distance=distance;
+ if(Math.abs(dx)>4)action.direction=Math.sign(dx);
+ if(calm){
+  at=clamp(grip.origin+dx,minX,maxX);
+  action={kind:'land',x:at,time:0,lift:0};showPose(0);
+ }
+}
+me.addEventListener('pointerdown',e=>{
+ if(!e.isPrimary||e.button!==0||grip)return;
+ interacted=true;hideHello();
+ me.setPointerCapture(e.pointerId);
+ grip={id:e.pointerId,x:e.clientX,y:e.clientY,origin:at,moved:false};
+ if(!ready&&!calm)loadPoses();
+});
+me.addEventListener('pointermove',pull);
+function letGo(e,cancel=false){
+ if(!grip||(e.pointerId!=null&&grip.id!==e.pointerId))return;
+ if(!cancel)pull(e);
+ const {id,moved}=grip;grip=null;
+ if(me.hasPointerCapture(id))me.releasePointerCapture(id);
+ if(!moved){if(!cancel)jumpHere();return}
+ if(action.kind==='carry'&&action.time>=.14)startFall();
+}
+me.addEventListener('pointerup',e=>letGo(e));
+for(const ev of ['lostpointercapture','pointercancel'])me.addEventListener(ev,e=>letGo(e,true));
+window.addEventListener('blur',e=>letGo(e,true));
+me.addEventListener('click',e=>{if(e.detail===0)jumpHere()});
 const layoutObserver=new ResizeObserver(fitRoute);
 layoutObserver.observe(stage);layoutObserver.observe(nameLine);
 document.fonts.ready.then(fitRoute);
 fitRoute();
 if(badge.complete)loadPoses();else badge.addEventListener('load',loadPoses,{once:true});
-setTimeout(()=>{if(!calm&&heroVis&&!bubT)greet()},850);
+setTimeout(()=>{if(!calm&&heroVis&&!interacted)greet()},850);
 function poseMe(tt){
  showPose(previous?Math.min(.08,Math.max(0,tt-previous)):0);
  previous=tt;
