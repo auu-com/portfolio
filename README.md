@@ -83,7 +83,7 @@
 | `CATS`, `WG`, `WORKS` | หมวดและ tile ของ Creative playground |
 | `PR`, `PRT` | ขั้นตอน workflow |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
-| `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร |
+| `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร; `CERT[].img` / `AWARD[i][2]` = รูปใน `assets/certs/` เปิดใน `dialog#certView` (รูปต้องปิดรหัสนักศึกษา/เกรดก่อน) |
 | `CHK`, `CHD`, `MOTTO` | 4 บทในส่วน Story |
 | `TOCS` | รายการสารบัญด้านข้าง: `[id ของ section, key ข้อความใน T]` |
 | ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `tocUpd()` (สารบัญ), `fitRoute()` (ตำแหน่งบนชื่อ), `showPose()` (ท่าและเฟรมเดิน), `poseMe()`, `jumpHere()`, `pull()`, `letGo()`, `updateAction()`, `greet()`, `frame()` (render loop) |
