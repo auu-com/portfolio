@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v9 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v10 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (รูปโปรไฟล์, ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -21,10 +21,10 @@
 ## Tech stack
 
 - **ไฟล์เดียว** `index.html` (HTML + CSS + JS แบบ vanilla ในไฟล์เดียว ไม่มี build step)
-- **Three.js r128** จาก CDN (`cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`) สำหรับตัวละคร 3D ใน Hero, อนุภาคในส่วน Story และวงแหวน 3D ใน Playground
+- **Three.js r128** จาก CDN (`cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`) โหลดด้วย `defer` สำหรับตัวละครใน Hero และอนุภาคใน Story ซึ่งเริ่มสร้างเมื่อเลื่อนเข้าใกล้ช่วง 4 บท วงแหวนใน Playground ใช้ CSS 3D
 - **Google Fonts**: Space Grotesk (หัวข้อ), Inter (เนื้อหา), IBM Plex Sans Thai (ภาษาไทย)
 - ไม่ใช้ GSAP/Lenis ในเวอร์ชันนี้ (แอนิเมชันเขียนเองด้วย `requestAnimationFrame` + IntersectionObserver)
-- แผนอนาคตในสเปก: ย้ายไป Next.js/Astro + GSAP, ข้อความ i18n เป็น JSON, deploy บน Vercel (ยังไม่ได้ทำ)
+- แผนอนาคตในสเปก: ย้ายไป Next.js/Astro + GSAP และแยกข้อความ i18n เป็น JSON (ยังไม่ได้ทำ)
 
 ## โครงสร้างไฟล์
 
@@ -32,10 +32,12 @@
 .
 ├── index.html        ← เว็บทั้งหมด (CSS อยู่ใน <style>, JS อยู่ใน <script> ท้ายไฟล์)
 ├── assets/
-│   ├── logo-trandar.png
-│   ├── logo-harmony.png
-│   ├── logo-allable.png
-│   └── rocket.jpg    ← รูปปก case study "Rocket to the Star 2026"
+│   ├── logo-trandar.webp
+│   ├── logo-harmony.webp
+│   ├── logo-allable.webp
+│   ├── rocket-thumb.webp  ← รูปย่อในรายการและภาพตัวอย่างเมื่อชี้เมาส์
+│   ├── rocket.webp        ← รูปปกเมื่อเปิด case study "Rocket to the Star 2026"
+│   └── logo-*.png, rocket.jpg  ← ไฟล์ต้นฉบับ เก็บไว้สำหรับแปลงรูปครั้งต่อไป
 ├── docs/
 │   └── spec.md       ← สเปก/พรอมต์เต็มของเว็บ (ภาษาไทย) — ต้องอัปเดตให้ตรงกับของจริงเสมอ
 ├── README.md         ← ไฟล์นี้: ภาพรวม + กติกา agent
@@ -68,7 +70,7 @@
 | `T` | ข้อความทั้งหมดของ UI แยก `en` / `th` — **แก้ข้อความต้องแก้ทั้งสองภาษา** |
 | `EX` | 6 ด้านความเชี่ยวชาญ + id ของ project ที่เกี่ยวข้อง |
 | `BR`, `TL` | การ์ดแบรนด์ และ timeline การทำงาน |
-| `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study, หัวข้อ 9 ส่วนของ panel |
+| `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study (`img` ปกเต็ม และ `thumb` รูปย่อ), หัวข้อ 9 ส่วนของ panel |
 | `CATS`, `WG`, `WORKS` | หมวดและ tile ของ Creative playground |
 | `PR`, `PRT` | ขั้นตอน workflow |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
@@ -126,6 +128,12 @@ python3 -m http.server 8000   # แล้วเปิด http://localhost:8000
 ทุกไฟล์ชี้มาที่ `AGENTS.md` + README นี้ เพื่อให้ทุกเจ้าใช้กติกาเดียวกัน:
 `AGENTS.md` (Codex/ChatGPT, Cursor และเครื่องมือส่วนใหญ่) · `CLAUDE.md` (Claude Code) · `GEMINI.md` (Gemini CLI) · `.github/copilot-instructions.md` (GitHub Copilot) · `.cursorrules` (Cursor รุ่นเก่า)
 ถ้าแก้กติกา ให้แก้ที่ README/`AGENTS.md` ที่เดียว
+
+### ตรวจประสิทธิภาพเมื่อเพิ่มรูป
+
+- ใช้ WebP สำหรับรูปที่แสดงบนเว็บ โลโก้และภาพย่อใช้ `loading="lazy"` กับ `decoding="async"` ระบุ `thumb` ใน `PJ` คู่กับ `img` เพื่อให้รูปเต็มโหลดเฉพาะตอนเปิดรายละเอียด หากมีแค่ `img` หน้าเว็บจะใช้ไฟล์เดียวทั้งสองขนาด
+- เปิดหน้าแรกที่ด้านบนใน Chrome โดยปิดแคช ตรวจแท็บ Network ว่ายังไม่มีคำขอรูปใน `assets/` แล้วเลื่อนถึง Brands และ Work เพื่อดูรูปย่อ ลองชี้เมาส์และเปิดโปรเจกต์เพื่อตรวจจังหวะโหลดปกเต็ม
+- รัน Lighthouse ผ่านเซิร์ฟเวอร์ HTTP ด้วยโหมด Mobile และ Desktop อย่างละ 3 รอบ ใช้ค่ามัธยฐาน Performance เทียบเป้าหมาย 85/100 และระบุสภาพแวดล้อมที่ใช้วัด
 
 ---
 

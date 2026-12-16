@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v6)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v10)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -51,7 +51,13 @@ Story (แถบมืด ต่อจาก marquee): ข้อความ man
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-Next.js หรือ Astro + Three.js + GSAP, ข้อความ en/th แยกไฟล์ JSON, รูป WebP + lazy-load, Lighthouse 85+, deploy บน Vercel
+v10 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+เริ่มฉาก Hero หลัง DOM พร้อม สร้างอนุภาค Story เมื่อใกล้ช่วง 4 บท 200px และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
+โลโก้ 3 แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
+Rocket ใช้ rocket-thumb.webp ในรายการและเมื่อชี้เมาส์ โหลด rocket.webp เมื่อเปิดรายละเอียดเท่านั้น
+เป้าหมาย Lighthouse Performance ≥ 85 ทั้ง Mobile และ Desktop
+เผยแพร่ผ่าน GitHub Pages จาก root ของ main ที่ https://sirapong-dotcom.github.io/portfolio/ ใช้ path รูปแบบ relative เช่น assets/rocket.webp
+แผนระยะยาวที่รอการตัดสินใจของเจ้าของคือ Next.js หรือ Astro + GSAP และแยกข้อความ en/th เป็น JSON
 ```
 
 ## ข้อมูลที่ยังต้องเตรียม
