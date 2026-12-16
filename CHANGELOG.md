@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-16 · T-026 · โลโก้ Magnific ของจริงใน Tools
+- ผู้ทำ: Claude
+- Section ที่แตะ: `#tools` (`LOGO["Magnific"]`)
+- เปลี่ยน: แทนโลโก้ Freepik ด้วยสัญลักษณ์ Magnific (วงกลมดำ ตัว M เจาะขาว) ตามไฟล์ที่เจ้าของส่งมา วาดเป็น path 24×24 แบบ evenodd สีแบรนด์ #000000
+- หมายเหตุ: ตัดคำว่า "Magnific" ใต้ตัว M ออกเพราะที่ 40px อ่านไม่ออก ชื่อยังแสดงใน tooltip และ aria-label
+
 ## 2026-12-16 · v16 · T-025 · ภาพ About บนพื้นหลังพิกเซลสีขาว
 - ผู้ทำ Codex
 - แก้ `#about` ใน `index.html` เพิ่ม `assets/about-sirapong.webp` ขนาด 97,172 ไบต์และอัปเดต `README.md`, `docs/spec.md`, `TASKS.md`
