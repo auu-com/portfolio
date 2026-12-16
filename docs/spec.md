@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v10)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v11)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -23,7 +23,7 @@ Personal branding: Think like a strategist. Create like a designer. Measure like
 - UX: ปุ่มทุกตัวสูง ≥ 44px, focus ring ชัด, ไอคอนเป็น SVG (ไม่ใช้ emoji), รองรับ prefers-reduced-motion, ไม่มี scroll แนวนอน
 
 == Sections ==
-Hero: ชื่อใหญ่เต็มจอ ตัวอักษรขยับหนีเมาส์, คำ Marketing หมุนเป็น Strategy/Creative/Technology, ตัวละครการ์ตูน 3D ของเจ้าของ (Three.js toon shading + เส้นขอบ; ผมทรง two-block สีน้ำตาลเข้ม หน้าม้าปัดข้าง ต่างหูห่วงเงิน ชุดครุยดำ hood สีเงินขอบม่วง เสื้อขาว เนคไทม่วง) หัวและตามองตามเมาส์ กะพริบตา คลิกแล้วโบกมือ กระโดด และมีบอลลูนคำพูด "Hi, I'm Sirapong!" (โบกเองครั้งแรกตอนโหลด) หมุนตัวเมื่อเลื่อนลง,
+Hero: ชื่อใหญ่เต็มจอ ตัวอักษรขยับหนีเมาส์, คำ Marketing หมุนเป็น Strategy/Creative/Technology, ตัวละครพิกเซลเต็มตัวของเจ้าของสวมแว่นกลม เสื้อเชิ้ตขาว กางเกงดำ ถือบัตร “auu.” อยู่เหนือชื่อ ขยับตามเมาส์และกระโดดทักทายพร้อมบอลลูนคำพูดตามภาษาเมื่อคลิก แตะ หรือกด Enter/Space ทักทายอัตโนมัติครั้งแรกเมื่อเปิดการเคลื่อนไหว โหมดลดการเคลื่อนไหวยังเปิดคำทักทายได้,
       ปุ่ม Explore my work และ Download resume, แถบ marquee สีส้มประโยค personal branding
 Story (แถบมืด ต่อจาก marquee): ข้อความ manifesto ตัวใหญ่ คำสว่างขึ้นทีละคำตามการเลื่อน (คำไฮไลต์เป็นสีส้ม) แล้วตามด้วยช่วงตรึงจอ 4 บท Think / Create / Measure / Grow (จาก motto) ตัวหนังสือเลื่อนขึ้นจากหน้ากาก มีตัวนับ 01/04 และแถบความคืบหน้า ฉากอนุภาค 3D แปลงร่างตามบท: ทรงกลม → เกลียวปม → กราฟแท่ง → เกลียวพุ่งขึ้น อนุภาคหลบเมาส์
 หัวข้อทุก section: คำค่อยๆ ลอยขึ้นทีละคำเมื่อเลื่อนมาถึง (ตัดคำไทยด้วย Intl.Segmenter)
@@ -51,8 +51,9 @@ Story (แถบมืด ต่อจาก marquee): ข้อความ man
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-v10 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+v11 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 เริ่มฉาก Hero หลัง DOM พร้อม สร้างอนุภาค Story เมื่อใกล้ช่วง 4 บท 200px และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
+ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL ใช้ Three.js สำหรับอนุภาคพื้นหลัง
 โลโก้ 3 แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
 Rocket ใช้ rocket-thumb.webp ในรายการและเมื่อชี้เมาส์ โหลด rocket.webp เมื่อเปิดรายละเอียดเท่านั้น
 เป้าหมาย Lighthouse Performance ≥ 85 ทั้ง Mobile และ Desktop

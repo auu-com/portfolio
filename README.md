@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v10 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v11 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (รูปโปรไฟล์, ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -21,7 +21,7 @@
 ## Tech stack
 
 - **ไฟล์เดียว** `index.html` (HTML + CSS + JS แบบ vanilla ในไฟล์เดียว ไม่มี build step)
-- **Three.js r128** จาก CDN (`cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`) โหลดด้วย `defer` สำหรับตัวละครใน Hero และอนุภาคใน Story ซึ่งเริ่มสร้างเมื่อเลื่อนเข้าใกล้ช่วง 4 บท วงแหวนใน Playground ใช้ CSS 3D
+- **Three.js r128** จาก CDN (`cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`) โหลดด้วย `defer` สำหรับอนุภาคใน Hero และอนุภาคใน Story ซึ่งเริ่มสร้างเมื่อเลื่อนเข้าใกล้ช่วง 4 บท วงแหวนใน Playground ใช้ CSS 3D
 - **Google Fonts**: Space Grotesk (หัวข้อ), Inter (เนื้อหา), IBM Plex Sans Thai (ภาษาไทย)
 - ไม่ใช้ GSAP/Lenis ในเวอร์ชันนี้ (แอนิเมชันเขียนเองด้วย `requestAnimationFrame` + IntersectionObserver)
 - แผนอนาคตในสเปก: ย้ายไป Next.js/Astro + GSAP และแยกข้อความ i18n เป็น JSON (ยังไม่ได้ทำ)
@@ -32,6 +32,7 @@
 .
 ├── index.html        ← เว็บทั้งหมด (CSS อยู่ใน <style>, JS อยู่ใน <script> ท้ายไฟล์)
 ├── assets/
+│   ├── sirapong-auu.webp  ← ตัวละครพิกเซลโปร่งใสบนหน้าแรก
 │   ├── logo-trandar.webp
 │   ├── logo-harmony.webp
 │   ├── logo-allable.webp
@@ -51,7 +52,7 @@
 
 | ลำดับ | `id` | พื้น | เนื้อหา |
 |---|---|---|---|
-| – | `#hero` | มืด | ชื่อใหญ่ตัวอักษรหนีเมาส์, คำหมุน Marketing/Strategy/Creative/Technology, ตัวละครการ์ตูน 3D ของเจ้าของ (มองตามเมาส์ กะพริบตา คลิกแล้วโบกมือ + บอลลูน "Hi, I'm Sirapong!"), marquee สีส้ม |
+| – | `#hero` | มืด | ชื่อใหญ่ตัวอักษรหนีเมาส์, คำหมุน Marketing/Strategy/Creative/Technology, ตัวละครพิกเซลถือบัตร auu. ขยับตามเมาส์ คลิก แตะ หรือใช้คีย์บอร์ดเพื่อทักทาย, marquee สีส้ม |
 | – | `#story` | มืด | manifesto คำสว่างทีละคำ + ช่วงตรึงจอ 4 บท Think / Create / Measure / Grow พร้อมอนุภาค 3D แปลงร่าง |
 | 01 | `#about` | สว่าง | รูปโปรไฟล์ (placeholder) + quote + 3 ย่อหน้า |
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
@@ -76,7 +77,7 @@
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
 | `CERT` | ใบรับรอง |
 | `CHK`, `CHD`, `MOTTO` | 4 บทในส่วน Story |
-| ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `poseMe()` (ท่าตัวละคร), `wave()`, `frame()` (render loop) |
+| ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `poseMe()` (ท่าตัวละคร), `greet()`, `frame()` (render loop) |
 
 ## Design system
 
@@ -132,7 +133,7 @@ python3 -m http.server 8000   # แล้วเปิด http://localhost:8000
 ### ตรวจประสิทธิภาพเมื่อเพิ่มรูป
 
 - ใช้ WebP สำหรับรูปที่แสดงบนเว็บ โลโก้และภาพย่อใช้ `loading="lazy"` กับ `decoding="async"` ระบุ `thumb` ใน `PJ` คู่กับ `img` เพื่อให้รูปเต็มโหลดเฉพาะตอนเปิดรายละเอียด หากมีแค่ `img` หน้าเว็บจะใช้ไฟล์เดียวทั้งสองขนาด
-- เปิดหน้าแรกที่ด้านบนใน Chrome โดยปิดแคช ตรวจแท็บ Network ว่ายังไม่มีคำขอรูปใน `assets/` แล้วเลื่อนถึง Brands และ Work เพื่อดูรูปย่อ ลองชี้เมาส์และเปิดโปรเจกต์เพื่อตรวจจังหวะโหลดปกเต็ม
+- เปิดหน้าแรกที่ด้านบนใน Chrome โดยปิดแคช ตรวจแท็บ Network ว่ารูปใน `assets/` ที่โหลดทันทีมีเพียง `sirapong-auu.webp` แล้วเลื่อนถึง Brands และ Work เพื่อดูรูปย่อ ลองชี้เมาส์และเปิดโปรเจกต์เพื่อตรวจจังหวะโหลดปกเต็ม
 - รัน Lighthouse ผ่านเซิร์ฟเวอร์ HTTP ด้วยโหมด Mobile และ Desktop อย่างละ 3 รอบ ใช้ค่ามัธยฐาน Performance เทียบเป้าหมาย 85/100 และระบุสภาพแวดล้อมที่ใช้วัด
 
 ---
