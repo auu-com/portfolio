@@ -9,12 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-010 | ใบรับรอง 7 ใบ + รางวัล 2 รายการใน Education | Claude | 2026-12-16 | [PR #9](https://github.com/sirapong-dotcom/portfolio/pull/9) |
-| T-011 | ยืนยันปีที่เรียน 2021–2025 | Claude | 2026-12-16 | [PR #9](https://github.com/sirapong-dotcom/portfolio/pull/9) |
-| T-001 | รูปโปรไฟล์จริงในส่วน About (พื้นขาว) | Claude | 2026-12-16 | [PR #8](https://github.com/sirapong-dotcom/portfolio/pull/8) |
-| T-023 | ท่ากระโดดชูกำปั้นสองข้างและยกเข่าคู่ | Codex | 2026-12-16 | [PR #7](https://github.com/sirapong-dotcom/portfolio/pull/7) |
-| T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | 2026-12-16 | [PR #6](https://github.com/sirapong-dotcom/portfolio/pull/6) |
-| – | (ว่าง) | | | | |
+| T-024 | กดดูรูปใบประกาศ/รางวัลได้ (lightbox) | Claude | task/T-024-cert-viewer | 2026-12-16 | `#education`, `assets/certs/` |
 
 ## Backlog
 
@@ -42,6 +37,11 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-010 | ใบรับรอง 7 ใบ + รางวัล 2 รายการใน Education | Claude | 2026-12-16 | [PR #9](https://github.com/sirapong-dotcom/portfolio/pull/9) |
+| T-011 | ยืนยันปีที่เรียน 2021–2025 | Claude | 2026-12-16 | [PR #9](https://github.com/sirapong-dotcom/portfolio/pull/9) |
+| T-001 | รูปโปรไฟล์จริงในส่วน About (พื้นขาว) | Claude | 2026-12-16 | [PR #8](https://github.com/sirapong-dotcom/portfolio/pull/8) |
+| T-023 | ท่ากระโดดชูกำปั้นสองข้างและยกเข่าคู่ | Codex | 2026-12-16 | [PR #7](https://github.com/sirapong-dotcom/portfolio/pull/7) |
+| T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | 2026-12-16 | [PR #6](https://github.com/sirapong-dotcom/portfolio/pull/6) |
 | T-021 | กระโดดที่เดิม ยื้อ หิ้ว และตกบนชื่อ | Codex | 2026-12-16 | [PR #5](https://github.com/sirapong-dotcom/portfolio/pull/5) |
 | T-020 | ตัวละครเดิน นั่ง และนอนบนชื่อ SIRAPONG | Codex | 2026-12-16 | [PR #4](https://github.com/sirapong-dotcom/portfolio/pull/4) |
 | T-019 | ตัวละครพิกเซลถือบัตร auu. บนหน้าแรก | Codex | 2026-12-16 | [PR #3](https://github.com/sirapong-dotcom/portfolio/pull/3) |
