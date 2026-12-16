@@ -41,7 +41,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-018 | สารบัญด้านข้าง กดข้ามไปแต่ละส่วนได้ | Claude | 2026-12-16 | PR T-018 |
+| T-018 | สารบัญด้านข้าง กดข้ามไปแต่ละส่วนได้ | Claude | 2026-12-16 | [PR #2](https://github.com/sirapong-dotcom/portfolio/pull/2) |
 | T-013 | WebP + lazy-load และตรวจ Lighthouse Performance (มัธยฐานมือถือ 88 / เดสก์ท็อป 99) | Codex | 2026-12-16 | [PR #1](https://github.com/sirapong-dotcom/portfolio/pull/1) |
 | T-017 | กฎ: PR ค้างให้รีวิวแล้ว merge ได้เลย | Claude | 2026-12-16 | README ข้อ 0 |
 | T-014 | เปิดเว็บจริงด้วย GitHub Pages | Claude + เจ้าของ | 2026-12-16 | https://sirapong-dotcom.github.io/portfolio/ |
