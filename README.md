@@ -63,7 +63,7 @@
 | – | `#story` | มืด | quote ของ Aidan Cramer (key `mani`, อังกฤษทั้งสองภาษา) คำสว่างทีละคำ "keep moving" เป็นสีส้ม + ช่วงตรึงจอ 4 บท Think / Create / Measure / Grow พร้อมอนุภาค 3D แปลงร่าง |
 | 01 | `#about` | สว่าง | ภาพชูสองนิ้วพื้นโปร่งใส (`assets/about-sirapong.webp`) บนพิกเซลสีขาวที่ตอบสนองต่อเมาส์และสัมผัส (`initAboutPixels`, canvas) + quote + 3 ย่อหน้า |
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
-| 03 | `#brands` | สว่าง | โลโก้จริง Trandar / Harmony Foundation / Allable + ประวัติการทำงาน |
+| 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
 | 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ |
 | 05 | `#playground` | มืด | วงแหวน 3D ลากหมุนได้ / สลับ Grid (ตอนนี้เป็น tile ตัวอย่าง) |
 | 06 | `#process` | สว่าง | workflow 7 ขั้น Discover → Optimize |
@@ -79,7 +79,7 @@
 |---|---|
 | `T` | ข้อความทั้งหมดของ UI แยก `en` / `th` — **แก้ข้อความต้องแก้ทั้งสองภาษา** |
 | `EX` | 6 ด้านความเชี่ยวชาญ + id ของ project ที่เกี่ยวข้อง |
-| `BR`, `TL` | การ์ดแบรนด์ และ timeline การทำงาน |
+| `BR`, `TL` | การ์ดแบรนด์ (`BR[i][6]` = สีพิกเซลหลังโลโก้) และ timeline การทำงาน |
 | `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study (`img` ปกเต็ม และ `thumb` รูปย่อ), หัวข้อ 9 ส่วนของ panel |
 | `CATS`, `WG`, `WORKS` | หมวดและ tile ของ Creative playground |
 | `PR`, `PRT` | ขั้นตอน workflow |
