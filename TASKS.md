@@ -12,7 +12,7 @@
 | T-001 | รูปโปรไฟล์จริงในส่วน About (พื้นขาว) | Claude | 2026-12-16 | [PR #8](https://github.com/sirapong-dotcom/portfolio/pull/8) |
 | T-023 | ท่ากระโดดชูกำปั้นสองข้างและยกเข่าคู่ | Codex | 2026-12-16 | [PR #7](https://github.com/sirapong-dotcom/portfolio/pull/7) |
 | T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | 2026-12-16 | [PR #6](https://github.com/sirapong-dotcom/portfolio/pull/6) |
-| – | (ว่าง) | | | | |
+| T-010 | ใส่ใบรับรองและรางวัลจากไฟล์ที่เจ้าของส่ง (ตัดซ้ำ) + ยืนยันปีที่เรียน (T-011) | Claude | `task/T-010-certificates` | 2026-12-16 23:10 | `#education` (`CERT`, `T`, CSS) |
 
 ## Backlog
 
@@ -26,8 +26,6 @@
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
 | T-008 | รูปปก case study ที่ยังไม่มี (ทุกโปรเจกต์ยกเว้น Rocket) | `#work`, `assets/` | ใช่ |
 | T-009 | ใส่ผลงานจริงใน Creative playground แทน tile ตัวอย่าง | `#playground` (`WORKS`), `assets/` | ใช่ |
-| T-010 | ใส่ใบรับรอง | `#education` (`CERT`) | ใช่ |
-| T-011 | ยืนยันปีที่เรียน (resume 2021–25 vs LinkedIn 2022–25) | `#education` | ใช่ |
 | T-012 | ตัวอย่างงานจริงในแต่ละขั้นของ workflow | `#process` (`PR`) | ใช่ |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
