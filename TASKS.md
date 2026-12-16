@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-018 | เปลี่ยนตัวละครหน้าแรกเป็นพิกเซล auu. | Codex | `task/T-018-pixel-hero` | 2026-12-16 21:10 | `#hero` ใน index.html, assets/sirapong-auu.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
