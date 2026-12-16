@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-030 | Brands เลื่อนแนวนอน + Le Méridien + พื้นพิกเซลสีตามโลโก้ | Claude | task/T-030-brands-scroll | 2026-12-16 | `#brands` (`BR`), `assets/` |
 
 ## Backlog
 
