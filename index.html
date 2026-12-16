@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sirapong portfolio</title>
-<meta name="claude:search" content="An interactive portfolio website for a digital marketing and creative strategist. A dark hero with a 3D cartoon character of the owner and a cursor-reactive name, then light editorial sections: tilting expertise cards with a cursor spotlight, brand logos, filterable case studies that open in a panel, a draggable 3D ring of creative work and a compact animated workflow map. White and black with an electric orange accent and an English/Thai toggle.">
+<meta name="claude:search" content="An interactive portfolio website for a digital marketing and creative strategist. A dark hero with a pixel art portrait of the owner and a cursor-reactive name, then light editorial sections: tilting expertise cards with a cursor spotlight, brand logos, filterable case studies that open in a panel, a draggable 3D ring of creative work and a compact animated workflow map. White and black with an electric orange accent and an English/Thai toggle.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23FF5C00'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,8 +62,13 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 /* hero */
 #hero{position:relative;min-height:max(660px,100svh);overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
 #gl{position:absolute;inset:0;width:100%;height:100%;display:block}
-.fallback{position:absolute;right:8%;top:20%;width:min(42vw,420px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#bbb 30%,var(--acc) 90%);display:none}
-.no-gl .fallback{display:block}
+.pixel-stage{position:relative;flex:1 0 212px;margin:88px 0 24px;display:grid;place-items:center;container-type:size}
+#pixelMe{position:relative;border:0;background:none;padding:0;height:min(100cqh,530px);aspect-ratio:0.38;cursor:pointer;touch-action:manipulation}
+#pixelMe::before{content:"";position:absolute;inset:97% 5% 0;background:var(--acc);clip-path:polygon(0 35%,12% 35%,12% 15%,28% 15%,28% 0,72% 0,72% 15%,88% 15%,88% 35%,100% 35%,100% 65%,88% 65%,88% 85%,72% 85%,72% 100%,28% 100%,28% 85%,12% 85%,12% 65%,0 65%)}
+#pixelMe img{position:absolute;top:0;left:50%;translate:-50% 0;height:100%;width:auto;pointer-events:none;image-rendering:pixelated}
+#pixelMe.greet img{animation:helloPixel .65s steps(10)}
+@keyframes helloPixel{0%,100%{transform:translateY(0)}32%{transform:translateY(-6%)}62%{transform:translateY(0)}80%{transform:translateY(-2%)}}
+.calm #pixelMe{transform:none!important}
 .hero-in{position:relative;padding:0 max(5vw,18px) clamp(36px,6vw,72px);max-width:1300px;width:100%;margin-inline:auto}
 #name{font-size:clamp(52px,15vw,226px);font-weight:700;letter-spacing:-.05em;line-height:.86;white-space:nowrap;user-select:none}
 #name span{display:inline-block;will-change:transform}
@@ -77,6 +82,11 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .hero-row .loc{display:block;color:#fff;margin-top:8px;font-size:15px}
 .hero-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end}
 #resNote{display:block;width:100%;min-height:20px;font-size:13px;color:#bdbdbd;text-align:right}
+@media(max-width:900px){
+ .hero-btns{width:100%;padding-right:98px;justify-content:flex-start}
+ .hero-btns .btn{max-width:100%;padding-inline:clamp(9px,20vw - 54px,24px)}
+ #resNote{text-align:left}
+}
 .marq{overflow:hidden;white-space:nowrap;padding-block:22px;background:var(--acc);color:#0a0a0a;font:600 clamp(22px,3.2vw,40px)/1 "Space Grotesk",sans-serif;letter-spacing:-.02em}
 .marq div{display:inline-block;will-change:transform}
 .marq i{font-style:normal;margin-inline:.5em}
@@ -274,7 +284,8 @@ html[lang=th] .chs h3{line-height:1.3;font-size:clamp(36px,5.4vw,80px)}html[lang
 .hhint{position:absolute;right:max(5vw,18px);top:96px;z-index:2;font-size:13px;color:#bdbdbd;display:flex;gap:8px;align-items:center}
 .hhint i{width:6px;height:6px;border-radius:50%;background:var(--acc);animation:hp 1.6s infinite}
 @keyframes hp{50%{transform:scale(1.8);opacity:.4}}
-.no-gl .hhint{display:none}
+#bub{top:25%;left:calc(50% + min(20cqh,106px) + 24px)}
+@media(max-width:620px){.pixel-stage{margin-top:140px}#bub{top:-22px;left:50%;transform:translate(-50%,-100%);border-radius:16px}}
 @media(max-width:820px){.chui{justify-content:flex-end;padding-bottom:11vh}.chs{max-width:100%;min-height:230px}.hhint{display:none}}
 /* tools */
 .tbox{position:relative;border:1px solid var(--line);border-radius:28px;background:var(--card);padding:clamp(18px,3vw,34px);overflow:hidden}
@@ -375,8 +386,10 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 
 <section id="hero" class="dark">
  <canvas id="gl" aria-hidden="true"></canvas>
- <div class="fallback"></div>
- <div class="bub" id="bub" aria-hidden="true"></div>
+ <div class="pixel-stage">
+  <button id="pixelMe" type="button" aria-label="Say hello to Sirapong"><img src="assets/sirapong-auu.webp" width="971" height="1619" fetchpriority="high" alt="" draggable="false"></button>
+  <div class="bub" id="bub" role="status"></div>
+ </div>
  <div class="hhint" aria-hidden="true"><i></i><span data-i="h_hint"></span></div>
  <div class="hero-in">
   <h1 id="name" aria-label="Sirapong.">SIRAPONG.</h1>
@@ -527,7 +540,7 @@ s3:'Brands & experience',br_t:'Who I have worked with.',emp:'Employment',
 s4:'Selected projects',pj_t:'Case studies.',all:'All',
 s5:'Creative playground',pg_t:'Things I made.',pg_hint:'Drag to spin. Click a piece to open it.',ph_works:'Sample tiles · add real works',
 s6:'Working process',pr_t:'How I work.',loop:'Repeat: insights from Optimize feed the next Discover',ex_step:'Example of real work for this step goes here.',
-s7:'Tools & technology',tl_t:'What I work with.',tl_h:'Move your cursor across the logos. Tap or click one to see its name.',tl_n:'tools',tl_g:'categories',st_lab:'How I think',toc_t:'Contents',toc_n:'sections',toc_h:'Intro',st_ch:'My approach',h_hint:'Move your mouse, click the character',hi:"Hi, I'm Sirapong!",mani:'Good marketing starts with <b>understanding people,</b> then turns that understanding into ideas, content and <b>results you can measure.</b>',
+s7:'Tools & technology',tl_t:'What I work with.',tl_h:'Move your cursor across the logos. Tap or click one to see its name.',tl_n:'tools',tl_g:'categories',st_lab:'How I think',toc_t:'Contents',toc_n:'sections',toc_h:'Intro',st_ch:'My approach',hello:'Say hello to Sirapong',h_hint:'Move your mouse, click the character',hi:"Hi, I'm Sirapong!",mani:'Good marketing starts with <b>understanding people,</b> then turns that understanding into ideas, content and <b>results you can measure.</b>',
 s8:'Education & certificates',ed_t:'Always learning.',ed_k:'Bachelor of Business Administration',ed_u:'Chiang Mai University',ed_d:'Major in Marketing, minor in Mass Communication. Graduated 2025.',
 s9:'Contact',ct_p:'Have a project in mind or an opportunity to discuss? I would love to hear from you.',c_mail:'Email',c_loc:'Based in',b_copy:'Copy',copied:'Copied.',copyFail:'Could not copy. Email: Sirapong.wutt@gmail.com',foot:'Mockup v6 · dashed items are placeholders',
 close:'Close',wait:'Awaiting details.'},
@@ -542,7 +555,7 @@ s3:'แบรนด์และประสบการณ์',br_t:'แบร�
 s4:'ผลงานเด่น',pj_t:'Case studies',all:'ทั้งหมด',
 s5:'Creative playground',pg_t:'งานสร้างสรรค์อื่นๆ',pg_hint:'ลากเพื่อหมุน กดที่ชิ้นงานเพื่อเปิดดู',ph_works:'ตัวอย่าง · ใส่ผลงานจริง',
 s6:'กระบวนการทำงาน',pr_t:'ผมทำงานอย่างไร',loop:'วนซ้ำ: สิ่งที่ได้จากการปรับปรุง กลับไปเป็นจุดเริ่มของรอบถัดไป',ex_step:'ใส่ตัวอย่างงานจริงของขั้นตอนนี้',
-s7:'เครื่องมือ',tl_t:'เครื่องมือที่ใช้ได้',tl_h:'ลองเลื่อนเมาส์ผ่านโลโก้ แตะหรือคลิกเพื่อดูชื่อเครื่องมือ',tl_n:'เครื่องมือ',tl_g:'หมวด',st_lab:'วิธีคิดของผม',toc_t:'สารบัญ',toc_n:'ส่วน',toc_h:'หน้าแรก',st_ch:'แนวทางการทำงาน',h_hint:'ขยับเมาส์ แล้วลองคลิกที่ตัวละคร',hi:'สวัสดีครับ!',mani:'การตลาดที่ดีเริ่มจาก<b>การเข้าใจคน</b> แล้วเปลี่ยนความเข้าใจนั้นเป็นไอเดีย คอนเทนต์ และ<b>ผลลัพธ์ที่วัดได้จริง</b>',
+s7:'เครื่องมือ',tl_t:'เครื่องมือที่ใช้ได้',tl_h:'ลองเลื่อนเมาส์ผ่านโลโก้ แตะหรือคลิกเพื่อดูชื่อเครื่องมือ',tl_n:'เครื่องมือ',tl_g:'หมวด',st_lab:'วิธีคิดของผม',toc_t:'สารบัญ',toc_n:'ส่วน',toc_h:'หน้าแรก',st_ch:'แนวทางการทำงาน',hello:'ทักทายตัวละคร',h_hint:'ขยับเมาส์ แล้วลองคลิกที่ตัวละคร',hi:'สวัสดีครับ!',mani:'การตลาดที่ดีเริ่มจาก<b>การเข้าใจคน</b> แล้วเปลี่ยนความเข้าใจนั้นเป็นไอเดีย คอนเทนต์ และ<b>ผลลัพธ์ที่วัดได้จริง</b>',
 s8:'การศึกษาและใบรับรอง',ed_t:'เรียนรู้ไม่หยุด',ed_k:'บริหารธุรกิจบัณฑิต',ed_u:'มหาวิทยาลัยเชียงใหม่',ed_d:'สาขาการตลาด วิชาโทนิเทศศาสตร์ จบปี 2025',
 s9:'ติดต่อ',ct_p:'มีโปรเจกต์หรือโอกาสที่อยากคุยกัน ทักมาได้เลยครับ',c_mail:'อีเมล',c_loc:'ที่อยู่',b_copy:'คัดลอก',copied:'คัดลอกแล้ว',copyFail:'คัดลอกไม่ได้ อีเมลคือ Sirapong.wutt@gmail.com',foot:'ม็อคอัพ v6 · กรอบเส้นประคือข้อมูลที่รอใส่',
 close:'ปิด',wait:'รอรายละเอียด'}};
@@ -674,6 +687,8 @@ const hObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en
 
 function render(){
  document.documentElement.lang=lang;
+ $('#pixelMe').setAttribute('aria-label',t('hello'));
+ if($('#bub').classList.contains('on'))$('#bub').textContent=t('hi');
  $$('[data-i]').forEach(e=>{e.innerHTML=t(e.dataset.i)});
  $$('h2.t').forEach(h=>{if(!/</.test(h.innerHTML)){h.innerHTML=words(h.innerHTML,'hw');h.querySelectorAll('.hw').forEach((w,i)=>w.style.setProperty('--d',i))}});
  $('#mtxt').innerHTML=words(t('mani'),'mw');
@@ -698,7 +713,7 @@ function render(){
  $('#motto').innerHTML=MOTTO.map(m=>`<p>${L(m[0],m[1])}</p>`).join('');
  $('#mq').innerHTML=(MOTTO.map(m=>m[0].replace(/<\/?b>/g,'')).join(' <i>✦</i> ')+' <i>✦</i> ').repeat(4);
  /* bind */
- $$('a,button').forEach(el=>hov(el,el.dataset.p!=null?'OPEN':''));
+ $$('a,button:not(#pixelMe)').forEach(el=>hov(el,el.dataset.p!=null?'OPEN':''));
  $$('.spot').forEach(spot);
  $$('#ex button').forEach(b=>{tilt(b,8);b.onclick=()=>{
   const open=b.getAttribute('aria-expanded')!=='true';$$('#ex button').forEach(x=>x.setAttribute('aria-expanded','false'));
@@ -786,66 +801,36 @@ function onScroll(){const d=scrollY-sy;vel+=d*.15;sy=scrollY;prog.style.transfor
  const y=nav.offsetHeight;let dark=false;$$('.dark').forEach(s=>{const r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>y)dark=true});nav.classList.toggle('solid',!dark);storyScroll();tocUpd()}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
 
-/* WebGL */
-const canvas=$('#gl');
-let gl=null;
-let scene,cam,me,head,eyes,armL,armR,pts3,pulse=0,tmx=0,tmy=0,heroVis=true,waveT=0,lastT=0,meBase=0,meS=1;
-const bub=$('#bub');let bubT=0;
-function wave(){if(!me)return;waveT=1.6;bub.textContent=t('hi');bub.classList.add('on');clearTimeout(bubT);bubT=setTimeout(()=>bub.classList.remove('on'),2000);if(calm)poseMe(2,0)}
-function poseMe(tt,dt){const sc=Math.min(scrollY/innerHeight,1.2);if(waveT>0)waveT=Math.max(0,waveT-dt);
- me.position.y=meBase+(calm?0:Math.sin(tt*1.6)*.05)+(waveT>0?Math.abs(Math.sin((1.6-waveT)*5.9))*.14*meS:0);me.rotation.y=sc*1.1+tmx*.18;me.scale.setScalar(meS*(1-sc*.12));
- head.rotation.y=tmx*.55;head.rotation.x=tmy*.32;head.rotation.z=-tmx*.06;
- const bl=!calm&&(tt%3.8)<.13?.12:1;eyes.forEach(e=>{e.position.x=e.userData.x+tmx*.045;e.position.y=.02-tmy*.035;e.scale.y=bl});
- armR.rotation.z=waveT>0?2.55+Math.sin(tt*15)*.35:armR.rotation.z+(.16-armR.rotation.z)*.15;armL.rotation.z=-.16-(calm?0:Math.sin(tt*1.6)*.04);
- if(bub.classList.contains('on')){const v=new THREE.Vector3();head.getWorldPosition(v);v.x+=.5*meS;v.y+=.45*meS;v.project(cam);const w=hero.clientWidth,h=hero.clientHeight,bw=bub.offsetWidth;bub.style.top=Math.max(96,(1-v.y)/2*h)+'px';bub.style.left=Math.min(w-bw-8,(v.x+1)/2*w)+'px'}
- pts3.rotation.y=tt*.03-tmx*.15;pts3.rotation.x=tmy*.1;gl.render(scene,cam)}
+/* Pixel character and background particles */
+const me=$('#pixelMe'),bub=$('#bub'),canvas=$('#gl');
+let gl=null,scene,cam,pts3,tmx=0,tmy=0,heroVis=true,bubT;
+function greet(){
+ clearTimeout(bubT);
+ bub.textContent=t('hi');bub.classList.add('on');
+ me.classList.remove('greet');
+ if(!calm){void me.offsetWidth;me.classList.add('greet')}
+ bubT=setTimeout(()=>{bub.classList.remove('on');bub.textContent='';me.classList.remove('greet')},2200);
+}
+me.addEventListener('click',greet);
+setTimeout(()=>{if(!calm&&heroVis&&!bubT)greet()},1300);
+function poseMe(tt){
+ me.style.transform=`translateX(${Math.round(tmx*22)}px) rotate(${tmx*3}deg)`;
+ if(!gl)return;
+ pts3.rotation.y=tt*.03-tmx*.15;pts3.rotation.x=tmy*.1;gl.render(scene,cam);
+}
 function initHero(){
- try{gl=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})}catch(e){hero.classList.add('no-gl');return}
+ try{gl=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})}catch(e){return}
  gl.setPixelRatio(Math.min(devicePixelRatio,2));scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.z=6;
- /* cartoon character (stylized self) */
- scene.add(new THREE.HemisphereLight(0xffffff,0x2a2a2a,.5));const dl=new THREE.DirectionalLight(0xffffff,.55);dl.position.set(2.5,3,4);scene.add(dl);const rim=new THREE.DirectionalLight(0xff5c00,.6);rim.position.set(-3,1.2,-4);scene.add(rim);
- const gm=new THREE.DataTexture(new Uint8Array([70,150,255]),3,1,THREE.LuminanceFormat);gm.minFilter=gm.magFilter=THREE.NearestFilter;gm.needsUpdate=true;
- const M=c=>new THREE.MeshToonMaterial({color:c,gradientMap:gm}),OL=new THREE.MeshBasicMaterial({color:0x050505,side:THREE.BackSide});
- const add=(par,geo,mt,x,y,z,ol=1.05)=>{const m=new THREE.Mesh(geo,mt);m.position.set(x,y,z);par.add(m);if(ol){const o=new THREE.Mesh(geo,OL);o.scale.setScalar(ol);m.add(o)}return m};
- const SK=M(0xf0c29e),HR=M(0x231812),HL=M(0x4b3121),UC=M(0x3a322d),SH=M(0x141416),SV=M(0xcfd2db),PU=M(0x7a3fe6),WT=M(0xf4f4f2),SL=M(0xdedede),BK=new THREE.MeshBasicMaterial({color:0x0a0a0a}),WH=new THREE.MeshBasicMaterial({color:0xffffff}),CK=new THREE.MeshBasicMaterial({color:0xff8f7f,transparent:true,opacity:.45});
- me=new THREE.Group();scene.add(me);
- const body=new THREE.Group();me.add(body);
- /* graduation gown */
- add(body,new THREE.CylinderGeometry(.44,.6,.95,40),SH,0,-.63,0);
- add(body,new THREE.SphereGeometry(.44,40,20,0,Math.PI*2,0,Math.PI/2),SH,0,-.16,0);
- add(body,new THREE.SphereGeometry(.6,40,20,0,Math.PI*2,Math.PI/2,Math.PI/2),SH,0,-1.1,0);
- add(body,new THREE.CylinderGeometry(.13,.15,.24,20),SK,0,.06,0,0);
- const hood=add(body,new THREE.TorusGeometry(.2,.075,12,36),SV,0,-.07,-.02,0);hood.rotation.x=Math.PI/2+.12;
- [-1,1].forEach(s=>{const sc=add(body,new THREE.BoxGeometry(.075,.11,.03),WT,s*.07,-.08,.19,0);sc.rotation.z=s*.5;sc.rotation.x=-.3});
- add(body,new THREE.BoxGeometry(.06,.2,.03),PU,0,-.25,.445,0).rotation.x=-.12;
- [-1,1].forEach(s=>{const g=new THREE.Group();g.position.set(s*.115,-.24,.452);g.rotation.set(-.14,s*.3,-s*.48);body.add(g);
-  add(g,new THREE.BoxGeometry(.13,.44,.025),PU,0,0,-.006,0);add(g,new THREE.BoxGeometry(.1,.43,.035),SV,0,0,.006,0)});
- const arm=s=>{const p=new THREE.Group();p.position.set(s*.44,-.24,0);body.add(p);add(p,new THREE.SphereGeometry(.13,20,12),SH,0,0,0,0);add(p,new THREE.CylinderGeometry(.12,.2,.6,20),SH,0,-.3,0);add(p,new THREE.CylinderGeometry(.09,.09,.06,16),WT,0,-.6,0,0);add(p,new THREE.SphereGeometry(.11,20,14),SK,0,-.68,0);p.rotation.z=s*.16;return p};
- armL=arm(-1);armR=arm(1);
- /* head */
- head=new THREE.Group();head.position.y=.66;me.add(head);
- add(head,new THREE.SphereGeometry(.62,48,32),SK,0,0,0).scale.set(.95,1,.95);
- [-1,1].forEach(s=>add(head,new THREE.SphereGeometry(.12,20,14),SK,s*.58,-.04,0));
- const ring=add(head,new THREE.TorusGeometry(.04,.011,8,20),SL,.66,-.14,.03,0);ring.rotation.y=Math.PI/2;
- /* two-block hair: short sides, full top, heavy side-swept fringe */
- const uc=add(head,new THREE.SphereGeometry(.625,40,24,Math.PI/2+1.1,Math.PI*2-2.2,0,Math.PI*.6),UC,0,.0,-.01,0);uc.rotation.x=-.2;uc.scale.set(.97,1,.97);
- const cap=add(head,new THREE.SphereGeometry(.7,48,24,0,Math.PI*2,0,Math.PI*.5),HR,0,.1,-.04);cap.rotation.x=-.22;cap.scale.set(1.02,.97,1.05);
- [[-.38,.34,.5,HR],[-.22,.36,.55,HL],[-.05,.35,.45,HR],[.12,.32,.35,HL],[.27,.28,.25,HR],[.4,.22,.15,HR]].forEach(([x,y,r,m])=>{const z=Math.sqrt(Math.max(0,.42-x*x-y*y))*.95;const f=add(head,new THREE.SphereGeometry(.2,20,14),m,x,y,z-.05,0);f.scale.set(1.15,.95,.55);f.rotation.z=-r});
- eyes=[-1,1].map(s=>{const g=new THREE.Group();g.position.set(s*.2,.0,0);g.userData.x=s*.2;head.add(g);const e=new THREE.Mesh(new THREE.SphereGeometry(.075,24,16),BK);e.scale.set(.95,1,.5);e.position.z=.535;g.add(e);const h=new THREE.Mesh(new THREE.SphereGeometry(.022,12,8),WH);h.position.set(.024,.03,.57);g.add(h);return g});
- const sm=add(head,new THREE.TorusGeometry(.085,.02,8,24,Math.PI),BK,.02,-.2,.54,0);sm.rotation.z=Math.PI+.15;
- [-1,1].forEach(s=>{const c=add(head,new THREE.CircleGeometry(.07,24),CK,s*.32,-.1,.48,0);c.rotation.y=s*.55});
- add(head,new THREE.SphereGeometry(.042,16,12),SK,0,-.08,.58,0);
  const N=600,pos=new Float32Array(N*3);for(let i=0;i<N;i++){const r=2.6+Math.random()*3,a=Math.random()*6.283,b=Math.acos(2*Math.random()-1);pos.set([r*Math.sin(b)*Math.cos(a),r*Math.sin(b)*Math.sin(a),r*Math.cos(b)-1],i*3)}
  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));
  pts3=new THREE.Points(g,new THREE.PointsMaterial({color:0xff5c00,size:.022,transparent:true,opacity:.6}));scene.add(pts3);
- const size=()=>{const w=hero.clientWidth,h=hero.clientHeight;gl.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();const wide=w>820;meS=wide?.8:.46;meBase=wide?.12:.78;me.position.set(wide?2.1:0,meBase,0);me.scale.setScalar(meS);if(calm)poseMe(2,0)};
+ const size=()=>{const w=hero.clientWidth,h=hero.clientHeight;gl.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();if(calm)poseMe(2)};
  const heroRO=new ResizeObserver(size);heroRO.observe(hero);size();
- hero.addEventListener('pointerdown',e=>{if(!e.target.closest('a,button'))wave()});setTimeout(()=>{if(!calm)wave()},1300);
 }
 const heroObs=new IntersectionObserver(es=>{heroVis=es[0].isIntersecting});heroObs.observe(hero);
 // Render the bilingual UI independently of the deferred Three.js download.
 document.addEventListener('DOMContentLoaded',()=>{
- if(!window.THREE){hero.classList.add('no-gl');return}
+ if(!window.THREE)return;
  requestAnimationFrame(initHero);
  new IntersectionObserver((entries,observer)=>{
   if(!entries[0].isIntersecting)return;
@@ -864,8 +849,7 @@ function frame(now){
  if(rects)rects.forEach((r,i)=>{const dx=r.left+r.width/2-mx,dy=r.top+r.height/2-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/260);letters[i].style.transform=`translate(${dx/d*f*18}px,${dy/d*f*18}px)`});
  if(!drag){ringV*=.95;ringA+=ringV+(Math.abs(ringV)<.05?.08:0)}
  $('#ring').style.transform=`rotateX(-6deg) rotateY(${ringA}deg)`;
- const dt=Math.min(.05,(now-(lastT||now))/1000);lastT=now;
- if(gl&&heroVis){tmx+=((mx/innerWidth-.5)*2-tmx)*.05;tmy+=((my/innerHeight-.5)*2-tmy)*.05;poseMe(tt,dt)}
+ if(heroVis){tmx+=((mx/innerWidth-.5)*2-tmx)*.05;tmy+=((my/innerHeight-.5)*2-tmy)*.05;poseMe(tt)}
  if(g2&&chapVis)drawStory(tt);
  if(!calm)requestAnimationFrame(frame);
 }
