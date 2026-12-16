@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-001 | รูปโปรไฟล์จริงในส่วน About (พื้นขาว) | Claude | 2026-12-16 | PR T-001 |
+| T-001 | รูปโปรไฟล์จริงในส่วน About (พื้นขาว) | Claude | 2026-12-16 | [PR #8](https://github.com/sirapong-dotcom/portfolio/pull/8) |
 | T-023 | ท่ากระโดดชูกำปั้นสองข้างและยกเข่าคู่ | Codex | 2026-12-16 | [PR #7](https://github.com/sirapong-dotcom/portfolio/pull/7) |
 | T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | 2026-12-16 | [PR #6](https://github.com/sirapong-dotcom/portfolio/pull/6) |
 | – | (ว่าง) | | | | |
