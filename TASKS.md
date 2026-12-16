@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-025 | โลโก้ Magnific ของจริงใน Tools | Claude | task/T-025-magnific-logo | 2026-12-16 | `#tools` (`LOGO`) |
 
 ## Backlog
 
