@@ -5,8 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sirapong portfolio</title>
 <meta name="claude:search" content="An interactive portfolio website for a digital marketing and creative strategist. A dark hero with a 3D cartoon character of the owner and a cursor-reactive name, then light editorial sections: tilting expertise cards with a cursor spotlight, brand logos, filterable case studies that open in a panel, a draggable 3D ring of creative work and a compact animated workflow map. White and black with an electric orange accent and an English/Thai toggle.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23FF5C00'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{color-scheme:light;--bg:#f6f6f4;--ink:#0a0a0a;--mute:#4a4a4a;--line:#dedede;--card:#ffffff;--acc:#ff5c00;--acct:#c24600;--dk:#0a0a0a;--dk2:#161616}
 *{box-sizing:border-box;min-width:0}
@@ -138,6 +140,7 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .pj button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:128px minmax(0,2.2fr) minmax(0,1.4fr) auto;gap:20px;align-items:center;padding:clamp(16px,2vw,24px) 4px;transition:padding .4s cubic-bezier(.2,.8,.2,1)}
 .pj button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .pj .th{width:128px;aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.pj img.th{object-fit:cover}
 .pj .th i{font:600 12px Inter,sans-serif;font-style:normal;color:#fff;border:1px dashed rgba(255,255,255,.7);padding:3px 8px;border-radius:99px}
 .pj h3{font-size:clamp(21px,2.8vw,36px);transition:color .2s}
 .pj .c{color:var(--mute);font-size:15px}
@@ -472,7 +475,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mT"><div class="sheet" id="sheet"></div></div>
 <div id="cur"></div><div id="dot"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
 const T={
@@ -515,9 +518,9 @@ const EX=[
  ['Data & Analytics','GA4, Google Search Console, Semrush, performance reports',['social','seo']],
  ['AI & Automation','Generative AI, prompt engineering, AI workflow, marketing automation',['ai']]];
 const BR=[
- ['TRANDAR ACOUSTICS','assets/logo-trandar.png','Construction materials & acoustic solutions','วัสดุก่อสร้างและโซลูชันด้านอะคูสติก',['B2B marketing strategy','Social media','Website, SEO & AEO','Product marketing','Performance analysis','Photo & video'],['#3a3a3a','#ff5c00']],
- ['HARMONY FOUNDATION','assets/logo-harmony.png','Architecture & business community','ชุมชนสถาปัตยกรรมและธุรกิจ',['Event marketing','Campaign communication','Creative direction','Social content','Event photography','LINE OA'],['#ffd000','#ff5c00']],
- ['ALLABLE','assets/logo-allable.png','Software & technology','ซอฟต์แวร์และเทคโนโลยี',['Digital content','Creative communication','Brand communication','Campaign design'],['#ff5c00','#e3261b']]];
+ ['TRANDAR ACOUSTICS','assets/logo-trandar.webp','Construction materials & acoustic solutions','วัสดุก่อสร้างและโซลูชันด้านอะคูสติก',['B2B marketing strategy','Social media','Website, SEO & AEO','Product marketing','Performance analysis','Photo & video'],['#3a3a3a','#ff5c00']],
+ ['HARMONY FOUNDATION','assets/logo-harmony.webp','Architecture & business community','ชุมชนสถาปัตยกรรมและธุรกิจ',['Event marketing','Campaign communication','Creative direction','Social content','Event photography','LINE OA'],['#ffd000','#ff5c00']],
+ ['ALLABLE','assets/logo-allable.webp','Software & technology','ซอฟต์แวร์และเทคโนโลยี',['Digital content','Creative communication','Brand communication','Campaign design'],['#ff5c00','#e3261b']]];
 const TL=[['Oct 2025 – now','ต.ค. 2568 – ปัจจุบัน','Trandar Acoustics','Online Marketing Specialist'],['Oct 2025 – now','ต.ค. 2568 – ปัจจุบัน','Allable Co., Ltd.','Online Marketing Specialist'],['Apr – May 2024','เม.ย. – พ.ค. 2567','Le Méridien Chiang Rai Resort','Marketing communication intern']];
 const ST={done:['Completed','เสร็จแล้ว'],prog:['In progress','กำลังดำเนินการ'],prop:['Proposed strategy','แผนที่เสนอ'],tbc:['Status to confirm','รอยืนยันสถานะ']};
 const CAT={seo:['SEO & AEO','SEO & AEO'],social:['Social traffic growth','เพิ่ม traffic โซเชียล'],event:['Event marketing','การตลาดอีเวนต์'],strat:['Strategy & campaigns','กลยุทธ์และแคมเปญ'],ai:['AI & automation','AI และ Automation']};
@@ -528,7 +531,7 @@ const PJ=[
  {id:'social',k:'social',t:'Social Media Traffic Growth',c:['Growing traffic from social channels','เพิ่มยอด traffic จากช่องทางโซเชียล'],s:'prog',g:['#ff5c00','#ffb347'],
   d:{en:['Growing traffic and engagement across Trandar\'s social channels: Facebook, Instagram, TikTok, LINE OA, YouTube and the website.',null,null,null,['Managed and revitalised social channels','Kept graphic and video output consistent','Planned and ran Facebook Ads campaigns','Analysed content performance to improve engagement'],null,null,null,null],
      th:['เพิ่มยอด traffic และ engagement ของช่องทางโซเชียลของ Trandar ทั้ง Facebook, Instagram, TikTok, LINE OA, YouTube และเว็บไซต์',null,null,null,['ดูแลและปลุกชีวิตช่องทางโซเชียล','ผลิตกราฟิกและวิดีโออย่างสม่ำเสมอ','วางแผนและยิงแอด Facebook','วิเคราะห์ผลคอนเทนต์เพื่อเพิ่ม engagement'],null,null,null,null]}},
- {id:'rocket',k:'event',t:'Harmony Rocket to the Star 2026',c:['Event marketing & creative direction','การตลาดอีเวนต์และ creative direction'],s:'done',g:['#0a1f8f','#ff5c00'],img:'assets/rocket.jpg',
+ {id:'rocket',k:'event',t:'Harmony Rocket to the Star 2026',c:['Event marketing & creative direction','การตลาดอีเวนต์และ creative direction'],s:'done',g:['#0a1f8f','#ff5c00'],img:'assets/rocket.webp',thumb:'assets/rocket-thumb.webp',
   d:{en:['An awards night and innovation exhibition for the Harmony Foundation, themed as a journey into space.','How do you communicate an awards night and innovation exhibition for 9 brands with one unified image, while keeping each brand\'s identity?',null,null,['Developed the communication approach under the event theme','Designed online promotional media','Produced visuals for screens inside the venue','Planned content before and after the event','Captured photos and produced media for promotion'],'The big idea: Rocket to the Star, telling the story of Thai architecture growing and moving forward through a journey into space.','Posters, video, stage screens, event photos and social content, shown in campaign order.',null,null],
      th:['งานประกาศรางวัลและนิทรรศการนวัตกรรมของ Harmony Foundation ภายใต้ธีมการเดินทางสู่อวกาศ','จะสื่อสารงานประกาศรางวัลและนิทรรศการนวัตกรรมของ 9 แบรนด์ ให้มีภาพลักษณ์ที่เป็นหนึ่งเดียว พร้อมรักษาเอกลักษณ์ของแต่ละแบรนด์ได้อย่างไร',null,null,['พัฒนาแนวทางการสื่อสารภายใต้ธีมงาน','ออกแบบสื่อประชาสัมพันธ์ออนไลน์','จัดทำภาพสำหรับหน้าจอภายในงาน','วางแผนเนื้อหาก่อนและหลังงาน','บันทึกภาพและผลิตสื่อสำหรับการประชาสัมพันธ์'],'Big idea: Rocket to the Star ถ่ายทอดแนวคิดการเติบโตและการก้าวไปข้างหน้าของวงการสถาปัตยกรรมไทย ผ่านเรื่องราวการเดินทางสู่อวกาศ','โปสเตอร์ วิดีโอ ภาพหน้าจอเวที ภาพบรรยากาศจริง และคอนเทนต์โซเชียล เรียงตามช่วงเวลาของแคมเปญ',null,null]}},
  {id:'movie',k:'event',t:'Harmony Movie Night #6',c:['Integrated marketing campaign','แคมเปญการตลาดแบบบูรณาการ'],s:'tbc',g:['#5a0f0f','#ffb347']},
@@ -558,14 +561,15 @@ const LA=a=>Array.isArray(a)?L(a[0],a[1]):a;
 const ph=s=>`<span class="ph">${s}</span>`;
 const st=s=>`<span class="st ${s}">${L(...ST[s])}</span>`;
 const grad=g=>`linear-gradient(135deg,${g[0]},${g[1]})`;
-const cover=p=>p.img?`url(${p.img}) center/cover no-repeat`:grad(p.g);
+const cover=(p,src=p.img)=>src?`url(${src}) center/cover no-repeat`:grad(p.g);
+const thumbnail=p=>p.img?`<img class="th" src="${p.thumb||p.img}" alt="" loading="lazy" decoding="async">`:`<span class="th" style="background:${grad(p.g)}"><i>IMG</i></span>`;
 
 $('#name').innerHTML='SIRAPONG.'.split('').map(c=>`<span aria-hidden="true">${c}</span>`).join('');
 const letters=$$('#name span');
 
 const cur=$('#cur'),dot=$('#dot'),peek=$('#peek');
-let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my,px=mx,py=my;
-addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px)`});
+let mx,my,cx,cy,px,py,hasPointer=false;
+addEventListener('pointermove',e=>{hasPointer=true;mx=e.clientX;my=e.clientY;dot.style.transform=`translate(${mx}px,${my}px)`});
 function toolFx(){const box=$('#toolbox');spot(box);const tl=[...box.querySelectorAll('.tk')];let raf=0,px=0,py=0,inside=false;
  const upd=()=>{raf=0;tl.forEach(el=>{const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=px-cx,dy=py-cy,d=Math.hypot(dx,dy),f=inside&&!calm?Math.max(0,1-d/190):0;el.style.setProperty('--f',f.toFixed(3));el.style.setProperty('--tx',(dx*f*.18).toFixed(1)+'px');el.style.setProperty('--ty',(dy*f*.18).toFixed(1)+'px');el.classList.toggle('near',f>.35)})};
  box.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;px=e.clientX;py=e.clientY;inside=true;raf||(raf=requestAnimationFrame(upd))});
@@ -620,8 +624,12 @@ function setFlow(i){flowI=i;$$('#flow li').forEach((l,k)=>l.classList.toggle('on
 setInterval(()=>{if(calm||Date.now()<flowHold)return;setFlow((flowI+1)%PR.length)},2600);
 
 /* projects filter */
-function showProjects(k){pcat=k;$$('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
- $$('#pj li').forEach((li,i)=>{const on=k==='all'||PJ[i].k===k;li.classList.toggle('hide',!on);li.classList.remove('in');if(on&&!calm){void li.offsetWidth;li.style.animationDelay=(i*.04)+'s';li.classList.add('in')}})}
+function showProjects(k,animate=true){pcat=k;$$('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+ const rows=$$('#pj li');
+ rows.forEach((li,i)=>{li.classList.toggle('hide',k!=='all'&&PJ[i].k!==k);li.classList.remove('in')});
+ if(!animate||calm)return;
+ void $('#pj').offsetWidth;
+ rows.forEach((li,i)=>{if(!li.classList.contains('hide')){li.style.animationDelay=(i*.04)+'s';li.classList.add('in')}})}
 
 /* headings underline */
 const hObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('seen');hObs.unobserve(en.target)}}),{threshold:.6});
@@ -638,7 +646,7 @@ function render(){
  $('#tl').innerHTML=TL.map(x=>`<li><span class="w">${L(x[0],x[1])}</span><b>${x[2]}</b><span>${x[3]}</span></li>`).join('');
  const cnt=k=>PJ.filter(p=>k==='all'||p.k===k).length;
  $('#tabs').innerHTML=[['all',[t('all'),t('all')]],...Object.entries(CAT)].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===pcat}">${L(...v)}<span>${cnt(k)}</span></button>`).join('');
- $('#pj').innerHTML=PJ.map((p,i)=>`<li><button type="button" data-p="${i}"><span class="th" style="background:${cover(p)}">${p.img?'':'<i>IMG</i>'}</span><h3>${p.t}</h3><span class="c"><b>${L(...CAT[p.k])}</b>${LA(p.c)}</span>${st(p.s)}</button></li>`).join('');
+ $('#pj').innerHTML=PJ.map((p,i)=>`<li><button type="button" data-p="${i}">${thumbnail(p)}<h3>${p.t}</h3><span class="c"><b>${L(...CAT[p.k])}</b>${LA(p.c)}</span>${st(p.s)}</button></li>`).join('');
  $('#cats').innerHTML=CATS.map((c,i)=>`<button type="button" data-c="${i}" aria-pressed="${i===cat}">${c}</button>`).join('');
  buildWorks();
  $('#flow').innerHTML=PR.map((p,i)=>`<li><button type="button" data-f="${i}"><span class="dot">0${i+1}</span><span class="tx"><b>${p[0]}</b><small>${L(p[2],p[1])}</small></span></button></li>`).join('');
@@ -661,11 +669,11 @@ function render(){
   $$('#exOut button').forEach(x=>{hov(x,'OPEN');x.onclick=()=>openCase(+x.dataset.o)})}});
  $$('#br>li').forEach(li=>{li.onpointerenter=()=>{$('#bbg').style.background=grad(BR[+li.dataset.b][5]);$('#bbg').classList.add('on')};li.onpointerleave=()=>$('#bbg').classList.remove('on')});
  $$('#tabs button').forEach(b=>b.onclick=()=>showProjects(b.dataset.k));
- $$('#pj button').forEach(b=>{const p=PJ[+b.dataset.p];b.onclick=()=>openCase(+b.dataset.p);b.onpointerenter=()=>{peek.style.background=cover(p);peek.textContent=p.img?'':L('Placeholder cover · ','ตัวอย่าง ภาพปก · ')+p.t;peek.classList.add('on')};b.onpointerleave=()=>peek.classList.remove('on')});
+ $$('#pj button').forEach(b=>{const p=PJ[+b.dataset.p];b.onclick=()=>openCase(+b.dataset.p);b.onpointerenter=()=>{peek.style.background=cover(p,p.thumb);peek.textContent=p.img?'':L('Placeholder cover · ','ตัวอย่าง ภาพปก · ')+p.t;peek.classList.add('on')};b.onpointerleave=()=>peek.classList.remove('on')});
  $$('#cats button').forEach(b=>b.onclick=()=>{cat=+b.dataset.c;$$('#cats button').forEach(x=>x.setAttribute('aria-pressed',x===b));buildWorks()});
  $$('#flow button').forEach(b=>{const f=()=>{flowHold=Date.now()+8000;setFlow(+b.dataset.f)};b.onclick=f;b.onpointerenter=f;b.onfocus=f});
  $$('h2.t').forEach(h=>hObs.observe(h));
- showProjects(pcat);
+ showProjects(pcat,false);
 }
 $$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{if(calm)return;const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('pointerleave',()=>{b.style.transform=''})});
 spot($('.edu .main'));tilt($('#photo'),6);
@@ -690,8 +698,8 @@ function storyScroll(){
  const sv=clamp(s4-.5,0,2.999),k=Math.floor(sv),e=sstep(.3,.7,sv-k);tw2.fill(0);tw2[k]=1-e;tw2[k+1]=e;
  if(calm&&g2){for(let i=0;i<4;i++)cw2[i]=tw2[i];drawStory(2)}
 }
-try{if(window.THREE)g2=new THREE.WebGLRenderer({canvas:$('#gl2'),antialias:false,alpha:true})}catch(e){g2=null}
-if(g2){
+function initStory(){
+ try{g2=new THREE.WebGLRenderer({canvas:$('#gl2'),antialias:false,alpha:true})}catch(e){return}
  g2.setPixelRatio(Math.min(devicePixelRatio,2));sc2=new THREE.Scene();cm2=new THREE.PerspectiveCamera(45,1,.1,100);cm2.position.z=7;
  const N=innerWidth<820?2600:4200,A=[0,1,2,3].map(()=>new Float32Array(N*3)),sd=new Float32Array(N),R=Math.random,TAU=Math.PI*2;
  const BH=[1.1,1.6,1.35,2.2,2.75,3.4];
@@ -716,21 +724,22 @@ if(g2){
  new ResizeObserver(size2).observe(pin);size2();
  pin.addEventListener('pointermove',e=>{const r=pin.getBoundingClientRect(),hh=Math.tan(22.5*Math.PI/180)*7;pm2.uniforms.m.value.set(((e.clientX-r.left)/r.width*2-1)*hh*cm2.aspect,-((e.clientY-r.top)/r.height*2-1)*hh);if(calm)drawStory(2)});
  pin.addEventListener('pointerleave',()=>{pm2.uniforms.m.value.set(99,99);if(calm)drawStory(2)});
+ storyScroll();
  new IntersectionObserver(es=>{chapVis=es[0].isIntersecting}).observe(chap);
 }
 function drawStory(tt){if(!g2)return;for(let i=0;i<4;i++)cw2[i]+=(tw2[i]-cw2[i])*(calm?1:.1);pm2.uniforms.w.value.set(...cw2);pm2.uniforms.t.value=tt;
- pts2.rotation.y=tt*.12+(typeof tmx==='number'?tmx*.35:0);pts2.rotation.x=(typeof tmy==='number'?tmy*.2:0)+(cw2[2]>.5?-.08:0);g2.render(sc2,cm2)}
+ pts2.rotation.y=tt*.12+tmx*.35;pts2.rotation.x=tmy*.2+(cw2[2]>.5?-.08:0);g2.render(sc2,cm2)}
 
-let sy=scrollY,vel=0,mqx=0;
-const prog=$('#prog'),nav=$('#nav'),hero=$('#hero');
+let sy,vel=0,mqx=0,mqHalf=0;
+const prog=$('#prog'),nav=$('#nav'),hero=$('#hero'),mq=$('#mq');
+new ResizeObserver(()=>{mqHalf=mq.scrollWidth/2}).observe(mq);
 function onScroll(){const d=scrollY-sy;vel+=d*.15;sy=scrollY;prog.style.transform=`scaleX(${scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)})`;
  const y=nav.offsetHeight;let dark=false;$$('.dark').forEach(s=>{const r=s.getBoundingClientRect();if(r.top<=y&&r.bottom>y)dark=true});nav.classList.toggle('solid',!dark);storyScroll()}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
 
 /* WebGL */
 const canvas=$('#gl');
-let gl=null;try{if(window.THREE)gl=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})}catch(e){gl=null}
-if(!gl)hero.classList.add('no-gl');
+let gl=null;
 let scene,cam,me,head,eyes,armL,armR,pts3,pulse=0,tmx=0,tmy=0,heroVis=true,waveT=0,lastT=0,meBase=0,meS=1;
 const bub=$('#bub');let bubT=0;
 function wave(){if(!me)return;waveT=1.6;bub.textContent=t('hi');bub.classList.add('on');clearTimeout(bubT);bubT=setTimeout(()=>bub.classList.remove('on'),2000);if(calm)poseMe(2,0)}
@@ -739,9 +748,10 @@ function poseMe(tt,dt){const sc=Math.min(scrollY/innerHeight,1.2);if(waveT>0)wav
  head.rotation.y=tmx*.55;head.rotation.x=tmy*.32;head.rotation.z=-tmx*.06;
  const bl=!calm&&(tt%3.8)<.13?.12:1;eyes.forEach(e=>{e.position.x=e.userData.x+tmx*.045;e.position.y=.02-tmy*.035;e.scale.y=bl});
  armR.rotation.z=waveT>0?2.55+Math.sin(tt*15)*.35:armR.rotation.z+(.16-armR.rotation.z)*.15;armL.rotation.z=-.16-(calm?0:Math.sin(tt*1.6)*.04);
- if(bub.classList.contains('on')){const v=new THREE.Vector3();head.getWorldPosition(v);v.x+=.5*meS;v.y+=.45*meS;v.project(cam);bub.style.left=((v.x+1)/2*hero.clientWidth)+'px';bub.style.top=Math.max(96,(1-v.y)/2*hero.clientHeight)+'px';bub.style.left=Math.min(hero.clientWidth-bub.offsetWidth-8,(v.x+1)/2*hero.clientWidth)+'px'}
+ if(bub.classList.contains('on')){const v=new THREE.Vector3();head.getWorldPosition(v);v.x+=.5*meS;v.y+=.45*meS;v.project(cam);const w=hero.clientWidth,h=hero.clientHeight,bw=bub.offsetWidth;bub.style.top=Math.max(96,(1-v.y)/2*h)+'px';bub.style.left=Math.min(w-bw-8,(v.x+1)/2*w)+'px'}
  pts3.rotation.y=tt*.03-tmx*.15;pts3.rotation.x=tmy*.1;gl.render(scene,cam)}
-if(gl){
+function initHero(){
+ try{gl=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true})}catch(e){hero.classList.add('no-gl');return}
  gl.setPixelRatio(Math.min(devicePixelRatio,2));scene=new THREE.Scene();cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.z=6;
  /* cartoon character (stylized self) */
  scene.add(new THREE.HemisphereLight(0xffffff,0x2a2a2a,.5));const dl=new THREE.DirectionalLight(0xffffff,.55);dl.position.set(2.5,3,4);scene.add(dl);const rim=new THREE.DirectionalLight(0xff5c00,.6);rim.position.set(-3,1.2,-4);scene.add(rim);
@@ -781,17 +791,28 @@ if(gl){
  pts3=new THREE.Points(g,new THREE.PointsMaterial({color:0xff5c00,size:.022,transparent:true,opacity:.6}));scene.add(pts3);
  const size=()=>{const w=hero.clientWidth,h=hero.clientHeight;gl.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();const wide=w>820;meS=wide?.8:.46;meBase=wide?.12:.78;me.position.set(wide?2.1:0,meBase,0);me.scale.setScalar(meS);if(calm)poseMe(2,0)};
  const heroRO=new ResizeObserver(size);heroRO.observe(hero);size();
- hero.addEventListener('pointerdown',e=>{if(!e.target.closest('a,button'))wave()});setTimeout(()=>wave(),1300);
+ hero.addEventListener('pointerdown',e=>{if(!e.target.closest('a,button'))wave()});setTimeout(()=>{if(!calm)wave()},1300);
 }
 const heroObs=new IntersectionObserver(es=>{heroVis=es[0].isIntersecting});heroObs.observe(hero);
+// Render the bilingual UI independently of the deferred Three.js download.
+document.addEventListener('DOMContentLoaded',()=>{
+ if(!window.THREE){hero.classList.add('no-gl');return}
+ requestAnimationFrame(initHero);
+ new IntersectionObserver((entries,observer)=>{
+  if(!entries[0].isIntersecting)return;
+  observer.disconnect();
+  initStory();
+ },{rootMargin:'200px 0px'}).observe(chap);
+});
 
 const t0=performance.now();
 function frame(now){
  const tt=(now-t0)/1000;
+ const rects=heroVis&&hasPointer?letters.map(s=>s.getBoundingClientRect()):null;
  cx+=(mx-cx)*.18;cy+=(my-cy)*.18;cur.style.transform=`translate(${cx}px,${cy}px)`;
  px+=(mx-px)*.12;py+=(my-py)*.12;peek.style.transform=`translate(${px}px,${py}px) translate(-50%,-50%) rotate(${(mx-px)*.04}deg)`;
- vel*=.9;mqx-=1+Math.abs(vel);const mq=$('#mq'),half=mq.scrollWidth/2;if(half&&-mqx>half)mqx+=half;mq.style.transform=`translateX(${mqx}px)`;
- if(heroVis)letters.forEach(s=>{const r=s.getBoundingClientRect(),dx=r.left+r.width/2-mx,dy=r.top+r.height/2-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/260);s.style.transform=`translate(${dx/d*f*18}px,${dy/d*f*18}px)`});
+ vel*=.9;mqx-=1+Math.abs(vel);if(mqHalf&&-mqx>mqHalf)mqx+=mqHalf;mq.style.transform=`translateX(${mqx}px)`;
+ if(rects)rects.forEach((r,i)=>{const dx=r.left+r.width/2-mx,dy=r.top+r.height/2-my,d=Math.hypot(dx,dy)||1,f=Math.max(0,1-d/260);letters[i].style.transform=`translate(${dx/d*f*18}px,${dy/d*f*18}px)`});
  if(!drag){ringV*=.95;ringA+=ringV+(Math.abs(ringV)<.05?.08:0)}
  $('#ring').style.transform=`rotateX(-6deg) rotateY(${ringA}deg)`;
  const dt=Math.min(.05,(now-(lastT||now))/1000);lastT=now;
@@ -799,8 +820,10 @@ function frame(now){
  if(g2&&chapVis)drawStory(tt);
  if(!calm)requestAnimationFrame(frame);
 }
-render();onScroll();
-if(calm){document.body.classList.add('calm');$('#icoMotion').setAttribute('aria-pressed',true);$('#ring').style.transform='rotateX(-6deg)';if(gl)poseMe(2,0);storyScroll()}else requestAnimationFrame(frame);
+render();
+mx=cx=px=innerWidth/2;my=cy=py=innerHeight/2;sy=scrollY;
+onScroll();
+if(calm){document.body.classList.add('calm');$('#icoMotion').setAttribute('aria-pressed',true);$('#ring').style.transform='rotateX(-6deg)'}else requestAnimationFrame(frame);
 }
 </script>
 </body>

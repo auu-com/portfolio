@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-013 | แปลงรูปเป็น WebP + lazy-load, ตรวจ Lighthouse ≥ 85 | Codex | `task/T-013-webp-lazy-load` | 2026-12-16 15:59 (Asia/Bangkok) | `assets/`, `index.html` (การโหลดหน้าเว็บ รูปใน #brands และ #work), `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -41,6 +41,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-013 | WebP + lazy-load และตรวจ Lighthouse Performance (มัธยฐานมือถือ 88 / เดสก์ท็อป 99) | Codex | 2026-12-16 | [PR #1](https://github.com/sirapong-dotcom/portfolio/pull/1) |
 | T-014 | เปิดเว็บจริงด้วย GitHub Pages | Claude + เจ้าของ | 2026-12-16 | https://sirapong-dotcom.github.io/portfolio/ |
 | T-016 | ไฟล์คำสั่งสำหรับ AI ทุกเจ้า (Gemini/Copilot/Cursor) | Claude | 2026-12-16 | – |
 | T-000 | ตั้ง repo + README/TASKS/CHANGELOG สำหรับ agent | Claude | 2026-12-16 | initial commit |
