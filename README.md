@@ -67,7 +67,7 @@
 | 05 | `#playground` | มืด | วงแหวน 3D ลากหมุนได้ / สลับ Grid (ตอนนี้เป็น tile ตัวอย่าง) |
 | 06 | `#process` | สว่าง | workflow 7 ขั้น Discover → Optimize |
 | 07 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
-| 08 | `#education` | สว่าง | มช. BBA Marketing + ใบรับรอง (ยังไม่มี) |
+| 08 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |
 | 09 | `#contact` | มืด | อีเมล (ปุ่มคัดลอก), LinkedIn, ที่อยู่ระดับเมือง |
 
 ทุกหน้ามี **สารบัญด้านข้าง** (`nav#toc`) ลอยซ้ายกลางจอ (มือถือเป็นปุ่มมุมซ้ายล่าง) แสดงทั้ง 11 ส่วนและส่วนปัจจุบัน คลิกเพื่อกระโดดไปส่วนนั้น รายการมาจากค่าคงที่ `TOCS` ถ้าเพิ่ม/ลบ section ต้องแก้ `TOCS` ด้วย
@@ -83,7 +83,7 @@
 | `CATS`, `WG`, `WORKS` | หมวดและ tile ของ Creative playground |
 | `PR`, `PRT` | ขั้นตอน workflow |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
-| `CERT` | ใบรับรอง |
+| `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร |
 | `CHK`, `CHD`, `MOTTO` | 4 บทในส่วน Story |
 | `TOCS` | รายการสารบัญด้านข้าง: `[id ของ section, key ข้อความใน T]` |
 | ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `tocUpd()` (สารบัญ), `fitRoute()` (ตำแหน่งบนชื่อ), `showPose()` (ท่าและเฟรมเดิน), `poseMe()`, `jumpHere()`, `pull()`, `letGo()`, `updateAction()`, `greet()`, `frame()` (render loop) |
