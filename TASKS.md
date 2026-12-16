@@ -41,6 +41,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-021 | กระโดดที่เดิม ยื้อ หิ้ว และตกบนชื่อ | Codex | 2026-12-16 | [PR #5](https://github.com/sirapong-dotcom/portfolio/pull/5) |
 | T-020 | ตัวละครเดิน นั่ง และนอนบนชื่อ SIRAPONG | Codex | 2026-12-16 | [PR #4](https://github.com/sirapong-dotcom/portfolio/pull/4) |
 | T-019 | ตัวละครพิกเซลถือบัตร auu. บนหน้าแรก | Codex | 2026-12-16 | [PR #3](https://github.com/sirapong-dotcom/portfolio/pull/3) |
 | T-018 | สารบัญด้านข้าง กดข้ามไปแต่ละส่วนได้ | Claude | 2026-12-16 | [PR #2](https://github.com/sirapong-dotcom/portfolio/pull/2) |
