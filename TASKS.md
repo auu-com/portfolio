@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | task/T-032-lemeridien-svg | 2026-12-16 | `assets/`, `BR` |
 
 ## Backlog
 
