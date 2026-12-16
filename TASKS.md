@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | task/T-032-lemeridien-svg | 2026-12-16 | `assets/`, `BR` |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -37,6 +37,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | 2026-12-16 | PR (pending) |
 | T-031 | โลโก้ Le Méridien ไฟล์จริง | Claude | 2026-12-16 | [PR #17](https://github.com/sirapong-dotcom/portfolio/pull/17) |
 | T-030 | Brands เลื่อนแนวนอน + Le Méridien + พื้นพิกเซลสีตามโลโก้ | Claude | 2026-12-16 | [PR #16](https://github.com/sirapong-dotcom/portfolio/pull/16) |
 | T-029 | คืนพื้นหลังพิกเซลหลังรูป About | Claude | 2026-12-16 | [PR #15](https://github.com/sirapong-dotcom/portfolio/pull/15) |
