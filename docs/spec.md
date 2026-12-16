@@ -31,7 +31,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 01 About: ภาพถ่ายสวมสูทสีดำชูสองนิ้วในกรอบ 10:11 ใช้ WebP โปร่งใส โหลดเมื่อใกล้ถึงจอ ภาพบุคคลอยู่กับที่ พื้นหลังพิกเซลสีขาวแยกตัวตามเมาส์หรือสัมผัสแล้วกลับที่เดิมเมื่อเลื่อนออกหรือปล่อย หยุดขยับในโหมดลดการเคลื่อนไหว + quote "I believe great marketing starts with understanding people." + 3 ย่อหน้า
 02 Expertise: การ์ด 6 ด้าน เอียง 3D ตามเมาส์และมีแสงส้มตามเคอร์เซอร์ คลิกแล้วแสดงลิงก์ case study ที่เกี่ยวข้อง
    Marketing Strategy / Digital Marketing / Creative & Content / Website, SEO & AEO / Data & Analytics / AI & Automation
-03 Brands & experience: การ์ดโลโก้จริง 3 แบรนด์บนกรอบดำ (Trandar, Harmony Foundation, Allable) hover แล้วการ์ดยกขึ้น โลโก้ขยาย
+03 Brands & experience: การ์ดโลโก้จริง 4 แบรนด์ เลื่อนแนวนอนได้ (ปุ่ม/ลาก/ปัด) (Trandar, Harmony Foundation, Allable, Le Méridien Chiang Rai Resort) พื้นหลังโลโก้เป็นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ hover แล้วการ์ดยกขึ้น โลโก้ขยาย
    Employment: Trandar Acoustics, Allable (Online Marketing Specialist, ต.ค. 2025–ปัจจุบัน), Le Méridien Chiang Rai (Marcom intern, เม.ย.–พ.ค. 2024)
 04 Selected projects: แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว
    แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings)
@@ -55,7 +55,7 @@ Footer: 4 ประโยค personal branding
 v16 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 เริ่มฉาก Hero หลัง DOM พร้อม สร้างอนุภาค Story เมื่อใกล้ช่วง 4 บท 200px และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
 ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL โหลด auu-walk.webp (4 เฟรม), auu-sit.webp, auu-sleep.webp, auu-jump.webp, auu-resist.webp และ auu-carry.webp หลังภาพท่ายืนเมื่อเปิดการเคลื่อนไหว ปรับตำแหน่งตามฟอนต์และพื้นที่แสดงชื่อ ใช้ Three.js สำหรับอนุภาคพื้นหลัง
-โลโก้ 3 แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
+โลโก้แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
 Rocket ใช้ rocket-thumb.webp ในรายการและเมื่อชี้เมาส์ โหลด rocket.webp เมื่อเปิดรายละเอียดเท่านั้น
 เป้าหมาย Lighthouse Performance ≥ 85 ทั้ง Mobile และ Desktop
 เผยแพร่ผ่าน GitHub Pages จาก root ของ main ที่ https://sirapong-dotcom.github.io/portfolio/ ใช้ path รูปแบบ relative เช่น assets/rocket.webp
