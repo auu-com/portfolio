@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-013 | แปลงรูปเป็น WebP + lazy-load, ตรวจ Lighthouse ≥ 85 | Codex | `task/T-013-webp-lazy-load` | 2026-12-16 15:59 (Asia/Bangkok) | `assets/`, `index.html` (การโหลดหน้าเว็บ รูปใน #brands และ #work), `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
+| T-013 | แปลงรูปเป็น WebP + lazy-load, ตรวจ Lighthouse ≥ 85 | Codex | `task/T-013-webp-lazy-load` | 2026-12-16 15:59 (Asia/Bangkok) | `assets/`, `index.html` (การโหลดหน้าเว็บ ฟอนต์ favicon การเริ่มฉาก #hero และ #story ภาพ #brands และ #work), `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
 
 ## Backlog
 
