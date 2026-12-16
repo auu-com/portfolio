@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-022 | ท่ากระโดดยกแขนและเข่าทั้งสองข้าง | Codex | `task/T-022-double-jump-pose` | 2026-12-16 22:45 | `#hero` ใน index.html, assets/auu-jump.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
