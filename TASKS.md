@@ -37,7 +37,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-028 | คืนดีไซน์เดิมของ Story และ About เปลี่ยนแค่ข้อความ/รูป | Claude | 2026-12-16 | PR (pending) |
+| T-028 | คืนดีไซน์เดิมของ Story และ About เปลี่ยนแค่ข้อความ/รูป | Claude | 2026-12-16 | [PR #14](https://github.com/sirapong-dotcom/portfolio/pull/14) |
 | T-027 | แทนส่วน "วิธีคิดของผม" ด้วย quote Aidan Cramer + ไฮไลต์เลื่อนตาม scroll | Claude | 2026-12-16 | [PR #13](https://github.com/sirapong-dotcom/portfolio/pull/13) |
 | T-026 | โลโก้ Magnific ของจริงใน Tools | Claude | 2026-12-16 | [PR #12](https://github.com/sirapong-dotcom/portfolio/pull/12) |
 | T-025 | ภาพชูสองนิ้วและพื้นหลังพิกเซลสีขาวใน About | Codex | 2026-12-16 | [PR #11](https://github.com/sirapong-dotcom/portfolio/pull/11) |
