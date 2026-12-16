@@ -10,6 +10,7 @@
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
 | T-024 | กดดูรูปใบประกาศ/รางวัลได้ (lightbox) | Claude | task/T-024-cert-viewer | 2026-12-16 | `#education`, `assets/certs/` |
+| T-025 | เปลี่ยนรูป About และเพิ่มพิกเซลสีขาวตามเมาส์ | Codex | `task/T-025-about-pixels` | 2026-12-16 23:05 | `#about` ใน index.html, assets/about-sirapong.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
