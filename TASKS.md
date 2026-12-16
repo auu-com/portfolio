@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-020 | ท่าเดิน นั่ง นอนบนชื่อ SIRAPONG | Codex | `task/T-020-pixel-poses` | 2026-12-16 21:32 | `#hero` ใน index.html, assets/auu-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
