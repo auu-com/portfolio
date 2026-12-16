@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v11 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v12 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (รูปโปรไฟล์, ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -64,6 +64,8 @@
 | 08 | `#education` | สว่าง | มช. BBA Marketing + ใบรับรอง (ยังไม่มี) |
 | 09 | `#contact` | มืด | อีเมล (ปุ่มคัดลอก), LinkedIn, ที่อยู่ระดับเมือง |
 
+ทุกหน้ามี **สารบัญด้านข้าง** (`nav#toc`) ลอยขวากลางจอ (มือถือเป็นปุ่มมุมขวาล่าง) แสดงทั้ง 11 ส่วนและส่วนปัจจุบัน คลิกเพื่อกระโดดไปส่วนนั้น รายการมาจากค่าคงที่ `TOCS` ถ้าเพิ่ม/ลบ section ต้องแก้ `TOCS` ด้วย
+
 ### ข้อมูลอยู่ตรงไหนใน JS (`<script>` ท้าย `index.html`)
 
 | ค่าคงที่ | เก็บอะไร |
@@ -77,7 +79,8 @@
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
 | `CERT` | ใบรับรอง |
 | `CHK`, `CHD`, `MOTTO` | 4 บทในส่วน Story |
-| ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `poseMe()` (ท่าตัวละคร), `greet()`, `frame()` (render loop) |
+| `TOCS` | รายการสารบัญด้านข้าง: `[id ของ section, key ข้อความใน T]` |
+| ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `tocUpd()` (สารบัญ), `poseMe()` (ท่าตัวละคร), `greet()`, `frame()` (render loop) |
 
 ## Design system
 
