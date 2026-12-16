@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-031 | โลโก้ Le Méridien ไฟล์จริง | Claude | task/T-031-lemeridien-logo | 2026-12-16 | `assets/logo-lemeridien.webp` |
 
 ## Backlog
 
