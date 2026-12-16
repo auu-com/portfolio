@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v15)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v16)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -28,7 +28,7 @@ Hero: ชื่อใหญ่เต็มจอ ตัวอักษรขย�
 Story (แถบมืด ต่อจาก marquee): ข้อความ manifesto ตัวใหญ่ คำสว่างขึ้นทีละคำตามการเลื่อน (คำไฮไลต์เป็นสีส้ม) แล้วตามด้วยช่วงตรึงจอ 4 บท Think / Create / Measure / Grow (จาก motto) ตัวหนังสือเลื่อนขึ้นจากหน้ากาก มีตัวนับ 01/04 และแถบความคืบหน้า ฉากอนุภาค 3D แปลงร่างตามบท: ทรงกลม → เกลียวปม → กราฟแท่ง → เกลียวพุ่งขึ้น อนุภาคหลบเมาส์
 หัวข้อทุก section: คำค่อยๆ ลอยขึ้นทีละคำเมื่อเลื่อนมาถึง (ตัดคำไทยด้วย Intl.Segmenter)
 สารบัญด้านข้าง (ทุกหน้า): การ์ดลอยซ้ายกลางจอ แสดงขีดของทั้ง 11 ส่วน (Intro, How I think, 01–09) และเลขส่วนปัจจุบัน เช่น 03/11 ขีดของส่วนที่อยู่เป็นสีส้มยาวกว่า ชี้เมาส์หรือกดปุ่มแล้วขยายเป็นรายชื่อพร้อมเลข คลิกเพื่อกระโดดไปส่วนนั้น บนมือถือเป็นปุ่มกลมมุมซ้ายล่าง แตะแล้วเปิดเป็นรายการ แตะชื่อแล้วปิดเอง กด Esc หรือแตะข้างนอกเพื่อปิด รองรับ EN/TH
-01 About: รูปโปรไฟล์จริงพื้นขาว 4:5 (เอียงตามเมาส์) + quote "I believe great marketing starts with understanding people." + 3 ย่อหน้า
+01 About: ภาพถ่ายสวมสูทสีดำชูสองนิ้วในกรอบ 10:11 ใช้ WebP โปร่งใส โหลดเมื่อใกล้ถึงจอ ภาพบุคคลอยู่กับที่ พื้นหลังพิกเซลสีขาวแยกตัวตามเมาส์หรือสัมผัสแล้วกลับที่เดิมเมื่อเลื่อนออกหรือปล่อย หยุดขยับในโหมดลดการเคลื่อนไหว + quote "I believe great marketing starts with understanding people." + 3 ย่อหน้า
 02 Expertise: การ์ด 6 ด้าน เอียง 3D ตามเมาส์และมีแสงส้มตามเคอร์เซอร์ คลิกแล้วแสดงลิงก์ case study ที่เกี่ยวข้อง
    Marketing Strategy / Digital Marketing / Creative & Content / Website, SEO & AEO / Data & Analytics / AI & Automation
 03 Brands & experience: การ์ดโลโก้จริง 3 แบรนด์บนกรอบดำ (Trandar, Harmony Foundation, Allable) hover แล้วการ์ดยกขึ้น โลโก้ขยาย
@@ -46,13 +46,13 @@ Story (แถบมืด ต่อจาก marquee): ข้อความ man
 07 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads ·
    Analytics: GA4, Search Console, Semrush · Productivity: Word, Excel, PowerPoint ·
    AI: ChatGPT, Gemini, Claude, Grok, Gemini Notebook, Magnific, Reve  (แสดงเป็นโลโก้แอปแบบ inline SVG ในการ์ดหมวดแบบ bento; โลโก้ใกล้เมาส์ขยาย ขยับเข้าหาเมาส์ และเปลี่ยนเป็นสีแบรนด์; hover/แตะขึ้นชื่อแอป; คลิกแล้วหมุน; Magnific ใช้โลโก้ Freepik (บริษัทแม่))
-08 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 ปี 2021–2025 เกียรตินิยมอันดับสอง + รางวัลเรียนดี 2566/2567 + ใบรับรอง 7 ใบ (Marriotternship, CMU MOOC 4 วิชา, ภาษาจีนกลาง 30 ชม., CMU-eGrad A2)
+08 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 ปี 2021–2025 เกียรตินิยมอันดับสอง + รางวัลเรียนดี 2566/2567 + ใบรับรอง 7 ใบ (Marriotternship, CMU MOOC 4 วิชา, ภาษาจีนกลาง 30 ชม., CMU-eGrad A2) · ทุกการ์ดกดดูรูปใบประกาศได้ (dialog, รูปปิดรหัสนักศึกษา/เกรดแล้ว)
 09 Contact (แถบมืด): LET'S CREATE / WHAT'S NEXT. — แสดงเฉพาะข้อมูล: อีเมล Sirapong.wutt@gmail.com (ปุ่มคัดลอก),
    LinkedIn https://www.linkedin.com/in/sirapong-wuttiattasarn-a1ba7a335/, Bangkok, Thailand · open to relocate (ไม่มีฟอร์ม ไม่แสดงเบอร์โทร)
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-v15 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+v16 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 เริ่มฉาก Hero หลัง DOM พร้อม สร้างอนุภาค Story เมื่อใกล้ช่วง 4 บท 200px และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
 ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL โหลด auu-walk.webp (4 เฟรม), auu-sit.webp, auu-sleep.webp, auu-jump.webp, auu-resist.webp และ auu-carry.webp หลังภาพท่ายืนเมื่อเปิดการเคลื่อนไหว ปรับตำแหน่งตามฟอนต์และพื้นที่แสดงชื่อ ใช้ Three.js สำหรับอนุภาคพื้นหลัง
 โลโก้ 3 แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async

@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v15 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v16 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -38,6 +38,7 @@
 │   ├── auu-resist.webp    ← ท่ายื้อ
 │   ├── auu-carry.webp     ← ท่าโดนหิ้ว
 │   ├── auu-sleep.webp     ← ท่านอน
+│   ├── about-sirapong.webp  ← ภาพบุคคลโปร่งใสในส่วน About
 │   ├── sirapong-auu.webp  ← ตัวละครพิกเซลโปร่งใสบนหน้าแรก
 │   ├── logo-trandar.webp
 │   ├── logo-harmony.webp
@@ -60,7 +61,7 @@
 |---|---|---|---|
 | – | `#hero` | มืด | ชื่อใหญ่ตัวอักษรหนีเมาส์, คำหมุน Marketing/Strategy/Creative/Technology, ตัวละครพิกเซลเดิน นั่ง และนอนบนชื่อ สลับกับยืนถือบัตร auu. คลิก แตะ หรือใช้คีย์บอร์ดเพื่อกระโดดทักทายที่เดิม ลากเพื่อยื้อและหิ้ว ปล่อยเพื่อตกกลับบนชื่อ, marquee สีส้ม |
 | – | `#story` | มืด | manifesto คำสว่างทีละคำ + ช่วงตรึงจอ 4 บท Think / Create / Measure / Grow พร้อมอนุภาค 3D แปลงร่าง |
-| 01 | `#about` | สว่าง | รูปโปรไฟล์จริงพื้นขาว (`assets/profile.webp`) + quote + 3 ย่อหน้า |
+| 01 | `#about` | สว่าง | ภาพชูสองนิ้วพื้นโปร่งใส (`assets/about-sirapong.webp`) บนพิกเซลสีขาวที่ตอบสนองต่อเมาส์และสัมผัส + quote + 3 ย่อหน้า |
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | โลโก้จริง Trandar / Harmony Foundation / Allable + ประวัติการทำงาน |
 | 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ |
@@ -83,7 +84,7 @@
 | `CATS`, `WG`, `WORKS` | หมวดและ tile ของ Creative playground |
 | `PR`, `PRT` | ขั้นตอน workflow |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
-| `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร |
+| `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร; `CERT[].img` / `AWARD[i][2]` = รูปใน `assets/certs/` เปิดใน `dialog#certView` (รูปต้องปิดรหัสนักศึกษา/เกรดก่อน) |
 | `CHK`, `CHD`, `MOTTO` | 4 บทในส่วน Story |
 | `TOCS` | รายการสารบัญด้านข้าง: `[id ของ section, key ข้อความใน T]` |
 | ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `tocUpd()` (สารบัญ), `fitRoute()` (ตำแหน่งบนชื่อ), `showPose()` (ท่าและเฟรมเดิน), `poseMe()`, `jumpHere()`, `pull()`, `letGo()`, `updateAction()`, `greet()`, `frame()` (render loop) |
