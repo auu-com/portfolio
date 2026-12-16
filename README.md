@@ -14,7 +14,8 @@
 |---|---|
 | เวอร์ชันล่าสุด | v9 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (รูปโปรไฟล์, ผลลัพธ์ case study, ผลงาน playground) |
-| พรีวิว | เปิด `index.html` ในเบราว์เซอร์ได้เลย |
+| เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root) |
+| แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** แก้ที่นี่แล้ว push เข้า `main` = เว็บอัปเดต ไม่ต้องแก้ที่อื่น |
 | งานที่ค้าง | ดู `TASKS.md` |
 
 ## Tech stack
@@ -111,7 +112,13 @@ python3 -m http.server 8000   # แล้วเปิด http://localhost:8000
 ```
 
 ต้องต่ออินเทอร์เน็ตเพื่อโหลด Three.js และฟอนต์จาก CDN
-Deploy: เปิด GitHub Pages (Settings → Pages → branch `main`, root) ได้ทันที เพราะเป็นไฟล์ static
+### Deploy (GitHub Pages)
+
+- เว็บ deploy อัตโนมัติจาก branch `main` โฟลเดอร์ root ทุกครั้งที่ push (รอ 1–2 นาที)
+- URL: https://sirapong-dotcom.github.io/portfolio/
+- มีไฟล์ `.nojekyll` เพื่อให้ GitHub เสิร์ฟไฟล์ตรงๆ ไม่ผ่าน Jekyll
+- ใช้ path แบบ relative เสมอ (`assets/...` ไม่ใช่ `/assets/...`) เพราะเว็บอยู่ใต้ `/portfolio/`
+- งานที่ยังไม่พร้อมขึ้นเว็บจริง ให้ทำใน branch `task/...` อย่าเพิ่ง merge เข้า `main`
 
 ---
 

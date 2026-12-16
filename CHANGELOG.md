@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-16 · T-014 · ตั้งค่า deploy ด้วย GitHub Pages
+- ผู้ทำ: Claude
+- Section ที่แตะ: `README.md`, `TASKS.md`, `.nojekyll`
+- เปลี่ยน: เพิ่ม `.nojekyll`, ระบุใน README ว่า repo นี้คือแหล่งหลักของเว็บ + วิธี deploy และ URL เว็บจริง
+- หมายเหตุ: เปิด Pages ต้องทำใน Settings ของ repo โดยเจ้าของ (repo ต้องเป็น Public ถ้าใช้ GitHub Free)
+
 ## 2026-12-16 · T-000 · ตั้ง GitHub repo
 - ผู้ทำ: Claude
 - Section ที่แตะ: `README.md`, `TASKS.md`, `CHANGELOG.md`, `AGENTS.md`, `CLAUDE.md`, `docs/spec.md`
