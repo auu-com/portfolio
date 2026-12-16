@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-013 | แปลงรูปเป็น WebP + lazy-load, ตรวจ Lighthouse ≥ 85 | Codex | `task/T-013-webp-lazy-load` | 2026-12-16 15:59 (Asia/Bangkok) | `assets/`, `index.html` (การโหลดหน้าเว็บ รูปใน #brands และ #work), `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
 
 ## Backlog
 
@@ -27,7 +27,6 @@
 | T-010 | ใส่ใบรับรอง | `#education` (`CERT`) | ใช่ |
 | T-011 | ยืนยันปีที่เรียน (resume 2021–25 vs LinkedIn 2022–25) | `#education` | ใช่ |
 | T-012 | ตัวอย่างงานจริงในแต่ละขั้นของ workflow | `#process` (`PR`) | ใช่ |
-| T-013 | แปลงรูปเป็น WebP + lazy-load, ตรวจ Lighthouse ≥ 85 | `assets/`, `index.html` | ไม่ |
 | T-014 | ตั้งค่า deploy (GitHub Pages หรือ Vercel) | repo settings | ไม่ (แต่ต้องให้เจ้าของเลือก) |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
