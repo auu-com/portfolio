@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | `task/T-022-toc-left` | 2026-12-16 22:46 | `index.html` (CSS `/* toc */`), `README.md`, `docs/spec.md` |
 
 ## Backlog
 
