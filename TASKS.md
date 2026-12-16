@@ -37,6 +37,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-025 | ภาพชูสองนิ้วและพื้นหลังพิกเซลสีขาวใน About | Codex | 2026-12-16 | [PR #11](https://github.com/sirapong-dotcom/portfolio/pull/11) |
 | T-024 | กดดูรูปใบประกาศ/รางวัลได้ (lightbox) | Claude | 2026-12-16 | [PR #10](https://github.com/sirapong-dotcom/portfolio/pull/10) |
 | T-010 | ใบรับรอง 7 ใบ + รางวัล 2 รายการใน Education | Claude | 2026-12-16 | [PR #9](https://github.com/sirapong-dotcom/portfolio/pull/9) |
 | T-011 | ยืนยันปีที่เรียน 2021–2025 | Claude | 2026-12-16 | [PR #9](https://github.com/sirapong-dotcom/portfolio/pull/9) |
