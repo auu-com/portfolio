@@ -1,0 +1,46 @@
+# TASKS — กระดานงาน
+
+> กติกาเต็มอยู่ใน [README.md](README.md#-กติกาสำหรับ-ai-agent-อ่านก่อนเริ่มงาน)
+> ก่อนเริ่มงาน: ย้ายงานมา **In progress** + ใส่เจ้าของ/branch/เวลา แล้ว commit+push ทันที
+> งานที่จองเกิน 24 ชม. โดยไม่มี commit ใหม่ ถือว่าหมดอายุ
+> เวลาใช้ Asia/Bangkok (UTC+7)
+
+## In progress
+
+| ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
+|---|---|---|---|---|---|
+| – | (ว่าง) | | | | |
+
+## Backlog
+
+| ID | งาน | แตะ section/ไฟล์ | ต้องรอข้อมูลจากเจ้าของ? |
+|---|---|---|---|
+| T-001 | ใส่รูปโปรไฟล์จริงแทน placeholder | `#about`, `assets/` | ใช่ (รูป) |
+| T-002 | เชื่อมปุ่ม Download resume กับไฟล์ PDF จริง | `#hero`, `assets/` | ใช่ (resume PDF) |
+| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | `#work` (`PJ.seo`) | ใช่ (ตัวเลข) |
+| T-004 | ใส่ผลลัพธ์จริงของ Social Media Traffic Growth | `#work` (`PJ.social`) | ใช่ (ตัวเลข) |
+| T-005 | กรอกรายละเอียด + สถานะ Harmony Movie Night #6 | `#work` (`PJ.movie`) | ใช่ |
+| T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
+| T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
+| T-008 | รูปปก case study ที่ยังไม่มี (ทุกโปรเจกต์ยกเว้น Rocket) | `#work`, `assets/` | ใช่ |
+| T-009 | ใส่ผลงานจริงใน Creative playground แทน tile ตัวอย่าง | `#playground` (`WORKS`), `assets/` | ใช่ |
+| T-010 | ใส่ใบรับรอง | `#education` (`CERT`) | ใช่ |
+| T-011 | ยืนยันปีที่เรียน (resume 2021–25 vs LinkedIn 2022–25) | `#education` | ใช่ |
+| T-012 | ตัวอย่างงานจริงในแต่ละขั้นของ workflow | `#process` (`PR`) | ใช่ |
+| T-013 | แปลงรูปเป็น WebP + lazy-load, ตรวจ Lighthouse ≥ 85 | `assets/`, `index.html` | ไม่ |
+| T-014 | ตั้งค่า deploy (GitHub Pages หรือ Vercel) | repo settings | ไม่ (แต่ต้องให้เจ้าของเลือก) |
+| T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
+
+## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
+
+- รูปโปรไฟล์, resume PDF
+- รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study (โดยเฉพาะ SEO & AEO และ traffic โซเชียล)
+- สถานะ Movie Night #6 และ Store Campaign
+- ไฟล์ผลงานสำหรับ Creative playground, ใบรับรอง
+- ปีที่เรียนที่ถูกต้อง
+
+## Done
+
+| ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
+|---|---|---|---|---|
+| T-000 | ตั้ง repo + README/TASKS/CHANGELOG สำหรับ agent | Claude | 2026-12-16 | initial commit |

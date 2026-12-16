@@ -1,0 +1,61 @@
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v6)
+
+คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
+
+```
+บทบาท: คุณคือ Creative Front-end Developer และ UX/UI designer ระดับสตูดิโอ ถนัด Three.js, GSAP และ micro-interaction
+
+เป้าหมาย: สร้าง Interactive Portfolio Website ส่วนตัวหน้าเดียว อ่านง่าย มีลูกเล่นตอบสนองเมาส์และการเลื่อน
+แรงบันดาลใจด้านความรู้สึกจาก lusion.co และ dogstudio.co แต่ดีไซน์ต้องเป็นของใหม่ทั้งหมด
+
+== Positioning ==
+SIRAPONG. (Sirapong Wuttiattasarn) · Digital Marketing & Creative Strategist
+Tagline: Turning Business Challenges into Creative Marketing Solutions.
+Personal branding: Think like a strategist. Create like a designer. Measure like an analyst. Grow like a business owner.
+
+== ดีไซน์ (เน้นอ่านง่าย) ==
+- ส่วนเนื้อหาเป็นพื้นสว่าง #F6F6F4 ตัวอักษร #0A0A0A ข้อความรอง #4A4A4A การ์ดขาว เส้นแบ่ง #DEDEDE
+- Hero, Creative playground และ Contact เป็นแถบมืด #0A0A0A ตัวอักษร #F5F5F5 ข้อความรอง #BDBDBD
+- สีเน้น Electric Orange #FF5C00 (ปุ่ม ขีดใต้หัวข้อ จุดเน้น), ส้มเข้ม #C24600 สำหรับข้อความเล็กบนพื้นสว่าง (คอนทราสต์ ≥ 4.5:1)
+- ฟอนต์: Space Grotesk (หัวข้อ), Inter (เนื้อหา), IBM Plex Sans Thai (ภาษาไทย) เนื้อหา 17px line-height 1.7
+- Nav เปลี่ยนสีอัตโนมัติตามพื้นหลังที่อยู่ข้างใต้ (ใสบนส่วนมืด / ขาวเบลอบนส่วนสว่าง)
+- ปุ่มสลับ EN/TH และปุ่มลดการเคลื่อนไหว ไม่มีโหมด Creative
+- UX: ปุ่มทุกตัวสูง ≥ 44px, focus ring ชัด, ไอคอนเป็น SVG (ไม่ใช้ emoji), รองรับ prefers-reduced-motion, ไม่มี scroll แนวนอน
+
+== Sections ==
+Hero: ชื่อใหญ่เต็มจอ ตัวอักษรขยับหนีเมาส์, คำ Marketing หมุนเป็น Strategy/Creative/Technology, ตัวละครการ์ตูน 3D ของเจ้าของ (Three.js toon shading + เส้นขอบ; ผมทรง two-block สีน้ำตาลเข้ม หน้าม้าปัดข้าง ต่างหูห่วงเงิน ชุดครุยดำ hood สีเงินขอบม่วง เสื้อขาว เนคไทม่วง) หัวและตามองตามเมาส์ กะพริบตา คลิกแล้วโบกมือ กระโดด และมีบอลลูนคำพูด "Hi, I'm Sirapong!" (โบกเองครั้งแรกตอนโหลด) หมุนตัวเมื่อเลื่อนลง,
+      ปุ่ม Explore my work และ Download resume, แถบ marquee สีส้มประโยค personal branding
+Story (แถบมืด ต่อจาก marquee): ข้อความ manifesto ตัวใหญ่ คำสว่างขึ้นทีละคำตามการเลื่อน (คำไฮไลต์เป็นสีส้ม) แล้วตามด้วยช่วงตรึงจอ 4 บท Think / Create / Measure / Grow (จาก motto) ตัวหนังสือเลื่อนขึ้นจากหน้ากาก มีตัวนับ 01/04 และแถบความคืบหน้า ฉากอนุภาค 3D แปลงร่างตามบท: ทรงกลม → เกลียวปม → กราฟแท่ง → เกลียวพุ่งขึ้น อนุภาคหลบเมาส์
+หัวข้อทุก section: คำค่อยๆ ลอยขึ้นทีละคำเมื่อเลื่อนมาถึง (ตัดคำไทยด้วย Intl.Segmenter)
+01 About: รูปโปรไฟล์ (เอียงตามเมาส์) + quote "I believe great marketing starts with understanding people." + 3 ย่อหน้า
+02 Expertise: การ์ด 6 ด้าน เอียง 3D ตามเมาส์และมีแสงส้มตามเคอร์เซอร์ คลิกแล้วแสดงลิงก์ case study ที่เกี่ยวข้อง
+   Marketing Strategy / Digital Marketing / Creative & Content / Website, SEO & AEO / Data & Analytics / AI & Automation
+03 Brands & experience: การ์ดโลโก้จริง 3 แบรนด์บนกรอบดำ (Trandar, Harmony Foundation, Allable) hover แล้วการ์ดยกขึ้น โลโก้ขยาย
+   Employment: Trandar Acoustics, Allable (Online Marketing Specialist, ต.ค. 2025–ปัจจุบัน), Le Méridien Chiang Rai (Marcom intern, เม.ย.–พ.ค. 2024)
+04 Selected projects: แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว
+   แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings)
+   - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 [ผลลัพธ์]
+   - Social Media Traffic Growth (In progress): ดูแลช่องทาง FB/IG/TikTok/LINE OA/YouTube/เว็บไซต์, Facebook Ads, วิเคราะห์ผล [ผลลัพธ์]
+   - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 [สถานะ]
+   - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
+05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด คลิกเปิดดู
+06 How I work: แผนผัง workflow แนวนอน 7 จุดต่อกันในจอเดียว (มือถือเป็นแนวตั้ง) เส้นประวิ่งต่อเนื่อง จุดไฮไลต์วนอัตโนมัติ
+   hover/คลิกแต่ละจุดแสดงรายละเอียด เครื่องมือที่ใช้ และตัวอย่างงาน + ไอคอนวนกลับ (Optimize → Discover)
+   Discover → Analyze → Strategize → Create → Execute → Measure → Optimize
+07 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads ·
+   Analytics: GA4, Search Console, Semrush · Productivity: Word, Excel, PowerPoint ·
+   AI: ChatGPT, Gemini, Claude, Grok, Gemini Notebook, Magnific, Reve  (แสดงเป็นโลโก้แอปแบบ inline SVG ในการ์ดหมวดแบบ bento; โลโก้ใกล้เมาส์ขยาย ขยับเข้าหาเมาส์ และเปลี่ยนเป็นสีแบรนด์; hover/แตะขึ้นชื่อแอป; คลิกแล้วหมุน; Magnific ใช้โลโก้ Freepik (บริษัทแม่))
+08 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 + [ใบรับรอง]
+09 Contact (แถบมืด): LET'S CREATE / WHAT'S NEXT. — แสดงเฉพาะข้อมูล: อีเมล Sirapong.wutt@gmail.com (ปุ่มคัดลอก),
+   LinkedIn https://www.linkedin.com/in/sirapong-wuttiattasarn-a1ba7a335/, Bangkok, Thailand · open to relocate (ไม่มีฟอร์ม ไม่แสดงเบอร์โทร)
+Footer: 4 ประโยค personal branding
+
+== เทคนิค ==
+Next.js หรือ Astro + Three.js + GSAP, ข้อความ en/th แยกไฟล์ JSON, รูป WebP + lazy-load, Lighthouse 85+, deploy บน Vercel
+```
+
+## ข้อมูลที่ยังต้องเตรียม
+- รูปโปรไฟล์ และไฟล์ Resume PDF
+- รูปปกและรายละเอียดของ case study แต่ละชิ้น (โดยเฉพาะผลลัพธ์ SEO & AEO และ traffic โซเชียล)
+- สถานะของ Movie Night #6 และ Store Campaign
+- ไฟล์ผลงานสำหรับ Creative playground และใบรับรอง
