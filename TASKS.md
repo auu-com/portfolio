@@ -9,9 +9,10 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
+| T-001 | รูปโปรไฟล์จริงในส่วน About (พื้นขาว) | Claude | 2026-12-16 | PR T-001 |
 | T-023 | ท่ากระโดดชูกำปั้นสองข้างและยกเข่าคู่ | Codex | 2026-12-16 | [PR #7](https://github.com/sirapong-dotcom/portfolio/pull/7) |
 | T-022 | ย้ายแท็บสารบัญไปด้านซ้าย | Claude | 2026-12-16 | [PR #6](https://github.com/sirapong-dotcom/portfolio/pull/6) |
-| T-001 | ใส่รูปโปรไฟล์จริงแทน placeholder (ตัดคนข้างหลังออก พื้นขาว) | Claude | `task/T-001-profile-photo` | 2026-12-16 22:58 | `#about`, `assets/` |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -32,7 +33,7 @@
 
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
 
-- รูปโปรไฟล์, resume PDF
+- resume PDF
 - รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study (โดยเฉพาะ SEO & AEO และ traffic โซเชียล)
 - สถานะ Movie Night #6 และ Store Campaign
 - ไฟล์ผลงานสำหรับ Creative playground, ใบรับรอง
