@@ -10,6 +10,15 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-16 · T-027 · แทนส่วน "วิธีคิดของผม" ด้วย quote
+- ผู้ทำ: Claude
+- Section ที่แตะ: `#story`
+- เปลี่ยน:
+  - ลบ manifesto, ช่วง 4 บท Think/Create/Measure/Grow และอนุภาค 3D (`CHK`, `CHD`, `initStory`, `drawStory`, `#gl2`, key `mani`, `st_ch`)
+  - ใส่ quote ของ Aidan Cramer บนพื้นกระดาษ (SVG noise) ตามภาพที่เจ้าของส่ง ตรึงจอ 190vh (มือถือ 160vh)
+  - ไฮไลต์ม่วงบน "keep moving" กวาดตามการเลื่อน ผ่านตัวแปร CSS `--hp` ที่ตั้งใน `storyScroll()`
+- หมายเหตุ: quote เป็นภาษาอังกฤษในทั้งสองภาษา (`lang="en"`) หัวข้อซ่อน `st_lab` ยังใช้ในสารบัญ
+
 ## 2026-12-16 · T-026 · โลโก้ Magnific ของจริงใน Tools
 - ผู้ทำ: Claude
 - Section ที่แตะ: `#tools` (`LOGO["Magnific"]`)
