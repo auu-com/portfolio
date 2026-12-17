@@ -36,7 +36,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ (ยกเลิก T-012) | Claude | 2026-12-17 | PR (pending) |
+| T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ (ยกเลิก T-012) | Claude | 2026-12-17 | [PR #21](https://github.com/sirapong-dotcom/portfolio/pull/21) |
 | T-034 | ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll | Claude | 2026-12-17 | [PR #20](https://github.com/sirapong-dotcom/portfolio/pull/20) |
 | T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | 2026-12-17 | [PR #19](https://github.com/sirapong-dotcom/portfolio/pull/19) |
 | T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | 2026-12-16 | [PR #18](https://github.com/sirapong-dotcom/portfolio/pull/18) |
