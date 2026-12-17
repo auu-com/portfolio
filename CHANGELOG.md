@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-17 · T-035 · เอาส่วน How I work ออก
+- ผู้ทำ: Claude
+- Section ที่แตะ: `#process` (ลบ), nav, `TOCS`, เลข section
+- เปลี่ยน: ลบ workflow 7 ขั้น (`PR`, `PRT`, `setFlow`, CSS `.flow`/`.loop`/`.fdet`, key `n4`, `s6`, `pr_t`, `loop`, `ex_step`) และลิงก์ Process ใน nav ตามที่เจ้าของสั่ง; เรียงเลขใหม่ Tools 06, Education 07, Contact 08; ยกเลิก T-012
+- หมายเหตุ: อย่าใส่ส่วนนี้กลับมา (key `s7`–`s9` ยังใช้ชื่อเดิม)
+
 ## 2026-12-17 · T-034 · ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll
 - ผู้ทำ: Claude
 - Section ที่แตะ: `#story`
