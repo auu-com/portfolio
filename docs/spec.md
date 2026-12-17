@@ -43,7 +43,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    Things I made. → Graphic design มีการ์ดชุด Trandar ศาลาการเปรียญ วัดกลางบางปลาม้า ใช้ปลาม้า (4) เป็นปก เมื่อกรองเหลือชิ้นเดียวให้ปกอยู่กับที่
    แสดงรูปย่อ WebP 480×600 แบบ lazy เปิดแกลเลอรีแล้วจึงโหลดภาพเต็ม 1080×1350 เริ่มที่ภาพ (5) ต่อด้วย (6) และ (7) กลับไปดูปกเต็มได้ เลือกรูปย่อ ปัดซ้ายขวา กดปุ่มหรือลูกศรคีย์บอร์ด ปิดด้วย Esc ปุ่มปิด หรือแตะพื้นหลัง
    Things I made. → Video production แสดงการ์ดสนามยิงปืนพันระวังของ Trandar Acoustics ใช้เฟรมแรกเป็นปก WebP และระบุความยาว 1:32 กดแล้วเล่น MP4 720p ใน dialog ผ่าน video controls และ playsinline ใช้ได้ทั้ง 3D และ Grid หยุดและคืนทรัพยากรเมื่อปิด ใช้ไฟล์เว็บที่แทนเบอร์โทรท้ายคลิปด้วยเว็บไซต์แล้วเท่านั้น
-06 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads ·
+06 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads, YouTube, TikTok, LinkedIn, Website ·
    Analytics: GA4, Search Console, Semrush · Productivity: Word, Excel, PowerPoint ·
    AI: ChatGPT, Gemini, Claude, Grok, Gemini Notebook, Magnific, Reve  (แสดงเป็นโลโก้แอปแบบ inline SVG ในการ์ดหมวดแบบ bento; โลโก้ใกล้เมาส์ขยาย ขยับเข้าหาเมาส์ และเปลี่ยนเป็นสีแบรนด์; hover/แตะขึ้นชื่อแอป; คลิกแล้วหมุน; Magnific ใช้โลโก้ Freepik (บริษัทแม่))
 07 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 ปี 2021–2025 เกียรตินิยมอันดับสอง + รางวัลเรียนดี 2566/2567 + ใบรับรอง 7 ใบ (Marriotternship, CMU MOOC 4 วิชา, ภาษาจีนกลาง 30 ชม., CMU-eGrad A2) · ทุกการ์ดกดดูรูปใบประกาศได้ (dialog, รูปปิดรหัสนักศึกษา/เกรดแล้ว)
