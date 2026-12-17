@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v16 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v17 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -32,6 +32,7 @@
 .
 ├── index.html        ← เว็บทั้งหมด (CSS อยู่ใน <style>, JS อยู่ใน <script> ท้ายไฟล์)
 ├── assets/
+│   ├── playground/        ← ปกย่อและภาพชุดวัดกลางบางปลาม้า (WebP)
 │   ├── auu-walk.webp      ← ภาพเดินสี่เฟรมเรียงแนวนอน
 │   ├── auu-sit.webp       ← ท่านั่งห้อยขา
 │   ├── auu-jump.webp      ← กระโดดชูกำปั้นและยกเข่าทั้งสองข้าง
@@ -65,7 +66,7 @@
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
 | 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ |
-| 05 | `#playground` | มืด | วงแหวน 3D ลากหมุนได้ / สลับ Grid (ตอนนี้เป็น tile ตัวอย่าง) |
+| 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design เปิดดูชุดวัดกลางบางปลาม้าได้ 4 ภาพ หมวดอื่นยังเป็นตัวอย่าง |
 | 06 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
 | 07 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |
 | 08 | `#contact` | มืด | อีเมล (ปุ่มคัดลอก), LinkedIn, ที่อยู่ระดับเมือง |
@@ -80,7 +81,7 @@
 | `EX` | 6 ด้านความเชี่ยวชาญ + id ของ project ที่เกี่ยวข้อง |
 | `BR`, `TL` | การ์ดแบรนด์ (`BR[i][6]` = สีพิกเซลหลังโลโก้) และ timeline การทำงาน |
 | `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study (`img` ปกเต็ม และ `thumb` รูปย่อ), หัวข้อ 9 ส่วนของ panel |
-| `CATS`, `WG`, `WORKS` | หมวดและ tile ของ Creative playground |
+| `CATS`, `WG`, `WORKS` | หมวด สีตัวอย่าง และผลงานใน Creative playground ชุดภาพใช้ `title` EN/TH, `thumb` และ `images` แต่ละรูปเก็บชื่อไฟล์ WebP โดยไม่รวมนามสกุลกับ alt EN/TH ใน `openAlbum()` ภาพแรกเป็นปก เปิดที่ภาพถัดไป |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
 | `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร; `CERT[].img` / `AWARD[i][2]` = รูปใน `assets/certs/` เปิดใน `dialog#certView` (รูปต้องปิดรหัสนักศึกษา/เกรดก่อน) |
 | `MOTTO` | ข้อความใน marquee และ motto |
