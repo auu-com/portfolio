@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-17 · T-038 · เพิ่ม YouTube, TikTok, LinkedIn, Website ในเครื่องมือ Marketing
+- ผู้ทำ: Claude
+- Section ที่แตะ: `#tools` (`TOOLS`, `LOGO`)
+- เปลี่ยน: เพิ่ม 4 โลโก้ใน Marketing (path จาก simple-icons 8.15.0 สำหรับ YouTube/TikTok/LinkedIn และ MDI `web` สำหรับ Website) สีแบรนด์ #FF0000 / #000000 / #0A66C2 / #2563EB
+
 ## 2026-12-17 · T-037 · ชื่อภาษาไทยเมื่อเปลี่ยนเป็น TH
 - ผู้ทำ: Claude
 - Section ที่แตะ: `#hero` (`#name`), โลโก้ nav (`#logoN`), footer (`#footN`)
