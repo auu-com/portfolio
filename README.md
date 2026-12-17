@@ -21,7 +21,7 @@
 ## Tech stack
 
 - **ไฟล์เดียว** `index.html` (HTML + CSS + JS แบบ vanilla ในไฟล์เดียว ไม่มี build step)
-- **Three.js r128** จาก CDN (`cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`) โหลดด้วย `defer` สำหรับอนุภาคใน Hero และอนุภาคใน Story ซึ่งเริ่มสร้างเมื่อเลื่อนเข้าใกล้ช่วง 4 บท วงแหวนใน Playground ใช้ CSS 3D
+- **Three.js r128** จาก CDN (`cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`) โหลดด้วย `defer` สำหรับอนุภาคใน Hero วงแหวนใน Playground ใช้ CSS 3D
 - **Google Fonts**: Space Grotesk (หัวข้อ), Inter (เนื้อหา), IBM Plex Sans Thai (ภาษาไทย)
 - ไม่ใช้ GSAP/Lenis ในเวอร์ชันนี้ (แอนิเมชันเขียนเองด้วย `requestAnimationFrame` + IntersectionObserver)
 - แผนอนาคตในสเปก: ย้ายไป Next.js/Astro + GSAP และแยกข้อความ i18n เป็น JSON (ยังไม่ได้ทำ)
@@ -60,7 +60,7 @@
 | ลำดับ | `id` | พื้น | เนื้อหา |
 |---|---|---|---|
 | – | `#hero` | มืด | ชื่อใหญ่ตัวอักษรหนีเมาส์, คำหมุน Marketing/Strategy/Creative/Technology, ตัวละครพิกเซลเดิน นั่ง และนอนบนชื่อ สลับกับยืนถือบัตร auu. คลิก แตะ หรือใช้คีย์บอร์ดเพื่อกระโดดทักทายที่เดิม ลากเพื่อยื้อและหิ้ว ปล่อยเพื่อตกกลับบนชื่อ, marquee สีส้ม |
-| – | `#story` | มืด | quote ของ Aidan Cramer (key `mani`, อังกฤษทั้งสองภาษา) คำสว่างทีละคำ "keep moving" เป็นสีส้ม + ช่วงตรึงจอ 4 บท Think / Create / Measure / Grow พร้อมอนุภาค 3D แปลงร่าง |
+| – | `#story` | มืด | quote ของ Aidan Cramer (key `mani`, อังกฤษทั้งสองภาษา) คำสว่างทีละคำ "keep moving" เป็นสีส้ม |
 | 01 | `#about` | สว่าง | ภาพชูสองนิ้วพื้นโปร่งใส (`assets/about-sirapong.webp`) บนพิกเซลสีขาวที่ตอบสนองต่อเมาส์และสัมผัส (`initAboutPixels`, canvas) + quote + 3 ย่อหน้า |
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
@@ -85,7 +85,7 @@
 | `PR`, `PRT` | ขั้นตอน workflow |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
 | `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร; `CERT[].img` / `AWARD[i][2]` = รูปใน `assets/certs/` เปิดใน `dialog#certView` (รูปต้องปิดรหัสนักศึกษา/เกรดก่อน) |
-| `CHK`, `CHD`, `MOTTO` | 4 บทในส่วน Story |
+| `MOTTO` | ข้อความใน marquee และ motto |
 | `TOCS` | รายการสารบัญด้านข้าง: `[id ของ section, key ข้อความใน T]` |
 | ฟังก์ชันหลัก | `render()`, `setLang()`, `showProjects()`, `openCase()`, `buildWorks()`, `storyScroll()`, `tocUpd()` (สารบัญ), `fitRoute()` (ตำแหน่งบนชื่อ), `showPose()` (ท่าและเฟรมเดิน), `poseMe()`, `jumpHere()`, `pull()`, `letGo()`, `updateAction()`, `greet()`, `frame()` (render loop) |
 
