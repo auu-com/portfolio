@@ -37,7 +37,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | 2026-12-17 | PR (pending) |
+| T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | 2026-12-17 | [PR #19](https://github.com/sirapong-dotcom/portfolio/pull/19) |
 | T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | 2026-12-16 | [PR #18](https://github.com/sirapong-dotcom/portfolio/pull/18) |
 | T-031 | โลโก้ Le Méridien ไฟล์จริง | Claude | 2026-12-16 | [PR #17](https://github.com/sirapong-dotcom/portfolio/pull/17) |
 | T-030 | Brands เลื่อนแนวนอน + Le Méridien + พื้นพิกเซลสีตามโลโก้ | Claude | 2026-12-16 | [PR #16](https://github.com/sirapong-dotcom/portfolio/pull/16) |
