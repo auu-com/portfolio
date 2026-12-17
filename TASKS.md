@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-038 | เพิ่ม YouTube, LinkedIn, TikTok, Website ในเครื่องมือ Marketing | Claude | task/T-038-marketing-tools | 2026-12-17 | `#tools` (`TOOLS`, `LOGO`) |
 
 ## Backlog
 
