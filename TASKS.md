@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-036 | เพิ่มวิดีโอสนามยิงปืนพันระวังใน Video production | Codex | `task/T-036-video-production` | 2026-12-17 10:40 ICT | `#playground` ใน `index.html`, `assets/playground/`, `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
 
 ## Backlog
 
