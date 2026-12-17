@@ -410,7 +410,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 <body>
 <div id="prog"></div>
 <header class="nav" id="nav">
- <a class="logo" href="#hero">SIRAPONG<i>.</i></a>
+ <a class="logo" href="#hero"><span id="logoN">SIRAPONG</span><i>.</i></a>
  <ul>
   <li><a href="#about" data-i="n1">About</a></li><li><a href="#expertise" data-i="n2">Expertise</a></li><li><a href="#work" data-i="n3">Work</a></li><li><a href="#contact" data-i="n5">Contact ↗</a></li>
  </ul>
@@ -576,7 +576,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 </section>
 <footer>
  <div class="motto" id="motto"></div>
- <div class="foot"><span>© 2026 Sirapong Wuttiattasarn</span><span data-i="foot"></span></div>
+ <div class="foot"><span>© 2026 <span id="footN">Sirapong Wuttiattasarn</span></span><span data-i="foot"></span></div>
 </footer>
 
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mT"><div class="sheet" id="sheet"></div></div>
@@ -693,7 +693,7 @@ const cover=(p,src=p.img)=>src?`url(${src}) center/cover no-repeat`:grad(p.g);
 const thumbnail=p=>p.img?`<img class="th" src="${p.thumb||p.img}" alt="" loading="lazy" decoding="async">`:`<span class="th" style="background:${grad(p.g)}"><i>IMG</i></span>`;
 
 $('#name').innerHTML='SIRAPONG.'.split('').map(c=>`<span aria-hidden="true">${c}</span>`).join('');
-const letters=$$('#name span');
+let letters=$$('#name span');
 
 const cur=$('#cur'),dot=$('#dot'),peek=$('#peek');
 let mx,my,cx,cy,px,py,hasPointer=false;
@@ -1018,7 +1018,13 @@ brEl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'
  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(!movedB&&Math.abs(dx)>5){movedB=true;brEl.classList.add('drag')}if(movedB)brEl.scrollLeft=sl-dx});
  addEventListener('pointerup',()=>{if(!down)return;down=false;if(movedB){const st=brStep(),tgt=Math.round(brEl.scrollLeft/st)*st;brEl.classList.remove('drag');brEl.scrollTo({left:tgt,behavior:calm?'auto':'smooth'})}});
 }
-function setLang(l){lang=l;$('#lEn').setAttribute('aria-pressed',l==='en');$('#lTh').setAttribute('aria-pressed',l==='th');render()}
+// Name follows the language: SIRAPONG. / ศิรพงษ์. (T-037)
+function setName(){
+ const th=lang==='th',txt=th?'ศิรพงษ์':'SIRAPONG',seg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter('th',{granularity:'grapheme'}).segment(txt)].map(x=>x.segment):[...txt];
+ nameLine.innerHTML=[...seg,'.'].map(c=>`<span aria-hidden="true">${c}</span>`).join('');nameLine.append(baseline);nameLine.setAttribute('aria-label',txt+'.');
+ letters=$$('#name span');$('#logoN').textContent=txt;$('#footN').textContent=th?'ศิรพงษ์ วุฒิอรรถสาร':'Sirapong Wuttiattasarn';fitRoute();
+}
+function setLang(l){lang=l;$('#lEn').setAttribute('aria-pressed',l==='en');$('#lTh').setAttribute('aria-pressed',l==='th');render();setName()}
 $('#lEn').onclick=()=>setLang('en');$('#lTh').onclick=()=>setLang('th');
 $('#icoMotion').onclick=()=>{calm=!calm;document.body.classList.toggle('calm',calm);$('#icoMotion').setAttribute('aria-pressed',calm);resetPose();storyScroll();if(!calm)requestAnimationFrame(frame)};
 $('#resume').onclick=()=>{$('#resNote').textContent=t('res_note')};
@@ -1090,16 +1096,16 @@ function loadPoses(){
 function fitRoute(){
  const style=getComputedStyle(nameLine);
  measure.font=style.fontWeight+' '+style.fontSize+' '+style.fontFamily;
- const caps=measure.measureText('H').actualBoundingBoxAscent;
+ const caps=measure.measureText(lang==='th'?'ร':'H').actualBoundingBoxAscent;
  floor=baseline.getBoundingClientRect().top-caps-stage.getBoundingClientRect().bottom;
  const center=i=>letters[i].offsetLeft+letters[i].offsetWidth/2+nameLine.offsetParent.offsetLeft;
- const middle=(center(0)+center(7))/2;
+ const last=letters.length-2,middle=(center(0)+center(last))/2;
  unit=Math.min(stage.clientHeight+floor,innerWidth*.52,410);
  ground=stage.getBoundingClientRect().bottom-hero.getBoundingClientRect().top+floor;
- minX=Math.max(unit*.4+4,center(0));maxX=Math.min(stage.clientWidth-unit*.4-4,center(7));
+ minX=Math.max(unit*.4+4,center(0));maxX=Math.min(stage.clientWidth-unit*.4-4,center(last));
  if(action)action.x=clamp(action.x,minX,maxX);
  sitHeight=Math.min(unit*.87,parseFloat(style.fontSize)*2.1);
- const left=Math.max(center(2),unit*.53+10),right=Math.min(center(6),stage.clientWidth-unit*.53-10);
+ const left=Math.max(center(Math.round(last*2/7)),unit*.53+10),right=Math.min(center(Math.round(last*6/7)),stage.clientWidth-unit*.53-10);
  const walk=(from,to)=>['walk',from,to,Math.max(1,Math.abs(to-from)/(unit*.96))];
  const rest=(pose,x,seconds)=>[pose,x,x,seconds];
  route=[rest('stand',middle,2.5),walk(middle,right),rest('sit',right,3.4),

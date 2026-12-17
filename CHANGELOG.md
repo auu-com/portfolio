@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-17 · T-037 · ชื่อภาษาไทยเมื่อเปลี่ยนเป็น TH
+- ผู้ทำ: Claude
+- Section ที่แตะ: `#hero` (`#name`), โลโก้ nav (`#logoN`), footer (`#footN`)
+- เปลี่ยน: `setName()` เรียกใน `setLang()` สร้างตัวอักษรชื่อใหม่ (`SIRAPONG.` / `ศิรพงษ์.` แยกตาม grapheme) แล้วคำนวณเส้นทางตัวละครพิกเซลใหม่; `letters` เป็น `let`; `fitRoute()` ใช้ดัชนีตัวสุดท้ายตามจำนวนตัวอักษรแทนเลขตายตัว และวัดความสูงตัวอักษรด้วย "ร" เมื่อเป็นไทย; footer ไทยเป็น "ศิรพงษ์ วุฒิอรรถสาร"
+
 ## 2026-12-17 · v18 · T-036 · วิดีโอสนามยิงปืนพันระวัง
 - ผู้ทำ Codex · [PR #23](https://github.com/sirapong-dotcom/portfolio/pull/23)
 - แก้ `#playground` ใน `index.html`, เพิ่มปก WebP และ MP4 ใน `assets/playground/` และอัปเดต `README.md`, `docs/spec.md`, `TASKS.md`

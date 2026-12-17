@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-037 | ชื่อภาษาไทย "ศิรพงษ์" เมื่อเปลี่ยนเป็น TH | Claude | task/T-037-thai-name | 2026-12-17 | `#hero`, nav, footer |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -35,6 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-037 | ชื่อภาษาไทย "ศิรพงษ์" เมื่อเปลี่ยนเป็น TH | Claude | 2026-12-17 | PR (pending) |
 | T-036 | เล่นวิดีโอสนามยิงปืนพันระวังใน Video production | Codex | 2026-12-17 | [PR #23](https://github.com/sirapong-dotcom/portfolio/pull/23) |
 | T-009 | เพิ่มแกลเลอรี Graphic design ชุดวัดกลางบางปลาม้าใน Things I made. | Codex | 2026-12-17 | [PR #22](https://github.com/sirapong-dotcom/portfolio/pull/22) |
 | T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ (ยกเลิก T-012) | Claude | 2026-12-17 | [PR #21](https://github.com/sirapong-dotcom/portfolio/pull/21) |
