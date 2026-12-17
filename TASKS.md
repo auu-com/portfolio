@@ -35,7 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-038 | เพิ่ม YouTube, TikTok, LinkedIn, Website ในเครื่องมือ Marketing | Claude | 2026-12-17 | PR (pending) |
+| T-038 | เพิ่ม YouTube, TikTok, LinkedIn, Website ในเครื่องมือ Marketing | Claude | 2026-12-17 | [PR #25](https://github.com/sirapong-dotcom/portfolio/pull/25) |
 | T-037 | ชื่อภาษาไทย "ศิรพงษ์" เมื่อเปลี่ยนเป็น TH | Claude | 2026-12-17 | [PR #24](https://github.com/sirapong-dotcom/portfolio/pull/24) |
 | T-036 | เล่นวิดีโอสนามยิงปืนพันระวังใน Video production | Codex | 2026-12-17 | [PR #23](https://github.com/sirapong-dotcom/portfolio/pull/23) |
 | T-009 | เพิ่มแกลเลอรี Graphic design ชุดวัดกลางบางปลาม้าใน Things I made. | Codex | 2026-12-17 | [PR #22](https://github.com/sirapong-dotcom/portfolio/pull/22) |
