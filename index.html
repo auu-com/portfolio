@@ -277,28 +277,9 @@ h2.t.seen .hw,body.calm h2.t .hw{transform:none;opacity:1}
 .mlab i{width:8px;height:8px;border-radius:50%;background:var(--acc)}
 .mtxt{font:600 clamp(30px,4.6vw,66px)/1.12 "Space Grotesk","IBM Plex Sans Thai",sans-serif;letter-spacing:-.02em;max-width:22ch;margin:0}
 .mby{margin:28px 0 0;font:500 14px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#bdbdbd}
+html[lang=th] .mtxt{line-height:1.35}
 .mtxt .mw{color:#3d3d3d;transition:color .4s}
 .mtxt .mw.lit{color:#f5f5f5}.mtxt .mw.a.lit{color:var(--acc)}
-.chap{position:relative;height:440vh}
-.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-#gl2{position:absolute;inset:0;width:100%;height:100%;display:block}
-.chui{position:relative;height:100%;max-width:1200px;margin-inline:auto;padding:0 max(5vw,18px);display:flex;flex-direction:column;justify-content:center;pointer-events:none}
-.chn{font:500 15px "Space Grotesk",sans-serif;color:#bdbdbd;margin-bottom:20px}.chn b{color:var(--acc);font-weight:600}
-.chs{position:relative;min-height:clamp(240px,30vw,340px);max-width:min(600px,54%)}
-.chs article{position:absolute;inset:0}
-.chs .k{display:block;font-size:14px;color:#bdbdbd;margin-bottom:12px;opacity:0;transition:opacity .4s}
-.chs h3{font:600 clamp(40px,6.2vw,92px)/1.02 "Space Grotesk","IBM Plex Sans Thai",sans-serif;letter-spacing:-.03em;margin:0 0 22px;color:#f5f5f5}
-.chs h3 b{color:var(--acc);font-weight:600}
-.chs .ln{display:block;overflow:hidden;padding:.14em 0 .12em;margin-top:-.14em}
-html[lang=th] .chs h3{line-height:1.3;font-size:clamp(36px,5.4vw,80px)}html[lang=th] .mtxt{line-height:1.35}
-.chs .ln>span{display:block;transform:translateY(110%);transition:transform .5s cubic-bezier(.5,0,.75,0)}
-.chs p{color:#d0d0d0;font-size:clamp(16px,1.4vw,19px);max-width:40ch;margin:0;opacity:0;transform:translateY(14px);transition:opacity .3s,transform .4s}
-.chs article.on .k{opacity:1}
-.chs article.on .ln>span{transform:none;transition:transform .9s cubic-bezier(.2,.8,.2,1) .15s}
-.chs article.on p{opacity:1;transform:none;transition:opacity .6s .45s,transform .8s cubic-bezier(.2,.8,.2,1) .45s}
-.chbar{display:flex;gap:8px;margin-top:30px}
-.chbar i{width:48px;height:3px;background:#333;border-radius:3px;overflow:hidden;position:relative}
-.chbar i::after{content:"";position:absolute;inset:0;background:var(--acc);transform:scaleX(var(--p,0));transform-origin:left}
 .bub{position:absolute;left:0;top:0;z-index:2;pointer-events:none;background:#fff;color:#0a0a0a;font:600 15px "Space Grotesk","IBM Plex Sans Thai",sans-serif;padding:10px 14px;border-radius:16px 16px 16px 4px;white-space:nowrap;opacity:0;transform:translate(-10%,-100%) scale(.8);transform-origin:0 100%;transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
 .bub.on{opacity:1;transform:translate(-10%,-100%) scale(1)}
 .hhint{position:absolute;right:max(5vw,18px);top:96px;z-index:2;font-size:13px;color:#bdbdbd;display:flex;gap:8px;align-items:center}
@@ -306,7 +287,7 @@ html[lang=th] .chs h3{line-height:1.3;font-size:clamp(36px,5.4vw,80px)}html[lang
 @keyframes hp{50%{transform:scale(1.8);opacity:.4}}
 #bub{top:var(--bubble-y);transform:translateY(-100%)}
 @media(max-width:620px){.pixel-stage{margin-top:140px;flex-basis:185px}#bub{top:-18px;border-radius:16px}}
-@media(max-width:820px){.chui{justify-content:flex-end;padding-bottom:11vh}.chs{max-width:100%;min-height:230px}.hhint{display:none}}
+@media(max-width:820px){.hhint{display:none}}
 /* tools */
 .tbox{position:relative;border:1px solid var(--line);border-radius:28px;background:var(--card);padding:clamp(18px,3vw,34px);overflow:hidden}
 .tbox::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--x,50%) var(--y,50%),rgba(255,92,0,.09),transparent 60%)}
@@ -466,9 +447,6 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 
 <section id="story" class="dark story">
  <div class="mani"><div class="wrap"><div class="mlab"><i></i><span data-i="st_lab"></span></div><p class="mtxt" id="mtxt" lang="en"></p><p class="mby">Aidan Cramer</p></div></div>
- <div class="chap" id="chap"><div class="pin"><canvas id="gl2" aria-hidden="true"></canvas>
-  <div class="chui"><div class="chn"><b id="chN">01</b> / 04 · <span data-i="st_ch"></span></div><div class="chs" id="chs" aria-live="polite"></div><div class="chbar" id="chbar"><i></i><i></i><i></i><i></i></div></div>
- </div></div>
 </section>
 
 <section id="about" class="band">
@@ -609,7 +587,7 @@ s3:'Brands & experience',br_t:'Who I have worked with.',br_h:'Drag or swipe to s
 s4:'Selected projects',pj_t:'Case studies.',all:'All',
 s5:'Creative playground',pg_t:'Things I made.',pg_hint:'Drag to spin. Click a piece to open it.',ph_works:'Sample tiles · add real works',
 s6:'Working process',pr_t:'How I work.',loop:'Repeat: insights from Optimize feed the next Discover',ex_step:'Example of real work for this step goes here.',
-s7:'Tools & technology',tl_t:'What I work with.',tl_h:'Move your cursor across the logos. Tap or click one to see its name.',tl_n:'tools',tl_g:'categories',st_lab:'How I think',toc_t:'Contents',toc_n:'sections',toc_h:'Intro',st_ch:'My approach',hello:'Make Sirapong jump and say hello',h_hint:'Click to jump · Drag to pick me up',hi:"Hi, I'm Sirapong!",mani:'Success isn’t linear. It’s built on pivots, failures, and reinvention. Adapt, learn, and <b>keep moving.</b>',
+s7:'Tools & technology',tl_t:'What I work with.',tl_h:'Move your cursor across the logos. Tap or click one to see its name.',tl_n:'tools',tl_g:'categories',st_lab:'How I think',toc_t:'Contents',toc_n:'sections',toc_h:'Intro',hello:'Make Sirapong jump and say hello',h_hint:'Click to jump · Drag to pick me up',hi:"Hi, I'm Sirapong!",mani:'Success isn’t linear. It’s built on pivots, failures, and reinvention. Adapt, learn, and <b>keep moving.</b>',
 s8:'Education & certificates',ed_t:'Always learning.',ed_k:'Bachelor of Business Administration',ed_u:'Chiang Mai University',ed_d:'Major in Marketing, minor in Mass Communication · 2021–2025 · Second-class honours.',ed_c:'Certificates & courses',ed_a:'Honours & awards',cv_v:'View certificate',cv_vs:'View certificates',cv_x:'Close',cv_p:'Previous',cv_n:'Next',cv_alt:'Certificate',cv_note:'Personal details such as student ID and grades are hidden.',
 s9:'Contact',ct_p:'Have a project in mind or an opportunity to discuss? I would love to hear from you.',c_mail:'Email',c_loc:'Based in',b_copy:'Copy',copied:'Copied.',copyFail:'Could not copy. Email: Sirapong.wutt@gmail.com',foot:'Mockup v6 · dashed items are placeholders',
 close:'Close',wait:'Awaiting details.'},
@@ -624,7 +602,7 @@ s3:'แบรนด์และประสบการณ์',br_t:'แบร�
 s4:'ผลงานเด่น',pj_t:'Case studies',all:'ทั้งหมด',
 s5:'Creative playground',pg_t:'งานสร้างสรรค์อื่นๆ',pg_hint:'ลากเพื่อหมุน กดที่ชิ้นงานเพื่อเปิดดู',ph_works:'ตัวอย่าง · ใส่ผลงานจริง',
 s6:'กระบวนการทำงาน',pr_t:'ผมทำงานอย่างไร',loop:'วนซ้ำ: สิ่งที่ได้จากการปรับปรุง กลับไปเป็นจุดเริ่มของรอบถัดไป',ex_step:'ใส่ตัวอย่างงานจริงของขั้นตอนนี้',
-s7:'เครื่องมือ',tl_t:'เครื่องมือที่ใช้ได้',tl_h:'ลองเลื่อนเมาส์ผ่านโลโก้ แตะหรือคลิกเพื่อดูชื่อเครื่องมือ',tl_n:'เครื่องมือ',tl_g:'หมวด',st_lab:'วิธีคิดของผม',toc_t:'สารบัญ',toc_n:'ส่วน',toc_h:'หน้าแรก',st_ch:'แนวทางการทำงาน',hello:'ให้ตัวละครกระโดดทักทาย',h_hint:'คลิกเพื่อกระโดด · ลากเพื่อหิ้วผม',hi:'สวัสดีครับ!',mani:'Success isn’t linear. It’s built on pivots, failures, and reinvention. Adapt, learn, and <b>keep moving.</b>',
+s7:'เครื่องมือ',tl_t:'เครื่องมือที่ใช้ได้',tl_h:'ลองเลื่อนเมาส์ผ่านโลโก้ แตะหรือคลิกเพื่อดูชื่อเครื่องมือ',tl_n:'เครื่องมือ',tl_g:'หมวด',st_lab:'วิธีคิดของผม',toc_t:'สารบัญ',toc_n:'ส่วน',toc_h:'หน้าแรก',hello:'ให้ตัวละครกระโดดทักทาย',h_hint:'คลิกเพื่อกระโดด · ลากเพื่อหิ้วผม',hi:'สวัสดีครับ!',mani:'Success isn’t linear. It’s built on pivots, failures, and reinvention. Adapt, learn, and <b>keep moving.</b>',
 s8:'การศึกษาและใบรับรอง',ed_t:'เรียนรู้ไม่หยุด',ed_k:'บริหารธุรกิจบัณฑิต',ed_u:'มหาวิทยาลัยเชียงใหม่',ed_d:'สาขาการตลาด วิชาโทนิเทศศาสตร์ · 2021–2025 · เกียรตินิยมอันดับสอง',ed_c:'ใบรับรองและหลักสูตร',ed_a:'เกียรตินิยมและรางวัล',cv_v:'ดูใบประกาศ',cv_vs:'ดูใบประกาศ',cv_x:'ปิด',cv_p:'ก่อนหน้า',cv_n:'ถัดไป',cv_alt:'ใบประกาศ',cv_note:'ซ่อนข้อมูลส่วนตัว เช่น รหัสนักศึกษาและผลการเรียน',
 s9:'ติดต่อ',ct_p:'มีโปรเจกต์หรือโอกาสที่อยากคุยกัน ทักมาได้เลยครับ',c_mail:'อีเมล',c_loc:'ที่อยู่',b_copy:'คัดลอก',copied:'คัดลอกแล้ว',copyFail:'คัดลอกไม่ได้ อีเมลคือ Sirapong.wutt@gmail.com',foot:'ม็อคอัพ v6 · กรอบเส้นประคือข้อมูลที่รอใส่',
 close:'ปิด',wait:'รอรายละเอียด'}};
@@ -677,9 +655,6 @@ const CERT=[
  {img:['chinese-tourism'],k:'train',t:['Chinese for Tourism and Services (30 hours)','ภาษาจีนกลางเพื่อการท่องเที่ยวและบริการ (30 ชั่วโมง)'],o:['Department of Skill Development, Ministry of Labour','กรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน'],d:['May 2025','พ.ค. 2568']},
  {img:['cmu-egrad'],k:'lang',t:['CMU-eGrad English Proficiency · CEFR A2','CMU-eGrad ภาษาอังกฤษ · CEFR A2'],o:['Chiang Mai University','มหาวิทยาลัยเชียงใหม่'],d:['Sep 2024','ก.ย. 2567']}];
 const TOCS=[['hero','toc_h'],['story','st_lab'],['about','s1'],['expertise','s2'],['brands','s3'],['work','s4'],['playground','s5'],['process','s6'],['tools','s7'],['education','s8'],['contact','s9']];let tocI=-1;
-const CHK=[['Think','คิด'],['Create','สร้างสรรค์'],['Measure','วัดผล'],['Grow','เติบโต']];
-const CHD=[['Research the market, the audience and the data before deciding anything.','ศึกษาตลาด กลุ่มเป้าหมาย และข้อมูล ก่อนตัดสินใจทุกอย่าง'],['Turn insight into content, campaigns and visuals people want to see.','เปลี่ยน insight เป็นคอนเทนต์ แคมเปญ และงานภาพที่คนอยากดู'],['Track every channel with GA4, Search Console and clear KPIs.','ติดตามทุกช่องทางด้วย GA4, Search Console และ KPI ที่ชัดเจน'],['Test, learn and scale what works for the business.','ทดลอง เรียนรู้ และขยายสิ่งที่ได้ผลให้ธุรกิจเติบโต']];
-let chI=0;
 const words=(html,cls)=>html.split(/(<b>.*?<\/b>)/).map(p=>{const b=/^<b>/.test(p),tx=p.replace(/<\/?b>/g,'');const sg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter(lang,{granularity:'word'}).segment(tx)].map(x=>x.segment):tx.split(/(\s+)/);return sg.map(x=>!x||/^\s+$/.test(x)?x:`<span class="${cls}${b?' a':''}">${x}</span>`).join('')}).join('');
 const MOTTO=[['Think like a <b>strategist.</b>','คิดอย่าง<b>นักกลยุทธ์</b>'],['Create like a <b>designer.</b>','สร้างสรรค์อย่าง<b>นักออกแบบ</b>'],['Measure like an <b>analyst.</b>','วัดผลอย่าง<b>นักวิเคราะห์</b>'],['Grow like a <b>business owner.</b>','มองการเติบโตอย่าง<b>เจ้าของธุรกิจ</b>']];
 
@@ -773,7 +748,6 @@ function render(){
  $$('h2.t').forEach(h=>{if(!/</.test(h.innerHTML)){h.innerHTML=words(h.innerHTML,'hw');h.querySelectorAll('.hw').forEach((w,i)=>w.style.setProperty('--d',i))}});
  $('#mtxt').innerHTML=words(t('mani'),'mw');
  $('#tocList').innerHTML=TOCS.map(([id,k],i)=>`<li><a href="#${id}" data-s="${i}"><span class="lb"><b>${String(i+1).padStart(2,'0')}</b>${t(k).replace(/<[^>]+>/g,'')}</span><i aria-hidden="true"></i></a></li>`).join('');$('#tocTot').textContent=$('#tocTot2').textContent=TOCS.length;tocI=-1;
- $('#chs').innerHTML=MOTTO.map((m,i)=>`<article class="${i===chI?'on':''}" ${i===chI?'':'aria-hidden="true"'}><span class="k">0${i+1} · ${L(...CHK[i])}</span><h3><span class="ln"><span>${L(m[0],m[1])}</span></span></h3><p>${L(...CHD[i])}</p></article>`).join('');
  $('#ex').innerHTML=EX.map((e,i)=>`<button type="button" class="spot" aria-expanded="false" data-x="${i}"><span class="k">0${i+1}</span><h3>${e[0]}</h3><p>${e[1]}</p><span class="go">${t('ex_go')}</span></button>`).join('');
  $('#exOut').innerHTML=`<span class="small">${t('ex_none')}</span>`;
  $('#br').innerHTML=BR.map((b,i)=>`<li data-b="${i}" class="spot"><div class="lg"><canvas aria-hidden="true"></canvas><img src="${b[1]}" alt="${b[0]} logo" loading="lazy" decoding="async"></div><h3>${b[0]}</h3><div class="sector">${L(b[2],b[3])}</div><ul>${b[4].map(x=>`<li class="pill">${x}</li>`).join('')}</ul></li>`).join('');
@@ -939,48 +913,11 @@ $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText('Sirapong.w
 const RW=['Marketing','Strategy','Creative','Technology'];let rwi=0;
 setInterval(()=>{if(calm)return;const box=$('#rot'),old=box.firstElementChild;old.classList.add('out');rwi=(rwi+1)%RW.length;setTimeout(()=>{box.innerHTML=`<span class="in">${RW[rwi]}</span>`;requestAnimationFrame(()=>requestAnimationFrame(()=>{const n=box.firstElementChild;if(n)n.classList.remove('in')}))},380)},2200);
 
-/* story: manifesto + pinned chapters */
-const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sstep=(a,b,x)=>{x=clamp((x-a)/(b-a));return x*x*(3-2*x)};
-const chap=$('#chap'),cw2=[1,0,0,0],tw2=[1,0,0,0];let chapVis=false,g2=null,sc2,cm2,pts2,pm2;
+/* story: manifesto words light up on scroll */
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 function storyScroll(){
  const mt=$('#mtxt'),r=mt.getBoundingClientRect(),sp=mt.querySelectorAll('.mw'),n=Math.round(clamp((innerHeight*.85-r.top)/(r.height+innerHeight*.35))*sp.length);sp.forEach((x,i)=>x.classList.toggle('lit',i<n));
- const c=chap.getBoundingClientRect(),P=clamp(-c.top/Math.max(1,c.height-innerHeight)),s4=P*4,idx=Math.min(3,Math.floor(s4));
- $$('#chbar i').forEach((b,i)=>b.style.setProperty('--p',clamp(s4-i).toFixed(3)));
- if(idx!==chI){chI=idx;$('#chN').textContent='0'+(idx+1);$$('#chs article').forEach((a,i)=>{a.classList.toggle('on',i===idx);a.toggleAttribute('aria-hidden',i!==idx)})}
- const sv=clamp(s4-.5,0,2.999),k=Math.floor(sv),e=sstep(.3,.7,sv-k);tw2.fill(0);tw2[k]=1-e;tw2[k+1]=e;
- if(calm&&g2){for(let i=0;i<4;i++)cw2[i]=tw2[i];drawStory(2)}
 }
-function initStory(){
- try{g2=new THREE.WebGLRenderer({canvas:$('#gl2'),antialias:false,alpha:true})}catch(e){return}
- g2.setPixelRatio(Math.min(devicePixelRatio,2));sc2=new THREE.Scene();cm2=new THREE.PerspectiveCamera(45,1,.1,100);cm2.position.z=7;
- const N=innerWidth<820?2600:4200,A=[0,1,2,3].map(()=>new Float32Array(N*3)),sd=new Float32Array(N),R=Math.random,TAU=Math.PI*2;
- const BH=[1.1,1.6,1.35,2.2,2.75,3.4];
- for(let i=0;i<N;i++){
-  sd[i]=R();
-  const y0=1-2*(i+.5)/N,rr=Math.sqrt(1-y0*y0),th=i*2.39996,ra=1.75+(R()-.5)*.08;A[0].set([Math.cos(th)*rr*ra,y0*ra,Math.sin(th)*rr*ra],i*3);
-  const tk=R()*TAU,kr=1.15+.5*Math.cos(3*tk),j=()=>(R()-.5)*.22;A[1].set([kr*Math.cos(2*tk)+j(),kr*Math.sin(2*tk)+j(),.55*Math.sin(3*tk)+j()],i*3);
-  const b=i%6,h=BH[b];A[2].set([-2+b*.8+(R()-.5)*.44,-1.75+R()*h,(R()-.5)*.44],i*3);
-  const u=R(),ang=u*TAU*3.2,gr=.15+1.45*u;const q=R()*.5*(.4+u);A[3].set([Math.cos(ang)*gr+(R()-.5)*q,-1.8+u*3.6+(R()-.5)*.25,Math.sin(ang)*gr+(R()-.5)*q],i*3);
- }
- const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(A[0],3));['a1','a2','a3'].forEach((n,i)=>g.setAttribute(n,new THREE.BufferAttribute(A[i+1],3)));g.setAttribute('sd',new THREE.BufferAttribute(sd,1));
- pm2=new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{w:{value:new THREE.Vector4(1,0,0,0)},t:{value:0},ps:{value:3*Math.min(devicePixelRatio,2)},m:{value:new THREE.Vector2(99,99)}},
-  vertexShader:`uniform vec4 w;uniform float t,ps;uniform vec2 m;attribute vec3 a1,a2,a3;attribute float sd;varying float vS;varying float vA;
-  void main(){vec3 p=position*w.x+a1*w.y+a2*w.z+a3*w.w;float mx=1.-max(max(w.x,w.y),max(w.z,w.w));
-  p+=vec3(sin(t*.9+sd*40.),cos(t*.8+sd*31.),sin(t*.7+sd*17.))*(.025+mx*.9);
-  vec4 wp=modelMatrix*vec4(p,1.);vec2 d=wp.xy-m;float f=exp(-dot(d,d)*1.8)*.75;wp.xy+=normalize(d+.0001)*f;
-  vec4 mv=viewMatrix*wp;gl_Position=projectionMatrix*mv;gl_PointSize=ps*(.55+sd)*(7./-mv.z);vS=sd;vA=f;}`,
-  fragmentShader:`varying float vS;varying float vA;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;
-  vec3 c=mix(vec3(1.,.36,0.),vec3(.95),step(.6,vS));c=mix(c,vec3(1.,.62,.3),clamp(vA*1.4,0.,1.));gl_FragColor=vec4(c,smoothstep(.5,.15,d));}`});
- pts2=new THREE.Points(g,pm2);sc2.add(pts2);
- const pin=$('#chap .pin'),size2=()=>{const w=pin.clientWidth,h=pin.clientHeight;g2.setSize(w,h,false);cm2.aspect=w/h;cm2.updateProjectionMatrix();const wide=w>820;pts2.position.set(wide?2.1:0,wide?0:1.25,0);pts2.scale.setScalar(wide?1:.62);if(calm)drawStory(2)};
- new ResizeObserver(size2).observe(pin);size2();
- pin.addEventListener('pointermove',e=>{const r=pin.getBoundingClientRect(),hh=Math.tan(22.5*Math.PI/180)*7;pm2.uniforms.m.value.set(((e.clientX-r.left)/r.width*2-1)*hh*cm2.aspect,-((e.clientY-r.top)/r.height*2-1)*hh);if(calm)drawStory(2)});
- pin.addEventListener('pointerleave',()=>{pm2.uniforms.m.value.set(99,99);if(calm)drawStory(2)});
- storyScroll();
- new IntersectionObserver(es=>{chapVis=es[0].isIntersecting}).observe(chap);
-}
-function drawStory(tt){if(!g2)return;for(let i=0;i<4;i++)cw2[i]+=(tw2[i]-cw2[i])*(calm?1:.1);pm2.uniforms.w.value.set(...cw2);pm2.uniforms.t.value=tt;
- pts2.rotation.y=tt*.12+tmx*.35;pts2.rotation.x=tmy*.2+(cw2[2]>.5?-.08:0);g2.render(sc2,cm2)}
 
 /* table of contents */
 const toc=$('#toc'),tocBtn=$('#tocBtn');
@@ -1246,11 +1183,6 @@ const heroObs=new IntersectionObserver(es=>{heroVis=es[0].isIntersecting});heroO
 document.addEventListener('DOMContentLoaded',()=>{
  if(!window.THREE)return;
  requestAnimationFrame(initHero);
- new IntersectionObserver((entries,observer)=>{
-  if(!entries[0].isIntersecting)return;
-  observer.disconnect();
-  initStory();
- },{rootMargin:'200px 0px'}).observe(chap);
 });
 
 const t0=performance.now();
@@ -1264,7 +1196,6 @@ function frame(now){
  if(!drag){ringV*=.95;ringA+=ringV+(Math.abs(ringV)<.05?.08:0)}
  $('#ring').style.transform=`rotateX(-6deg) rotateY(${ringA}deg)`;
  if(heroVis&&!calm){tmx+=((mx/innerWidth-.5)*2-tmx)*.05;tmy+=((my/innerHeight-.5)*2-tmy)*.05;poseMe(tt)}
- if(g2&&chapVis)drawStory(tt);
  if(!calm)requestAnimationFrame(frame);
 }
 render();

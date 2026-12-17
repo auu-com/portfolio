@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-17 · T-033 · เอาส่วน My approach ออก
+- ผู้ทำ: Claude
+- Section ที่แตะ: `#story`
+- เปลี่ยน: ลบช่วงตรึงจอ 4 บท Think/Create/Measure/Grow และอนุภาค 3D (`#chap`, `#gl2`, `CHK`, `CHD`, `initStory`, `drawStory`, key `st_ch`) ตามที่เจ้าของสั่ง เหลือ quote Aidan Cramer ที่คำสว่างทีละคำ
+- หมายเหตุ: อย่าใส่ 4 บทนี้กลับมา; `MOTTO` ยังใช้ใน marquee
+
 ## 2026-12-16 · T-032 · โลโก้ Le Méridien เป็น SVG ให้คม
 - ผู้ทำ: Claude
 - Section ที่แตะ: `assets/logo-lemeridien.svg` (ลบ `.webp`), `BR`
