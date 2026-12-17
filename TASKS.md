@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-034 | ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll | Claude | task/T-034-keep-moving | 2026-12-17 | `#story` |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -37,6 +37,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-034 | ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll | Claude | 2026-12-17 | PR (pending) |
 | T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | 2026-12-17 | [PR #19](https://github.com/sirapong-dotcom/portfolio/pull/19) |
 | T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | 2026-12-16 | [PR #18](https://github.com/sirapong-dotcom/portfolio/pull/18) |
 | T-031 | โลโก้ Le Méridien ไฟล์จริง | Claude | 2026-12-16 | [PR #17](https://github.com/sirapong-dotcom/portfolio/pull/17) |

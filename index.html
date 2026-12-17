@@ -280,6 +280,8 @@ h2.t.seen .hw,body.calm h2.t .hw{transform:none;opacity:1}
 html[lang=th] .mtxt{line-height:1.35}
 .mtxt .mw{color:#3d3d3d;transition:color .4s}
 .mtxt .mw.lit{color:#f5f5f5}.mtxt .mw.a.lit{color:var(--acc)}
+.mhl{color:inherit;background:linear-gradient(#9676C8,#9676C8) no-repeat 0 0/calc(var(--hp,0)*100%) 100%;padding:0 .08em;margin:0 -.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.mhl .mw.a.lit{color:#fff}
 .bub{position:absolute;left:0;top:0;z-index:2;pointer-events:none;background:#fff;color:#0a0a0a;font:600 15px "Space Grotesk","IBM Plex Sans Thai",sans-serif;padding:10px 14px;border-radius:16px 16px 16px 4px;white-space:nowrap;opacity:0;transform:translate(-10%,-100%) scale(.8);transform-origin:0 100%;transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
 .bub.on{opacity:1;transform:translate(-10%,-100%) scale(1)}
 .hhint{position:absolute;right:max(5vw,18px);top:96px;z-index:2;font-size:13px;color:#bdbdbd;display:flex;gap:8px;align-items:center}
@@ -747,6 +749,7 @@ function render(){
  $$('[data-i]').forEach(e=>{e.innerHTML=t(e.dataset.i)});
  $$('h2.t').forEach(h=>{if(!/</.test(h.innerHTML)){h.innerHTML=words(h.innerHTML,'hw');h.querySelectorAll('.hw').forEach((w,i)=>w.style.setProperty('--d',i))}});
  $('#mtxt').innerHTML=words(t('mani'),'mw');
+ {const hs=$$('#mtxt .mw.a');if(hs.length){const r=document.createRange();r.setStartBefore(hs[0]);r.setEndAfter(hs[hs.length-1]);const m=document.createElement('mark');m.className='mhl';r.surroundContents(m)}}
  $('#tocList').innerHTML=TOCS.map(([id,k],i)=>`<li><a href="#${id}" data-s="${i}"><span class="lb"><b>${String(i+1).padStart(2,'0')}</b>${t(k).replace(/<[^>]+>/g,'')}</span><i aria-hidden="true"></i></a></li>`).join('');$('#tocTot').textContent=$('#tocTot2').textContent=TOCS.length;tocI=-1;
  $('#ex').innerHTML=EX.map((e,i)=>`<button type="button" class="spot" aria-expanded="false" data-x="${i}"><span class="k">0${i+1}</span><h3>${e[0]}</h3><p>${e[1]}</p><span class="go">${t('ex_go')}</span></button>`).join('');
  $('#exOut').innerHTML=`<span class="small">${t('ex_none')}</span>`;
@@ -906,7 +909,7 @@ brEl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'
 }
 function setLang(l){lang=l;$('#lEn').setAttribute('aria-pressed',l==='en');$('#lTh').setAttribute('aria-pressed',l==='th');render()}
 $('#lEn').onclick=()=>setLang('en');$('#lTh').onclick=()=>setLang('th');
-$('#icoMotion').onclick=()=>{calm=!calm;document.body.classList.toggle('calm',calm);$('#icoMotion').setAttribute('aria-pressed',calm);resetPose();if(!calm)requestAnimationFrame(frame)};
+$('#icoMotion').onclick=()=>{calm=!calm;document.body.classList.toggle('calm',calm);$('#icoMotion').setAttribute('aria-pressed',calm);resetPose();storyScroll();if(!calm)requestAnimationFrame(frame)};
 $('#resume').onclick=()=>{$('#resNote').textContent=t('res_note')};
 $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText('Sirapong.wutt@gmail.com');$('#copied').textContent=t('copied')}catch(e){$('#copied').textContent=t('copyFail')}};
 
@@ -916,6 +919,7 @@ setInterval(()=>{if(calm)return;const box=$('#rot'),old=box.firstElementChild;ol
 /* story: manifesto words light up on scroll */
 const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 function storyScroll(){
+ const hl=$('#mtxt .mhl');if(hl){if(calm)hl.style.setProperty('--hp',1);else{const b=hl.getBoundingClientRect();hl.style.setProperty('--hp',clamp((innerHeight*.62-b.top)/(innerHeight*.32)).toFixed(3))}}
  const mt=$('#mtxt'),r=mt.getBoundingClientRect(),sp=mt.querySelectorAll('.mw'),n=Math.round(clamp((innerHeight*.85-r.top)/(r.height+innerHeight*.35))*sp.length);sp.forEach((x,i)=>x.classList.toggle('lit',i<n));
 }
 
