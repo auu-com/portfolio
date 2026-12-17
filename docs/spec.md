@@ -40,14 +40,11 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 [สถานะ]
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
 05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด คลิกเปิดดู
-06 How I work: แผนผัง workflow แนวนอน 7 จุดต่อกันในจอเดียว (มือถือเป็นแนวตั้ง) เส้นประวิ่งต่อเนื่อง จุดไฮไลต์วนอัตโนมัติ
-   hover/คลิกแต่ละจุดแสดงรายละเอียด เครื่องมือที่ใช้ และตัวอย่างงาน + ไอคอนวนกลับ (Optimize → Discover)
-   Discover → Analyze → Strategize → Create → Execute → Measure → Optimize
-07 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads ·
+06 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads ·
    Analytics: GA4, Search Console, Semrush · Productivity: Word, Excel, PowerPoint ·
    AI: ChatGPT, Gemini, Claude, Grok, Gemini Notebook, Magnific, Reve  (แสดงเป็นโลโก้แอปแบบ inline SVG ในการ์ดหมวดแบบ bento; โลโก้ใกล้เมาส์ขยาย ขยับเข้าหาเมาส์ และเปลี่ยนเป็นสีแบรนด์; hover/แตะขึ้นชื่อแอป; คลิกแล้วหมุน; Magnific ใช้โลโก้ Freepik (บริษัทแม่))
-08 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 ปี 2021–2025 เกียรตินิยมอันดับสอง + รางวัลเรียนดี 2566/2567 + ใบรับรอง 7 ใบ (Marriotternship, CMU MOOC 4 วิชา, ภาษาจีนกลาง 30 ชม., CMU-eGrad A2) · ทุกการ์ดกดดูรูปใบประกาศได้ (dialog, รูปปิดรหัสนักศึกษา/เกรดแล้ว)
-09 Contact (แถบมืด): LET'S CREATE / WHAT'S NEXT. — แสดงเฉพาะข้อมูล: อีเมล Sirapong.wutt@gmail.com (ปุ่มคัดลอก),
+07 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 ปี 2021–2025 เกียรตินิยมอันดับสอง + รางวัลเรียนดี 2566/2567 + ใบรับรอง 7 ใบ (Marriotternship, CMU MOOC 4 วิชา, ภาษาจีนกลาง 30 ชม., CMU-eGrad A2) · ทุกการ์ดกดดูรูปใบประกาศได้ (dialog, รูปปิดรหัสนักศึกษา/เกรดแล้ว)
+08 Contact (แถบมืด): LET'S CREATE / WHAT'S NEXT. — แสดงเฉพาะข้อมูล: อีเมล Sirapong.wutt@gmail.com (ปุ่มคัดลอก),
    LinkedIn https://www.linkedin.com/in/sirapong-wuttiattasarn-a1ba7a335/, Bangkok, Thailand · open to relocate (ไม่มีฟอร์ม ไม่แสดงเบอร์โทร)
 Footer: 4 ประโยค personal branding
 

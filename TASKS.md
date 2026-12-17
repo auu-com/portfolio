@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ | Claude | task/T-035-remove-process | 2026-12-17 | `#process`, nav, TOC |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -23,7 +23,6 @@
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
 | T-008 | รูปปก case study ที่ยังไม่มี (ทุกโปรเจกต์ยกเว้น Rocket) | `#work`, `assets/` | ใช่ |
 | T-009 | ใส่ผลงานจริงใน Creative playground แทน tile ตัวอย่าง | `#playground` (`WORKS`), `assets/` | ใช่ |
-| T-012 | ตัวอย่างงานจริงในแต่ละขั้นของ workflow | `#process` (`PR`) | ใช่ |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
@@ -37,6 +36,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ (ยกเลิก T-012) | Claude | 2026-12-17 | PR (pending) |
 | T-034 | ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll | Claude | 2026-12-17 | [PR #20](https://github.com/sirapong-dotcom/portfolio/pull/20) |
 | T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | 2026-12-17 | [PR #19](https://github.com/sirapong-dotcom/portfolio/pull/19) |
 | T-032 | โลโก้ Le Méridien เป็น SVG ให้คม | Claude | 2026-12-16 | [PR #18](https://github.com/sirapong-dotcom/portfolio/pull/18) |
