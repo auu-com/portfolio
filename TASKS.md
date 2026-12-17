@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ | Claude | task/T-035-remove-process | 2026-12-17 | `#process`, nav, TOC |
 
 ## Backlog
 
