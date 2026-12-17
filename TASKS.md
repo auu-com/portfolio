@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-009 | เพิ่มชุดวัดกลางบางปลาม้าใน Graphic Design | Codex | `task/T-009-wat-klang` | 2026-12-17 10:09 ICT | `#playground` ใน `index.html`, `assets/playground/`, `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
 
 ## Backlog
 
@@ -22,7 +22,6 @@
 | T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
 | T-008 | รูปปก case study ที่ยังไม่มี (ทุกโปรเจกต์ยกเว้น Rocket) | `#work`, `assets/` | ใช่ |
-| T-009 | ใส่ผลงานจริงใน Creative playground แทน tile ตัวอย่าง | `#playground` (`WORKS`), `assets/` | ใช่ |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
