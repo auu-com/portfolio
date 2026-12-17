@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | task/T-033-remove-approach | 2026-12-17 | `#story` |
 
 ## Backlog
 
