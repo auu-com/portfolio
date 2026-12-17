@@ -35,6 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-036 | เล่นวิดีโอสนามยิงปืนพันระวังใน Video production | Codex | 2026-12-17 | [PR #23](https://github.com/sirapong-dotcom/portfolio/pull/23) |
 | T-009 | เพิ่มแกลเลอรี Graphic design ชุดวัดกลางบางปลาม้าใน Things I made. | Codex | 2026-12-17 | [PR #22](https://github.com/sirapong-dotcom/portfolio/pull/22) |
 | T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ (ยกเลิก T-012) | Claude | 2026-12-17 | [PR #21](https://github.com/sirapong-dotcom/portfolio/pull/21) |
 | T-034 | ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll | Claude | 2026-12-17 | [PR #20](https://github.com/sirapong-dotcom/portfolio/pull/20) |

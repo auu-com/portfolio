@@ -10,6 +10,14 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-17 · v18 · T-036 · วิดีโอสนามยิงปืนพันระวัง
+- ผู้ทำ Codex · [PR #23](https://github.com/sirapong-dotcom/portfolio/pull/23)
+- แก้ `#playground` ใน `index.html`, เพิ่มปก WebP และ MP4 ใน `assets/playground/` และอัปเดต `README.md`, `docs/spec.md`, `TASKS.md`
+- เพิ่มการ์ด Video production ใน 3D และ Grid กดเพื่อโหลดและเล่นคลิปผ่านตัวควบคุมของเบราว์เซอร์ หยุดเสียงและยกเลิกการโหลดเมื่อปิด
+- ไฟล์เว็บ 1280×720 ความยาว 1:32 ขนาด 38,286,495 ไบต์ คงเสียงต้นฉบับ แทนเบอร์โทรบนการ์ดท้ายคลิปด้วยเว็บไซต์ Trandar
+- ทดสอบ Chrome บน localhost ที่ 320, 375, 812 และ 1440 พิกเซล ทั้ง EN/TH ตรวจการเล่น เลื่อนเวลา ปิด เปิดใหม่ ลดการเคลื่อนไหว และแกลเลอรีเดิม ไม่พบ console error หรือการเลื่อนแนวนอน
+- Lighthouse บน localhost โหมดละ 3 รอบ Performance มือถือ 91, 99, 99 มัธยฐาน 99 และเดสก์ท็อป 100, 99, 100 มัธยฐาน 100
+
 ## 2026-12-17 · v17 · T-009 · กราฟิกชุดวัดกลางบางปลาม้า
 - ผู้ทำ Codex · [PR #22](https://github.com/sirapong-dotcom/portfolio/pull/22)
 - แก้ `#playground` ใน `index.html`, เพิ่ม WebP ใน `assets/playground/` และอัปเดต `README.md`, `docs/spec.md`, `TASKS.md`
