@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v17)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v18)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -42,6 +42,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด คลิกเปิดดู
    Things I made. → Graphic design มีการ์ดชุด Trandar ศาลาการเปรียญ วัดกลางบางปลาม้า ใช้ปลาม้า (4) เป็นปก เมื่อกรองเหลือชิ้นเดียวให้ปกอยู่กับที่
    แสดงรูปย่อ WebP 480×600 แบบ lazy เปิดแกลเลอรีแล้วจึงโหลดภาพเต็ม 1080×1350 เริ่มที่ภาพ (5) ต่อด้วย (6) และ (7) กลับไปดูปกเต็มได้ เลือกรูปย่อ ปัดซ้ายขวา กดปุ่มหรือลูกศรคีย์บอร์ด ปิดด้วย Esc ปุ่มปิด หรือแตะพื้นหลัง
+   Things I made. → Video production แสดงการ์ดสนามยิงปืนพันระวังของ Trandar Acoustics ใช้เฟรมแรกเป็นปก WebP และระบุความยาว 1:32 กดแล้วเล่น MP4 720p ใน dialog ผ่าน video controls และ playsinline ใช้ได้ทั้ง 3D และ Grid หยุดและคืนทรัพยากรเมื่อปิด ใช้ไฟล์เว็บที่แทนเบอร์โทรท้ายคลิปด้วยเว็บไซต์แล้วเท่านั้น
 06 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads ·
    Analytics: GA4, Search Console, Semrush · Productivity: Word, Excel, PowerPoint ·
    AI: ChatGPT, Gemini, Claude, Grok, Gemini Notebook, Magnific, Reve  (แสดงเป็นโลโก้แอปแบบ inline SVG ในการ์ดหมวดแบบ bento; โลโก้ใกล้เมาส์ขยาย ขยับเข้าหาเมาส์ และเปลี่ยนเป็นสีแบรนด์; hover/แตะขึ้นชื่อแอป; คลิกแล้วหมุน; Magnific ใช้โลโก้ Freepik (บริษัทแม่))
@@ -51,7 +52,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-v17 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+v18 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 เริ่มฉาก Hero หลัง DOM พร้อม และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
 ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL โหลด auu-walk.webp (4 เฟรม), auu-sit.webp, auu-sleep.webp, auu-jump.webp, auu-resist.webp และ auu-carry.webp หลังภาพท่ายืนเมื่อเปิดการเคลื่อนไหว ปรับตำแหน่งตามฟอนต์และพื้นที่แสดงชื่อ ใช้ Three.js สำหรับอนุภาคพื้นหลัง
 โลโก้แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
