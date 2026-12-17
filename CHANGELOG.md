@@ -10,6 +10,13 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-17 · v17 · T-009 · กราฟิกชุดวัดกลางบางปลาม้า
+- ผู้ทำ Codex · [PR #22](https://github.com/sirapong-dotcom/portfolio/pull/22)
+- แก้ `#playground` ใน `index.html`, เพิ่ม WebP ใน `assets/playground/` และอัปเดต `README.md`, `docs/spec.md`, `TASKS.md`
+- แทนการ์ดตัวอย่างใน Graphic design ด้วยผลงาน Trandar ชุดเดียวทั้ง 3D และ Grid ใช้ภาพที่ 2 เป็นปก เปิดที่ภาพถัดไป เลือกดูทั้ง 4 ภาพได้ด้วยภาพย่อ ปุ่ม ลูกศรคีย์บอร์ด หรือปัดบนจอสัมผัส
+- ทดสอบ Chrome บน localhost ที่ความกว้าง 320, 375, 812 และ 1440 พิกเซล ทั้ง EN/TH และโหมดลดการเคลื่อนไหว ไม่พบ console error หรือการเลื่อนแนวนอน โหลดภาพเต็มเมื่อเปิดแกลเลอรี
+- Lighthouse บน localhost โหมดละ 3 รอบ Performance มือถือ 93, 86, 94 มัธยฐาน 93 และเดสก์ท็อป 100, 100, 99 มัธยฐาน 100
+
 ## 2026-12-17 · T-035 · เอาส่วน How I work ออก
 - ผู้ทำ: Claude
 - Section ที่แตะ: `#process` (ลบ), nav, `TOCS`, เลข section

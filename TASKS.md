@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-009 | เพิ่มชุดวัดกลางบางปลาม้าใน Graphic Design | Codex | `task/T-009-wat-klang` | 2026-12-17 10:09 ICT | `#playground` ใน `index.html`, `assets/playground/`, `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -29,12 +29,13 @@
 - resume PDF
 - รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study (โดยเฉพาะ SEO & AEO และ traffic โซเชียล)
 - สถานะ Movie Night #6 และ Store Campaign
-- ไฟล์ผลงานสำหรับ Creative playground
+- ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
 ## Done
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-009 | เพิ่มแกลเลอรี Graphic design ชุดวัดกลางบางปลาม้าใน Things I made. | Codex | 2026-12-17 | [PR #22](https://github.com/sirapong-dotcom/portfolio/pull/22) |
 | T-035 | เอาส่วน How I work ออก + เรียงเลขใหม่ (ยกเลิก T-012) | Claude | 2026-12-17 | [PR #21](https://github.com/sirapong-dotcom/portfolio/pull/21) |
 | T-034 | ไฮไลต์ "keep moving" ค่อยๆ เลื่อนตาม scroll | Claude | 2026-12-17 | [PR #20](https://github.com/sirapong-dotcom/portfolio/pull/20) |
 | T-033 | เอาส่วน My approach (4 บท + อนุภาค) ออก | Claude | 2026-12-17 | [PR #19](https://github.com/sirapong-dotcom/portfolio/pull/19) |
