@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-039 | ตัวละครพิกเซลวิ่งตามหัวข้อสารบัญ (ต่อจาก task/T-032-toc-walker) | Codex | `task/T-039-toc-runner` | 2026-12-18 11:38 ICT | `#toc` ใน `index.html`, `README.md`, `docs/spec.md`, `TASKS.md`, `CHANGELOG.md` |
 
 ## Backlog
 
