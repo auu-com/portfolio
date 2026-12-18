@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-044 | แยกกราฟิก Trandar 6 ภาพเป็นผลงานเดี่ยว | Codex | `task/T-044-separate-graphics` | 2026-12-18 13:34 | `#playground`, `assets/playground`, README, spec, TASKS, CHANGELOG |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -35,6 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-044 | แยกกราฟิก Trandar 6 ภาพเป็นผลงานเดี่ยว | Codex | 2026-12-18 | [e3da30a](https://github.com/sirapong-dotcom/portfolio/commit/e3da30af9151c6655a3258e6cdd880cd991dd583) |
 | T-043 | การ์ด Playground ขนาดเท่ากัน | Claude | 2026-12-18 | [PR #30](https://github.com/sirapong-dotcom/portfolio/pull/30) |
 | T-042 | ปกอัลบั้มเต็มกรอบ | Codex | 2026-12-18 | [commit](https://github.com/sirapong-dotcom/portfolio/commit/4c68b86c67d74298249f4f7616205dd8290df523) |
 | T-041 | กราฟิก Trandar 6 ภาพ | Codex | 2026-12-18 | [PR #28](https://github.com/sirapong-dotcom/portfolio/pull/28) |
