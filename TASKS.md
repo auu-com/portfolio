@@ -9,14 +9,13 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | Claude | `claude/project-thread-dwp1i2` | 2026-12-18 20:58 | `#work` (`PJ.seo`), CHANGELOG, TASKS, docs/spec.md |
 
 ## Backlog
 
 | ID | งาน | แตะ section/ไฟล์ | ต้องรอข้อมูลจากเจ้าของ? |
 |---|---|---|---|
 | T-002 | เชื่อมปุ่ม Download resume กับไฟล์ PDF จริง | `#hero`, `assets/` | ใช่ (resume PDF) |
-| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | `#work` (`PJ.seo`) | ใช่ (ตัวเลข) |
 | T-004 | ใส่ผลลัพธ์จริงของ Social Media Traffic Growth | `#work` (`PJ.social`) | ใช่ (ตัวเลข) |
 | T-005 | กรอกรายละเอียด + สถานะ Harmony Movie Night #6 | `#work` (`PJ.movie`) | ใช่ |
 | T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
