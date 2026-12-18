@@ -41,7 +41,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    - Social Media Traffic Growth (In progress): ดูแลช่องทาง FB/IG/TikTok/LINE OA/YouTube/เว็บไซต์, Facebook Ads, วิเคราะห์ผล [ผลลัพธ์]
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 [สถานะ]
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
-05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด คลิกเปิดดู
+05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด (All works / Graphic design / Video production / Social media content) คลิกเปิดดู
    Things I made. → การ์ดทุกใบในวงแหวนและ Grid ขนาดเท่ากัน (4:5) ปกอัลบั้มแสดงภาพเต็มไม่ตัดข้อความ ส่วนที่เหลือของกรอบเติมด้วยภาพเดียวกันแบบเบลอ (T-043)
    Graphic design แสดงกราฟิก Trandar เป็นการ์ดเดี่ยว 6 ใบตามลำดับ dBphon S50, ZIVANA, VOKE, dBphon บรรจุภัณฑ์ใหม่, HEPLAR และ FocusF ใช้ภาพย่อ WebP กว้าง 480px กดดูภาพเต็มทีละชิ้นตามสัดส่วนต้นฉบับ มีชื่อและคำบรรยาย EN/TH ไม่มีตัวนับหรือแถบเลื่อนภาพ
    ชุด Trandar ศาลาการเปรียญ วัดกลางบางปลาม้า ใช้ปลาม้า (4) เป็นปก

@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · T-051 · เอาหมวด Playground ที่ไม่ใช้ออก
+- ผู้ทำ: Claude
+- Section ที่แตะ: #playground (`CATS`, ตัวอย่างการ์ด, ปุ่ม `#cats`), README.md, docs/spec.md, TASKS.md
+- เปลี่ยน: เอาหมวด Photography, Motion graphics, AI creative, Experimental และการ์ดตัวอย่างของหมวดเหล่านี้ออกตามที่เจ้าของสั่ง เหลือ All works, Graphic design, Video production, Social media content
+- หมายเหตุ: ใน `CATS` ตั้งเป็น `null` แทนการลบ เพื่อไม่ต้องเปลี่ยนเลข `WORKS[].c` ห้ามใส่หมวดเหล่านี้กลับ
+
 ## 2026-12-18 · v23 · T-050 · ปกตัวอักษร SEO&AEO
 - Codex ปรับ #work ใน index.html, README.md, docs/spec.md และ TASKS.md · [PR #38](https://github.com/auu-com/portfolio/pull/38)
 - ใช้ข้อความจริงบนพื้นดำและเส้นส้มในภาพย่อ พรีวิว และรายละเอียด โดยไม่โหลดไฟล์ภาพเพิ่ม ตรวจ Chrome 1440px และ 375px EN/TH รวมโหมดลดการเคลื่อนไหว ไม่พบ console error

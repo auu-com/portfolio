@@ -34,10 +34,11 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-051 | เอาหมวด Experimental, AI creative, Motion graphics, Photography ออกจาก Playground | Claude | 2026-12-18 | [PR #39](https://github.com/auu-com/portfolio/pull/39) |
 | T-050 | ปกตัวอักษร SEO&AEO | Codex | 2026-12-18 | [PR #38](https://github.com/auu-com/portfolio/pull/38) |
 | T-049 | เพิ่มวิดีโอ Trandar 8 คลิปและเลื่อนโหลดการ์ด | Codex | 2026-12-18 | [PR #37](https://github.com/auu-com/portfolio/pull/37) |
 | T-048 | ลดขนาดคลิปสนามยิงปืนพันระวัง | Codex | 2026-12-18 | [PR #36](https://github.com/auu-com/portfolio/pull/36) |
-| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | Claude | 2026-12-18 | branch `claude/project-thread-dwp1i2` |
+| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | Claude | 2026-12-18 | [PR #35](https://github.com/auu-com/portfolio/pull/35) |
 | T-047 | เพิ่ม Crafted by Trandar ใน Video production | Codex | 2026-12-18 | [PR #34](https://github.com/auu-com/portfolio/pull/34) |
 | T-045 | ปกและแกลเลอรี Harmony Rocket to the Star 2026 | Codex | 2026-12-18 | [5fc5ff4](https://github.com/sirapong-dotcom/portfolio/commit/5fc5ff44a01f55208a58d367fd1375341737e3ea) |
 | T-044 | แยกกราฟิก Trandar 6 ภาพเป็นผลงานเดี่ยว | Codex | 2026-12-18 | [e3da30a](https://github.com/sirapong-dotcom/portfolio/commit/e3da30af9151c6655a3258e6cdd880cd991dd583) |
