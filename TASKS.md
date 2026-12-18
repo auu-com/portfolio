@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-043 | การ์ดใน Playground ขนาดเท่ากัน | Claude | task/T-043-equal-cards | 2026-12-18 13:35 | `#playground` CSS |
 
 ## Backlog
 
