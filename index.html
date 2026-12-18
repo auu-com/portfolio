@@ -214,7 +214,7 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 #grid .tile{position:relative;left:auto;top:auto;width:auto;height:auto;aspect-ratio:4/5}
 .grid #ringWrap{display:none}.grid #grid{display:grid}
 .tile.album{padding:0;background:#1c1c1c;-webkit-tap-highlight-color:transparent}
-.album::before{content:"";position:absolute;inset:-24px;background:var(--bg) center/cover;filter:blur(18px) brightness(.55);pointer-events:none}
+.album::before{content:"";position:absolute;inset:-24px;background:var(--cover,none) center/cover;filter:blur(18px) brightness(.55);pointer-events:none}
 .album img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
 .album .count{position:absolute;top:10px;right:10px;display:flex;align-items:center;gap:5px;border-radius:20px;padding:3px 9px;background:#0a0a0ad9;font-weight:600;z-index:1}
 #pgw:not(.grid) #ringWrap.single{display:grid;place-items:center;cursor:auto;height:auto}
@@ -240,6 +240,7 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 #albumView{width:min(780px,calc(100vw - 20px));max-width:none}
 #albumView .cv-bd{padding:0;touch-action:pan-y pinch-zoom}
 #albumView .cv-bd img{max-height:calc(100dvh - 190px);object-fit:contain;border-radius:0;background:transparent}
+#albumView:has(.cv-nav[hidden]) .cv-bd img{max-height:calc(100dvh - 115px);aspect-ratio:auto}
 #albumView .cv-nav{gap:clamp(4px,1vw,12px);padding:10px 4px}
 #albumView .preview{height:55px;border-radius:6px;overflow:hidden;padding:0;opacity:.6}
 #albumView .preview[aria-pressed=true]{opacity:1;border:2px solid var(--acc)}
@@ -679,26 +680,29 @@ const CSH=[['Project overview','ภาพรวมโปรเจกต์'],['T
 const CATS=['All works','Graphic design','Photography','Video production','Motion graphics','Social media content','AI creative','Experimental'];
 const WG=[['#ff5c00','#ffe14d'],['#1f3bff','#00c2a8'],['#3a3a3a','#ff5c00'],['#ff3d7f','#ffb347'],['#0a1f8f','#8ab4ff'],['#5a0f0f','#ff5c00'],['#00c2a8','#ffe14d']];
 const WORKS=[{
- c:1,title:['Acoustic panels · ZIVANA & VOKE','แผ่นซับเสียง ZIVANA และ VOKE'],
- thumb:'assets/playground/zivana-meeting-thumb.webp',
- images:[
-  ['zivana-meeting','ZIVANA poster tracing sound reflections in a meeting room','โปสเตอร์ ZIVANA ใช้เส้นคลื่นแสดงเสียงสะท้อนในห้องประชุม'],
-  ['voke-panel','VOKE fabric wall panel with eight colour swatches','โปสเตอร์แผ่นผนังหุ้มผ้า VOKE พร้อมตัวอย่างสี 8 เฉด']
- ]
-},{
- c:1,title:['dBphon · Rock wool insulation','ฉนวนใยหิน dBphon'],
+ c:1,title:['dBphon S50 · Wall insulation','dBphon S50 · ฉนวนในผนัง'],
  thumb:'assets/playground/dbphon-s50-thumb.webp',
- images:[
-  ['dbphon-s50','dBphon S50 insulation shown inside a cutaway wall','ภาพตัดผนังเผยให้เห็นฉนวนใยหิน dBphon S50 ภายใน'],
-  ['dbphon-pack','Trandar Store poster introducing the new dBphon packaging','โปสเตอร์ Trandar Store เปิดตัวบรรจุภัณฑ์ใหม่ของ dBphon']
- ]
+ images:[['dbphon-s50','dBphon S50 insulation shown inside a cutaway wall','ภาพตัดผนังเผยให้เห็นฉนวนใยหิน dBphon S50 ภายใน']]
 },{
- c:1,title:['Ceilings · FocusF & HEPLAR','ฝ้าเพดาน FocusF และโครงคร่าว HEPLAR'],
+ c:1,title:['ZIVANA · Meeting room acoustics','ZIVANA · เสียงก้องในห้องประชุม'],
+ thumb:'assets/playground/zivana-meeting-thumb.webp',
+ images:[['zivana-meeting','ZIVANA poster tracing sound reflections in a meeting room','โปสเตอร์ ZIVANA ใช้เส้นคลื่นแสดงเสียงสะท้อนในห้องประชุม']]
+},{
+ c:1,title:['VOKE · Acoustic wall panel','VOKE · แผ่นผนังซับเสียง'],
+ thumb:'assets/playground/voke-panel-thumb.webp',
+ images:[['voke-panel','VOKE fabric wall panel with eight colour swatches','โปสเตอร์แผ่นผนังหุ้มผ้า VOKE พร้อมตัวอย่างสี 8 เฉด']]
+},{
+ c:1,title:['dBphon · New packaging','dBphon · เปิดตัวบรรจุภัณฑ์ใหม่'],
+ thumb:'assets/playground/dbphon-pack-thumb.webp',
+ images:[['dbphon-pack','Trandar Store poster introducing the new dBphon packaging','โปสเตอร์ Trandar Store เปิดตัวบรรจุภัณฑ์ใหม่ของ dBphon']]
+},{
+ c:1,title:['HEPLAR · Updated Thai standard','HEPLAR · มาตรฐาน มอก. ใหม่'],
+ thumb:'assets/playground/heplar-standard-thumb.webp',
+ images:[['heplar-standard','Trandar mascot pointing to the updated Thai standard on a HEPLAR framing poster','มาสคอต Trandar ชี้เลข มอก. ใหม่บนโปสเตอร์โครงคร่าว HEPLAR']]
+},{
+ c:1,title:['FocusF · Ultra Smooth','FocusF · ผิวฝ้าเรียบเนียน'],
  thumb:'assets/playground/focusf-smooth-thumb.webp',
- images:[
-  ['focusf-smooth','FocusF ceiling poster comparing the smooth panel surface to ice cream','โปสเตอร์ FocusF เปรียบผิวเรียบเนียนของแผ่นฝ้ากับไอศกรีม'],
-  ['heplar-standard','Trandar mascot pointing to the updated Thai standard on a HEPLAR framing poster','มาสคอต Trandar ชี้เลข มอก. ใหม่บนโปสเตอร์โครงคร่าว HEPLAR']
- ]
+ images:[['focusf-smooth','FocusF ceiling poster comparing the smooth panel surface to ice cream','โปสเตอร์ FocusF เปรียบผิวเรียบเนียนของแผ่นฝ้ากับไอศกรีม']]
 },{
  c:1,startIndex:1,title:['Wat Klang Bang Pla Ma Sermon Hall','ศาลาการเปรียญ วัดกลางบางปลาม้า'],
  thumb:'assets/playground/wat-klang-thumb.webp',
@@ -785,6 +789,7 @@ let ringVisible=false;
 new IntersectionObserver(([entry])=>{ringVisible=entry.isIntersecting}).observe(ringWrap);
 function openAlbum(w){
  const images=w.images,n=images.length,prev=$('#albumPrev'),next=$('#albumNext');
+ album.querySelector('.cv-nav').hidden=n===1;
  $('#albumTitle').textContent=L(...w.title);
  const close=album.querySelector('.cv-x');
  close.setAttribute('aria-label',t('close'));
@@ -794,25 +799,26 @@ function openAlbum(w){
  let index=0;
  function show(i){
   index=(i+n)%n;
-  albumImage.alt=thumbs[index].getAttribute('aria-label');
-  albumImage.src=thumbs[index].firstChild.src;
-  $('#albumInfo').textContent=`Trandar · ${t('pg_graphic')} · ${index+1} / ${n}`;
+  const [file,en,th]=images[index];
+  albumImage.alt=L(en,th);
+  albumImage.src='assets/playground/'+file+'.webp';
+  $('#albumInfo').textContent=`Trandar · ${t('pg_graphic')}`+(n>1?` · ${index+1} / ${n}`:'');
   thumbs.forEach((b,j)=>b.setAttribute('aria-pressed',j===index));
  }
  album.querySelectorAll('.preview').forEach(b=>b.remove());
- const thumbs=images.map(([file,en,th],i)=>{
+ const thumbs=n===1?[]:images.map(([file,en,th],i)=>{
   const b=document.createElement('button'),im=new Image();
   b.type='button';b.className='preview';b.setAttribute('aria-label',L(en,th));
   im.alt='';im.src='assets/playground/'+file+'.webp';
   b.append(im);b.onclick=()=>show(i);next.before(b);return b;
  });
  prev.onclick=()=>show(index-1);next.onclick=()=>show(index+1);
- album.onkeydown=e=>{
+ album.onkeydown=n===1?null:e=>{
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1))}
  };
  let start;
- albumImage.ontouchstart=e=>{start=e.touches.length===1?e.touches[0]:null};
- albumImage.ontouchend=e=>{
+ albumImage.ontouchstart=n===1?null:e=>{start=e.touches.length===1?e.touches[0]:null};
+ albumImage.ontouchend=n===1?null:e=>{
   if(!start)return;
   const end=e.changedTouches[0],dx=end.clientX-start.clientX,dy=end.clientY-start.clientY;
   if(Math.abs(dx)>Math.max(40,Math.abs(dy)))show(index+(dx<0?1:-1));
@@ -853,9 +859,12 @@ function tileHTML(w,extra=''){
   <span class="film-meta">${w.brand}<span>${w.duration}</span></span>
   <img src="${w.thumb}" width="800" height="450" alt="" loading="lazy" decoding="async" draggable="false">
   <span class="film-label"><svg width="38" height="38" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M4 1v18l14-9z"/></svg><b>${L(...w.title)}</b></span></button>`;
- if(w.images)return `<button type="button" class="tile album" style="${extra}--bg:url(${w.thumb})" aria-haspopup="dialog" aria-label="${L(...w.title)} · ${w.images.length} ${t('pg_images')}">
+ if(w.images){
+  const count=w.images.length;
+  return `<button type="button" class="tile album" style="${extra}" aria-haspopup="dialog" aria-label="${L(...w.title)}${count>1?` · ${count} ${t('pg_images')}`: ''}">
   <img src="${w.thumb}" width="480" height="600" alt="" loading="lazy" decoding="async">
-  <span class="count" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="3" width="13" height="14" rx="2"/><path d="M4 7v12q0 2 2 2h11"/></svg>${w.images.length}</span></button>`;
+  ${count>1?`<span class="count" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="3" width="13" height="14" rx="2"/><path d="M4 7v12q0 2 2 2h11"/></svg>${count}</span>`:''}</button>`;
+ }
  return `<button type="button" class="tile" style="${extra}background:${grad(w.g)}"><span>${CATS[w.c]}</span><b>${w.n}</b></button>`;
 }
 function workHint(){
@@ -873,6 +882,7 @@ function buildWorks(){
   view.innerHTML=list.map((w,i)=>tileHTML(w,view.id==='ring'?`transform:rotateY(${i*360/n}deg) translateZ(${R}px);`:'')).join('');
   list.forEach((w,i)=>{
    const b=view.children[i];
+   if(w.images)b.querySelector('img').onload=()=>b.style.setProperty('--cover',`url(${w.thumb})`);
    b.onclick=()=>{
     if(moved)return;
     if(w.video)openFilm(w);
