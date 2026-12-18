@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · v22 · T-049 · เพิ่มวิดีโอ Trandar 8 คลิป
+- Codex ปรับ #playground ใน index.html, assets/playground, README.md, docs/spec.md และ TASKS.md · [PR #37](https://github.com/auu-com/portfolio/pull/37)
+- เพิ่ม 6 คลิปแนวตั้งและ 2 คลิปแนวนอนพร้อมชื่อ EN/TH ลดขนาดรวมจาก 707.7 เป็น 105.7 MB ใช้ปก WebP รวม 118 KB ปิดเบอร์โทรท้าย HTW และประวัติการกันเสียงด้วยชื่อเว็บไซต์
+- สร้างการ์ดใกล้หน้าจอ โหลด MP4 เมื่อเลือกเล่นเท่านั้น ทดสอบ Chrome 1440px และ 375px เล่นครบทั้ง 8 คลิป ปิดแล้วหยุด ไม่มี console error
+- Lighthouse Performance บน localhost ใน Chrome headless ค่ามัธยฐาน 3 รอบ Mobile 69/100 Desktop 98/100 เป้าหมาย 85 เครื่องทดสอบมีคำเตือน CPU ช้าในโหมด Mobile
+
 ## 2026-12-18 · v21 · T-048 · ลดขนาดคลิปสนามยิงปืนพันระวัง
 - Codex แทนที่ `assets/playground/phan-rawang.mp4` ใน Video production และอัปเดต README, spec และ TASKS · [PR #36](https://github.com/auu-com/portfolio/pull/36)
 - เข้ารหัสจากต้นฉบับเป็น H.264/AAC แบบ Fast Start ลดจาก 38,286,495 เหลือ 20,405,871 ไบต์ คง 720p 30 fps ความยาว 1:32 และป้ายเว็บไซต์แทนเบอร์โทร
