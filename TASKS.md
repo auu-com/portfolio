@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-050 | ปกตัวอักษร SEO&AEO | Codex | task/T-050-seo-cover | 2026-12-18 22:05 ICT | #work, index.html, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -20,7 +20,7 @@
 | T-005 | กรอกรายละเอียด + สถานะ Harmony Movie Night #6 | `#work` (`PJ.movie`) | ใช่ |
 | T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
-| T-008 | รูปปก case study ที่ยังไม่มี (ทุกโปรเจกต์ยกเว้น Rocket) | `#work`, `assets/` | ใช่ |
+| T-008 | รูปปก case study ที่ยังไม่มี (ยกเว้น Rocket และ Trandar SEO & AEO) | `#work`, `assets/` | ใช่ |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
@@ -34,6 +34,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-050 | ปกตัวอักษร SEO&AEO | Codex | 2026-12-18 | [PR #38](https://github.com/auu-com/portfolio/pull/38) |
 | T-049 | เพิ่มวิดีโอ Trandar 8 คลิปและเลื่อนโหลดการ์ด | Codex | 2026-12-18 | [PR #37](https://github.com/auu-com/portfolio/pull/37) |
 | T-048 | ลดขนาดคลิปสนามยิงปืนพันระวัง | Codex | 2026-12-18 | [PR #36](https://github.com/auu-com/portfolio/pull/36) |
 | T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | Claude | 2026-12-18 | branch `claude/project-thread-dwp1i2` |

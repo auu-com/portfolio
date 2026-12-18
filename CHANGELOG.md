@@ -10,6 +10,10 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · v23 · T-050 · ปกตัวอักษร SEO&AEO
+- Codex ปรับ #work ใน index.html, README.md, docs/spec.md และ TASKS.md · [PR #38](https://github.com/auu-com/portfolio/pull/38)
+- ใช้ข้อความจริงบนพื้นดำและเส้นส้มในภาพย่อ พรีวิว และรายละเอียด โดยไม่โหลดไฟล์ภาพเพิ่ม ตรวจ Chrome 1440px และ 375px EN/TH รวมโหมดลดการเคลื่อนไหว ไม่พบ console error
+
 ## 2026-12-18 · v22 · T-049 · เพิ่มวิดีโอ Trandar 8 คลิป
 - Codex ปรับ #playground ใน index.html, assets/playground, README.md, docs/spec.md และ TASKS.md · [PR #37](https://github.com/auu-com/portfolio/pull/37)
 - เพิ่ม 6 คลิปแนวตั้งและ 2 คลิปแนวนอนพร้อมชื่อ EN/TH ลดขนาดรวมจาก 707.7 เป็น 105.7 MB ใช้ปก WebP รวม 118 KB ปิดเบอร์โทรท้าย HTW และประวัติการกันเสียงด้วยชื่อเว็บไซต์
