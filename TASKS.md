@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-048 | ลดขนาดคลิปสนามยิงปืนพันระวัง | Codex | `task/T-048-compress-range` | 2026-12-18 21:32 ICT | `#playground` เฉพาะ `assets/playground/phan-rawang.mp4`, `TASKS.md`, `CHANGELOG.md`, `README.md`, `docs/spec.md` |
 
 ## Backlog
 
