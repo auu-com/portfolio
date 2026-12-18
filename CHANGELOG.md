@@ -10,6 +10,10 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · T-041 · กราฟิกสินค้า Trandar
+- Codex เพิ่ม 3 อัลบั้ม รวม 6 ภาพใน #playground พร้อมปก WebP และคำบรรยาย EN/TH ปรับ index.html, assets/playground, README.md, docs/spec.md และ TASKS.md
+- ทดสอบ Chrome ที่ 375 และ 1440px ทั้งวงแหวนและตาราง สลับภาษาและโหมดลดการเคลื่อนไหว ตรวจว่าอัลบั้มวัดยังเริ่มภาพเดิม
+
 ## 2026-12-18 · T-040 · วิดีโอใน Playground พรีวิวเต็มกรอบ
 - ผู้ทำ: Claude
 - Section ที่แตะ: `#playground` (CSS `.film`)

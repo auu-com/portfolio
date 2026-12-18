@@ -678,7 +678,28 @@ const CSH=[['Project overview','ภาพรวมโปรเจกต์'],['T
 const CATS=['All works','Graphic design','Photography','Video production','Motion graphics','Social media content','AI creative','Experimental'];
 const WG=[['#ff5c00','#ffe14d'],['#1f3bff','#00c2a8'],['#3a3a3a','#ff5c00'],['#ff3d7f','#ffb347'],['#0a1f8f','#8ab4ff'],['#5a0f0f','#ff5c00'],['#00c2a8','#ffe14d']];
 const WORKS=[{
- c:1,title:['Wat Klang Bang Pla Ma Sermon Hall','ศาลาการเปรียญ วัดกลางบางปลาม้า'],
+ c:1,title:['Acoustic panels · ZIVANA & VOKE','แผ่นซับเสียง ZIVANA และ VOKE'],
+ thumb:'assets/playground/zivana-meeting-thumb.webp',
+ images:[
+  ['zivana-meeting','ZIVANA poster tracing sound reflections in a meeting room','โปสเตอร์ ZIVANA ใช้เส้นคลื่นแสดงเสียงสะท้อนในห้องประชุม'],
+  ['voke-panel','VOKE fabric wall panel with eight colour swatches','โปสเตอร์แผ่นผนังหุ้มผ้า VOKE พร้อมตัวอย่างสี 8 เฉด']
+ ]
+},{
+ c:1,title:['dBphon · Rock wool insulation','ฉนวนใยหิน dBphon'],
+ thumb:'assets/playground/dbphon-s50-thumb.webp',
+ images:[
+  ['dbphon-s50','dBphon S50 insulation shown inside a cutaway wall','ภาพตัดผนังเผยให้เห็นฉนวนใยหิน dBphon S50 ภายใน'],
+  ['dbphon-pack','Trandar Store poster introducing the new dBphon packaging','โปสเตอร์ Trandar Store เปิดตัวบรรจุภัณฑ์ใหม่ของ dBphon']
+ ]
+},{
+ c:1,title:['Ceilings · FocusF & HEPLAR','ฝ้าเพดาน FocusF และโครงคร่าว HEPLAR'],
+ thumb:'assets/playground/focusf-smooth-thumb.webp',
+ images:[
+  ['focusf-smooth','FocusF ceiling poster comparing the smooth panel surface to ice cream','โปสเตอร์ FocusF เปรียบผิวเรียบเนียนของแผ่นฝ้ากับไอศกรีม'],
+  ['heplar-standard','Trandar mascot pointing to the updated Thai standard on a HEPLAR framing poster','มาสคอต Trandar ชี้เลข มอก. ใหม่บนโปสเตอร์โครงคร่าว HEPLAR']
+ ]
+},{
+ c:1,startIndex:1,title:['Wat Klang Bang Pla Ma Sermon Hall','ศาลาการเปรียญ วัดกลางบางปลาม้า'],
  thumb:'assets/playground/wat-klang-thumb.webp',
  images:[
   ['wat-klang-cover','Trandar cover with the standing Buddha in the sermon hall','ปก Trandar ภาพพระพุทธรูปยืนในศาลาการเปรียญ'],
@@ -796,7 +817,7 @@ function openAlbum(w){
   if(Math.abs(dx)>Math.max(40,Math.abs(dy)))show(index+(dx<0?1:-1));
   start=null;
  };
- show(1); // The cover is already visible on the tile.
+ show(w.startIndex ?? 0);
  document.body.style.overflow='hidden';album.showModal();
 }
 album.onclick=e=>{if(e.target===album)album.close()};
