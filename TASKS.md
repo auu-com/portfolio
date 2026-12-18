@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-042 | ปกอัลบั้มเต็มกรอบ | Codex | `task/T-042-full-bleed` | 2026-12-18 13:14 | #playground, docs/spec, TASKS, CHANGELOG |
 
 ## Backlog
 
