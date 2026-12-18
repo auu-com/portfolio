@@ -44,8 +44,8 @@
 │   ├── logo-trandar.webp
 │   ├── logo-harmony.webp
 │   ├── logo-allable.webp
-│   ├── rocket-thumb.webp  ← รูปย่อในรายการและภาพตัวอย่างเมื่อชี้เมาส์
-│   ├── rocket.webp        ← รูปปกเมื่อเปิด case study "Rocket to the Star 2026"
+│   ├── rocket-entrance-thumb.webp  ← รูปย่อในรายการและภาพตัวอย่างเมื่อชี้เมาส์
+│   ├── rocket-*.webp      ← ปกทางเข้าและภาพลงทะเบียน บูธกิจกรรม งานเลี้ยงของ Harmony Rocket to the Star 2026
 │   └── logo-*.png, rocket.jpg  ← ไฟล์ต้นฉบับ เก็บไว้สำหรับแปลงรูปครั้งต่อไป
 ├── docs/
 │   └── spec.md       ← สเปก/พรอมต์เต็มของเว็บ (ภาษาไทย) — ต้องอัปเดตให้ตรงกับของจริงเสมอ
@@ -65,7 +65,7 @@
 | 01 | `#about` | สว่าง | ภาพชูสองนิ้วพื้นโปร่งใส (`assets/about-sirapong.webp`) บนพิกเซลสีขาวที่ตอบสนองต่อเมาส์และสัมผัส (`initAboutPixels`, canvas) + quote + 3 ย่อหน้า |
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
-| 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ |
+| 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ พร้อมแกลเลอรี 4 ภาพใน Harmony Rocket to the Star 2026 |
 | 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีกราฟิกสินค้า Trandar แยก 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ และ Video production เล่นวิดีโอสนามยิงปืนพันระวังได้ หมวดอื่นยังเป็นตัวอย่าง |
 | 06 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
 | 07 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |
@@ -80,7 +80,7 @@
 | `T` | ข้อความทั้งหมดของ UI แยก `en` / `th` — **แก้ข้อความต้องแก้ทั้งสองภาษา** |
 | `EX` | 6 ด้านความเชี่ยวชาญ + id ของ project ที่เกี่ยวข้อง |
 | `BR`, `TL` | การ์ดแบรนด์ (`BR[i][6]` = สีพิกเซลหลังโลโก้) และ timeline การทำงาน |
-| `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study (`img` ปกเต็ม และ `thumb` รูปย่อ), หัวข้อ 9 ส่วนของ panel |
+| `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study (`img` ปกเต็ม และ `thumb` รูปย่อ และ `gallery` สำหรับภาพเลื่อนดูพร้อมคำบรรยายและ alt EN/TH), หัวข้อ 9 ส่วนของ panel |
 | `CATS`, `WG`, `WORKS` | หมวด สีตัวอย่าง และผลงานใน Creative playground ชุดภาพใช้ `title` EN/TH, `thumb` และ `images` แต่ละรูปเก็บชื่อไฟล์ WebP โดยไม่รวมนามสกุลกับ alt EN/TH ใน `openAlbum()` งานภาพเดียวไม่มีแถบนำทาง ชุดภาพเปิดตาม `startIndex` หรือเริ่มที่ภาพแรก |
 | `WORKS[].video` | งาน Video production ใช้ `c:3`, `title` EN/TH, `brand`, `duration`, `thumb` และ `video` (MP4 H.264/AAC) โหลดคลิปเมื่อกดการ์ดผ่าน `openFilm()` และหยุดเล่นเมื่อปิด `#filmView` |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |

@@ -188,6 +188,22 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .sheet h2{font-size:clamp(30px,5vw,56px);letter-spacing:-.03em;margin:10px 0 6px}
 .sheet .tags{color:var(--mute);font-size:15px}
 .cover{aspect-ratio:16/9;border-radius:18px;margin:22px 0 6px;display:grid;place-items:end start;padding:12px}
+.case-gallery{margin:22px 0 0}
+.sheet:has(.case-gallery){width:min(860px,94%);padding-block:clamp(18px,3vh,32px)}
+.sheet:has(.case-gallery) .top{margin-bottom:6px}
+.sheet:has(.case-gallery) h2{font-size:clamp(28px,4.5vw,43px);text-wrap:balance}
+@media(min-width:800px){
+ .case-gallery{max-width:max(450px,calc(150dvh - 522px));margin-inline:auto}
+}
+.case-photos{display:flex;overflow:hidden;border-radius:18px;background:#e9e9e6;touch-action:pan-y pinch-zoom;cursor:grab;user-select:none}
+.case-photos:active{cursor:grabbing}
+.case-photos img{display:block;flex:0 0 100%;min-width:0;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;transition:transform .32s ease;transform:translateX(var(--offset,0%))}
+.case-gallery figcaption{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:14px}
+.case-caption{display:flex;align-items:center;gap:12px;flex:1;line-height:1.4}
+.case-caption b{white-space:nowrap;color:var(--acct);font-variant-numeric:tabular-nums}
+.case-gallery button{width:44px;height:44px;display:grid;place-items:center;border:1px solid #cacac6;border-radius:50%;background:var(--card);color:var(--ink);cursor:pointer}
+.case-gallery button:hover{background:var(--ink);color:white}
+@media(max-width:520px){.case-caption{display:grid;gap:2px}.case-gallery figcaption{font-size:13px}}
 .cs{margin-top:16px;border-top:1px solid var(--line)}
 .cs div{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
 .cs h4{font-size:15px;color:var(--acct);font-weight:600}
@@ -622,7 +638,7 @@ a_p2:'Working across construction materials, technology and architecture events,
 a_p3:'I am now building my skills in marketing strategy, business analysis and AI marketing to drive growth more effectively.',
 s2:'My expertise',ex_t:'Six areas, each backed by real work.',ex_go:'See related work →',ex_none:'Click an area to see the work behind it.',ex_rel:'Related work:',
 s3:'Brands & experience',br_t:'Who I have worked with.',br_h:'Drag or swipe to see more',br_p:'Previous brands',br_n:'Next brands',br_l:'Brands, scroll sideways',emp:'Employment',
-s4:'Selected projects',pj_t:'Case studies.',all:'All',
+s4:'Selected projects',pj_photos:'Project photos',pj_t:'Case studies.',all:'All',
 s5:'Creative playground',pg_t:'Things I made.',pg_hint:'Drag to spin.',pg_open:'Select a piece to view it.',pg_images:'images',pg_graphic:'Graphic design',
 pg_video:'Video production',pg_play:'Play video',pg_file:'Open the MP4 file',
 
@@ -638,7 +654,7 @@ a_p2:'ด้วยประสบการณ์การทำงานใน�
 a_p3:'ปัจจุบันผมกำลังพัฒนาทักษะด้าน Marketing Strategy, Business Analysis และ AI Marketing เพื่อสร้างการเติบโตให้กับธุรกิจอย่างมีประสิทธิภาพมากขึ้น',
 s2:'ความเชี่ยวชาญ',ex_t:'6 ด้าน ที่มีผลงานจริงรองรับ',ex_go:'ดูผลงานที่เกี่ยวข้อง →',ex_none:'กดที่แต่ละด้านเพื่อดูผลงานที่เกี่ยวข้อง',ex_rel:'ผลงานที่เกี่ยวข้อง:',
 s3:'แบรนด์และประสบการณ์',br_t:'แบรนด์ที่เคยร่วมงาน',br_h:'ลากหรือปัดเพื่อดูเพิ่ม',br_p:'แบรนด์ก่อนหน้า',br_n:'แบรนด์ถัดไป',br_l:'แบรนด์ เลื่อนด้านข้างได้',emp:'ประวัติการทำงาน',
-s4:'ผลงานเด่น',pj_t:'Case studies',all:'ทั้งหมด',
+s4:'ผลงานเด่น',pj_photos:'ภาพบรรยากาศโครงการ',pj_t:'Case studies',all:'ทั้งหมด',
 s5:'Creative playground',pg_t:'งานสร้างสรรค์อื่นๆ',pg_hint:'ลากเพื่อหมุน',pg_open:'กดที่ชิ้นงานเพื่อเปิดดู',pg_images:'ภาพ',pg_graphic:'กราฟิกดีไซน์',
 pg_video:'งานผลิตวิดีโอ',pg_play:'เล่นวิดีโอ',pg_file:'เปิดไฟล์ MP4',
 
@@ -669,7 +685,13 @@ const PJ=[
  {id:'social',k:'social',t:'Social Media Traffic Growth',c:['Growing traffic from social channels','เพิ่มยอด traffic จากช่องทางโซเชียล'],s:'prog',g:['#ff5c00','#ffb347'],
   d:{en:['Growing traffic and engagement across Trandar\'s social channels: Facebook, Instagram, TikTok, LINE OA, YouTube and the website.',null,null,null,['Managed and revitalised social channels','Kept graphic and video output consistent','Planned and ran Facebook Ads campaigns','Analysed content performance to improve engagement'],null,null,null,null],
      th:['เพิ่มยอด traffic และ engagement ของช่องทางโซเชียลของ Trandar ทั้ง Facebook, Instagram, TikTok, LINE OA, YouTube และเว็บไซต์',null,null,null,['ดูแลและปลุกชีวิตช่องทางโซเชียล','ผลิตกราฟิกและวิดีโออย่างสม่ำเสมอ','วางแผนและยิงแอด Facebook','วิเคราะห์ผลคอนเทนต์เพื่อเพิ่ม engagement'],null,null,null,null]}},
- {id:'rocket',k:'event',t:'Harmony Rocket to the Star 2026',c:['Event marketing & creative direction','การตลาดอีเวนต์และ creative direction'],s:'done',g:['#0a1f8f','#ff5c00'],img:'assets/rocket.webp',thumb:'assets/rocket-thumb.webp',
+ {id:'rocket',k:'event',t:'Harmony Rocket to the Star 2026',c:['Event marketing & creative direction','การตลาดอีเวนต์และ creative direction'],s:'done',g:['#0a1f8f','#ff5c00'],img:'assets/rocket-entrance.webp',thumb:'assets/rocket-entrance-thumb.webp',
+  gallery:[
+   [null,'Phothalai Bangkok entrance','ทางเข้างานที่ Phothalai Bangkok','Rocket to the Star display at the entrance to Phothalai Bangkok','จอแสดงภาพธีม Rocket to the Star ที่ทางเข้า Phothalai Bangkok'],
+   ['assets/rocket-registration.webp','Guest registration','จุดลงทะเบียน','Guests checking in with the event team in the lobby','ผู้ร่วมงานลงทะเบียนกับทีมงานบริเวณโถงต้อนรับ'],
+   ['assets/rocket-activity.webp','Trandar activity booth','บูธกิจกรรม Trandar','The Trandar team demonstrates a ring toss game to a guest','ทีม Trandar สาธิตเกมโยนห่วงให้ผู้ร่วมงาน'],
+   ['assets/rocket-dinner.webp','Inside the banquet hall','บรรยากาศงานเลี้ยง','Guests at the VIP table during the Harmony banquet','แขกที่โต๊ะ VIP ในงานเลี้ยง Harmony']
+  ],
   d:{en:['An awards night and innovation exhibition for the Harmony Foundation, themed as a journey into space.','How do you communicate an awards night and innovation exhibition for 9 brands with one unified image, while keeping each brand\'s identity?',null,null,['Developed the communication approach under the event theme','Designed online promotional media','Produced visuals for screens inside the venue','Planned content before and after the event','Captured photos and produced media for promotion'],'The big idea: Rocket to the Star, telling the story of Thai architecture growing and moving forward through a journey into space.','Posters, video, stage screens, event photos and social content, shown in campaign order.',null,null],
      th:['งานประกาศรางวัลและนิทรรศการนวัตกรรมของ Harmony Foundation ภายใต้ธีมการเดินทางสู่อวกาศ','จะสื่อสารงานประกาศรางวัลและนิทรรศการนวัตกรรมของ 9 แบรนด์ ให้มีภาพลักษณ์ที่เป็นหนึ่งเดียว พร้อมรักษาเอกลักษณ์ของแต่ละแบรนด์ได้อย่างไร',null,null,['พัฒนาแนวทางการสื่อสารภายใต้ธีมงาน','ออกแบบสื่อประชาสัมพันธ์ออนไลน์','จัดทำภาพสำหรับหน้าจอภายในงาน','วางแผนเนื้อหาก่อนและหลังงาน','บันทึกภาพและผลิตสื่อสำหรับการประชาสัมพันธ์'],'Big idea: Rocket to the Star ถ่ายทอดแนวคิดการเติบโตและการก้าวไปข้างหน้าของวงการสถาปัตยกรรมไทย ผ่านเรื่องราวการเดินทางสู่อวกาศ','โปสเตอร์ วิดีโอ ภาพหน้าจอเวที ภาพบรรยากาศจริง และคอนเทนต์โซเชียล เรียงตามช่วงเวลาของแคมเปญ',null,null]}},
  {id:'movie',k:'event',t:'Harmony Movie Night #6',c:['Integrated marketing campaign','แคมเปญการตลาดแบบบูรณาการ'],s:'tbc',g:['#5a0f0f','#ffb347']},
@@ -771,12 +793,49 @@ function caseHTML(i){
   return `<div><h4>0${k+1} ${L(h[0],h[1])}</h4>${body}</div>`}).join('');
  return `<div class="top">${st(p.s)}<button id="close" type="button" aria-label="${t('close')}">×</button></div>
  <span class="small">${L(...CAT[p.k])}</span><h2 id="mT">${p.t}</h2><div class="tags">${LA(p.c)}</div>
- <div class="cover" style="background:${cover(p)}">${p.img?'':ph(L('Placeholder · add a cover photo','ตัวอย่าง · ใส่รูปปกโปรเจกต์'))}</div>
+ ${p.gallery?galleryHTML(p):`<div class="cover" style="background:${cover(p)}">${p.img?'':ph(L('Placeholder · add a cover photo','ตัวอย่าง · ใส่รูปปกโปรเจกต์'))}</div>`}
  <div class="cs">${rows}</div>
  ${p.s==='prop'?`<p class="small" style="margin-top:16px">${L('Proposed strategy: goals are shown separately from real results.','แผนที่เสนอ: แยกเป้าหมายออกจากผลลัพธ์จริง')}</p>`:''}`;
 }
-function openSheet(html){lastFocus=document.activeElement;sheet.innerHTML=html;modal.classList.add('on');document.body.style.overflow='hidden';$('#close').onclick=closeCase;hov($('#close'));$('#close').focus()}
-function openCase(i){openSheet(caseHTML(i))}
+function openSheet(html){lastFocus=document.activeElement;sheet.onkeydown=null;sheet.innerHTML=html;modal.classList.add('on');sheet.scrollTop=0;document.body.style.overflow='hidden';$('#close').onclick=closeCase;hov($('#close'));$('#close').focus()}
+function galleryHTML(p){
+ const arrow=(step,key)=>`<button type="button" data-step="${step}" aria-label="${t(key)}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path transform="rotate(${step===1?0:180} 12 12)" d="M4 12h16m-7-7 7 7-7 7"/></svg></button>`;
+ return `<figure class="case-gallery" aria-label="${t('pj_photos')}">
+  <div class="case-photos">${p.gallery.map(([src,,,en,th])=>`<img src="${src||p.img}" alt="${L(en,th)}" width="1600" height="1067" draggable="false" decoding="async">`).join('')}</div>
+  <figcaption><span class="case-caption" aria-live="polite" aria-atomic="true"><b></b><span></span></span>${arrow(-1,'cv_p')}${arrow(1,'cv_n')}</figcaption>
+ </figure>`;
+}
+function initCaseGallery(photos){
+ const track=sheet.querySelector('.case-photos'),count=photos.length;
+ let current=0,start;
+ function step(delta){
+  current=(current+delta+count)%count;
+  track.style.setProperty('--offset',(-100*current)+'%');
+  [...track.children].forEach((img,i)=>img.setAttribute('aria-hidden',i!==current));
+  sheet.querySelector('.case-caption b').textContent=(current+1)+' / '+count;
+  sheet.querySelector('.case-caption span').textContent=L(photos[current][1],photos[current][2]);
+ }
+ sheet.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>step(+b.dataset.step));
+ sheet.onkeydown=e=>{
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ };
+ track.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0){start=null;return}
+  start=e;track.setPointerCapture(e.pointerId);
+ };
+ track.onpointercancel=()=>{start=null};
+ track.onpointerup=e=>{
+  if(!start||e.pointerId!==start.pointerId)return;
+  const dx=e.clientX-start.clientX,dy=e.clientY-start.clientY;
+  start=null;
+  if(Math.abs(dx)>Math.max(36,Math.abs(dy)))step(dx<0?1:-1);
+ };
+ step(0);
+}
+function openCase(i){
+ openSheet(caseHTML(i));
+ if(PJ[i].gallery)initCaseGallery(PJ[i].gallery);
+}
 function openWork(n,bg){openSheet(`<div class="top"><span class="ph">${L('Sample piece · add the real work','ตัวอย่าง · ใส่ผลงานจริง')}</span><button id="close" type="button" aria-label="${t('close')}">×</button></div><h2 id="mT">${n}</h2><div style="aspect-ratio:4/3;border-radius:18px;margin-top:20px;background:${bg}"></div>`)}
 function closeCase(){modal.classList.remove('on');document.body.style.overflow='';cur.classList.remove('big');cur.textContent='';if(lastFocus)lastFocus.focus()}
 modal.addEventListener('click',e=>{if(e.target===modal)closeCase()});
