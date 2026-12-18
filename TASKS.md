@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-045 | เปลี่ยนปกและเพิ่มแกลเลอรี Rocket to the Star 2026 | Codex | `task/T-045-rocket-gallery` | 2026-12-18 13:53 | `#work`, `#panel`, `assets/`, README, spec, TASKS, CHANGELOG |
 
 ## Backlog
 
