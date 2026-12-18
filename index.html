@@ -253,12 +253,34 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .toc-btn:hover{background:rgba(0,0,0,.05)}
 .toc-btn svg{width:16px;height:16px;flex:none}
 .toc-btn .cnt b{color:var(--acct)}.toc-btn .cnt small{font-size:11px;color:#5c5c5c}
-.toc ol{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:1px}
-.toc a{display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-end;gap:10px;min-height:28px;padding:0 10px;border-radius:12px;color:#4a4a4a;text-decoration:none;font-size:14px;white-space:nowrap}
+.toc ol{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:1px;position:relative;--row:34px;--sprite:32px}
+.toc a{display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-end;gap:10px;min-height:var(--row);padding:0 8px;border-radius:12px;color:#4a4a4a;text-decoration:none;font-size:14px;white-space:nowrap}
 .toc a:hover,.toc a:focus-visible{background:rgba(0,0,0,.05);color:#0a0a0a}
-.toc a i{width:14px;height:2px;border-radius:2px;background:#adadad;flex:none;transition:width .35s cubic-bezier(.2,.8,.2,1),background .3s}
+.toc a i{width:22px;height:2px;border-radius:2px;background:#adadad;flex:none;transform:scaleX(.6);transition:transform .25s,background .25s}
 .toc a[aria-current="true"]{color:#0a0a0a;font-weight:600}
-.toc a[aria-current="true"] i{width:26px;background:var(--acc)}
+.toc a[aria-current="true"] i{transform:translateY(calc(var(--sprite)/2));background:var(--acc)}
+/* The decorative runner shares the hero artwork. Keep the links themselves clickable. */
+#tocList::after,.toc-btn::after{
+ pointer-events:none;flex:none;height:var(--sprite);width:calc(var(--sprite)*.6);
+ background:url('assets/sirapong-auu.webp') center bottom/100% 100% no-repeat;
+}
+#tocList::after{
+ content:"";position:absolute;left:calc(19px - var(--sprite)*.3);top:calc((var(--row) - var(--sprite))/2);
+ transform:translateY(calc(var(--current,0)*(var(--row) + 1px)));
+ transition:transform .36s cubic-bezier(.25,.7,.3,1);
+}
+@keyframes tocRun{to{background-position:133.333% 0}}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.calm) .toc.running :is(#tocList,.toc-btn)::after{
+  background-image:url('assets/auu-walk.webp');background-size:400% 100%;background-position:0 0;
+  animation:tocRun .32s steps(4) infinite;
+ }
+}
+.calm #tocList::after{transition:none}
+@media(prefers-reduced-motion:reduce){#tocList::after{transition:none}}
+@media(min-width:901px) and (max-height:435px){
+ .toc ol{--row:28px;--sprite:24px;max-height:calc(100dvh - 78px);overflow:auto}
+}
 .toc .lb,.toc .ttl{display:inline-block;max-width:0;opacity:0;overflow:hidden;vertical-align:middle;transition:max-width .45s cubic-bezier(.2,.8,.2,1),opacity .25s}
 .toc .lb b{font-size:12px;font-weight:600;color:#5c5c5c;margin-right:8px}
 .toc a[aria-current="true"] .lb b{color:var(--acct)}
@@ -268,10 +290,11 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 @media(max-width:900px){
  .toc{top:auto;bottom:14px;left:14px;transform:none}
  .toc-card{border-radius:24px}
- .toc ol{display:none;max-height:min(62vh,520px);overflow:auto;overscroll-behavior:contain}
+ .toc ol{display:none;--row:44px;--sprite:36px;max-height:min(62vh,520px);overflow:auto;overscroll-behavior:contain}
  .toc.open ol{display:flex}
  .toc.open{right:14px}
- .toc a{min-height:44px;gap:14px;font-size:15px}
+ .toc a{gap:14px;font-size:15px}
+ .toc:not(.open) .toc-btn::after{content:"";--sprite:32px;order:1}
  .toc-btn svg{display:block}.toc-card{padding:2px}.toc-btn{padding:0 14px}
  .toc .lb{max-width:none;opacity:1}
  .toc .ttl{max-width:0}.toc.open .ttl{max-width:260px;opacity:1}
@@ -1024,7 +1047,14 @@ function setName(){
  nameLine.innerHTML=[...seg,'.'].map(c=>`<span aria-hidden="true">${c}</span>`).join('');nameLine.append(baseline);nameLine.setAttribute('aria-label',txt+'.');
  letters=$$('#name span');$('#logoN').textContent=txt;$('#footN').textContent=th?'ศิรพงษ์ วุฒิอรรถสาร':'Sirapong Wuttiattasarn';fitRoute();
 }
-function setLang(l){lang=l;$('#lEn').setAttribute('aria-pressed',l==='en');$('#lTh').setAttribute('aria-pressed',l==='th');render();setName()}
+function setLang(l){
+ // Keep the current section anchored when translated text reflows above it.
+ const section=document.getElementById(TOCS[tocI][0]),top=section.getBoundingClientRect().top;
+ lang=l;$('#lEn').setAttribute('aria-pressed',l==='en');$('#lTh').setAttribute('aria-pressed',l==='th');
+ render();setName();
+ window.scrollBy({top:section.getBoundingClientRect().top-top,behavior:'instant'});
+ tocUpd();
+}
 $('#lEn').onclick=()=>setLang('en');$('#lTh').onclick=()=>setLang('th');
 $('#icoMotion').onclick=()=>{calm=!calm;document.body.classList.toggle('calm',calm);$('#icoMotion').setAttribute('aria-pressed',calm);resetPose();storyScroll();if(!calm)requestAnimationFrame(frame)};
 $('#resume').onclick=()=>{$('#resNote').textContent=t('res_note')};
@@ -1041,8 +1071,20 @@ function storyScroll(){
 }
 
 /* table of contents */
-const toc=$('#toc'),tocBtn=$('#tocBtn');
-function tocSet(open){toc.classList.toggle('open',open);tocBtn.setAttribute('aria-expanded',open)}
+const toc=$('#toc'),tocBtn=$('#tocBtn'),tocList=$('#tocList');
+let tocTimer;
+function revealTocRow(){
+ const row=tocList.children[tocI];
+ if(!row||tocList.scrollHeight<=tocList.clientHeight)return;
+ const top=row.offsetTop,bottom=top+row.offsetHeight;
+ if(top<tocList.scrollTop)tocList.scrollTop=top;
+ else if(bottom>tocList.scrollTop+tocList.clientHeight)tocList.scrollTop=bottom-tocList.clientHeight;
+}
+function tocSet(open){
+ toc.classList.toggle('open',open);tocBtn.setAttribute('aria-expanded',open);
+ if(open)revealTocRow();
+}
+new ResizeObserver(revealTocRow).observe(tocList);
 tocBtn.addEventListener('click',()=>tocSet(!toc.classList.contains('open')));
 toc.addEventListener('click',e=>{if(e.target.closest('a'))tocSet(false)});
 document.addEventListener('pointerdown',e=>{if(toc.classList.contains('open')&&!toc.contains(e.target))tocSet(false)});
@@ -1058,7 +1100,17 @@ $('#cvX').onclick=()=>cvD.close();$('#cvP').onclick=()=>cvStep(-1);$('#cvNx').on
 $('#education').addEventListener('click',e=>{const b=e.target.closest('[data-cv]');if(!b)return;document.querySelectorAll('[data-cv].cv-last').forEach(x=>x.classList.remove('cv-last'));b.classList.add('cv-last');cvOpen(b.dataset.cv)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&toc.classList.contains('open')){tocSet(false);tocBtn.focus()}});
 function tocUpd(){let c=0;const lim=innerHeight*.4;TOCS.forEach((x,i)=>{if(document.getElementById(x[0]).getBoundingClientRect().top<=lim)c=i});
- if(c===tocI)return;tocI=c;$('#tocCur').textContent=String(c+1).padStart(2,'0');$$('#tocList a').forEach((a,i)=>a.setAttribute('aria-current',i===c?'true':'false'))}
+ if(c===tocI)return;
+ if(tocI>=0&&!calm){
+  toc.classList.add('running');
+  clearTimeout(tocTimer);
+  tocTimer=setTimeout(()=>toc.classList.remove('running'),360);
+ }
+ tocI=c;tocList.style.setProperty('--current',c);
+ $('#tocCur').textContent=String(c+1).padStart(2,'0');
+ $$('#tocList a').forEach((a,i)=>a.setAttribute('aria-current',i===c?'true':'false'));
+ revealTocRow();
+}
 
 let sy,vel=0,mqx=0,mqHalf=0;
 const prog=$('#prog'),nav=$('#nav'),hero=$('#hero'),mq=$('#mq');
