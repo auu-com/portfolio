@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | Claude | `claude/project-thread-dwp1i2` | 2026-12-18 20:58 | `#work` (`PJ.seo`), CHANGELOG, TASKS, docs/spec.md |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -26,7 +26,7 @@
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
 
 - resume PDF
-- รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study (โดยเฉพาะ SEO & AEO และ traffic โซเชียล)
+- รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study (โดยเฉพาะ traffic โซเชียล)
 - สถานะ Movie Night #6 และ Store Campaign
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
@@ -34,6 +34,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-003 | ใส่ผลลัพธ์จริงของ Trandar SEO & AEO | Claude | 2026-12-18 | branch `claude/project-thread-dwp1i2` |
 | T-045 | ปกและแกลเลอรี Harmony Rocket to the Star 2026 | Codex | 2026-12-18 | [5fc5ff4](https://github.com/sirapong-dotcom/portfolio/commit/5fc5ff44a01f55208a58d367fd1375341737e3ea) |
 | T-044 | แยกกราฟิก Trandar 6 ภาพเป็นผลงานเดี่ยว | Codex | 2026-12-18 | [e3da30a](https://github.com/sirapong-dotcom/portfolio/commit/e3da30af9151c6655a3258e6cdd880cd991dd583) |
 | T-046 | วงแหวน Playground พอดีกรอบ | Claude | 2026-12-18 | [PR #33](https://github.com/sirapong-dotcom/portfolio/pull/33) |
