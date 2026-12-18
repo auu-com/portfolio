@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · T-053 · เพิ่ม Instagram ในเครื่องมือ Marketing
+- ผู้ทำ: Claude
+- Section ที่แตะ: #tools (`TOOLS`, `LOGO`), docs/spec.md, TASKS.md
+- เปลี่ยน: เพิ่มโลโก้ Instagram (inline SVG จาก simple-icons, สีแบรนด์ #FF0069 ตอนชี้เมาส์) ต่อจาก TikTok ในกลุ่ม Marketing ตามที่เจ้าของสั่ง
+
 ## 2026-12-18 · T-052 · เอาหมวด Social media content ออกจาก Playground
 - ผู้ทำ: Claude
 - Section ที่แตะ: #playground (`CATS`, การ์ดตัวอย่าง), README.md, docs/spec.md, TASKS.md
