@@ -60,9 +60,9 @@ v19 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อคว�
 เริ่มฉาก Hero หลัง DOM พร้อม และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
 ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL โหลด auu-walk.webp (4 เฟรม), auu-sit.webp, auu-sleep.webp, auu-jump.webp, auu-resist.webp และ auu-carry.webp หลังภาพท่ายืนเมื่อเปิดการเคลื่อนไหว ปรับตำแหน่งตามฟอนต์และพื้นที่แสดงชื่อ ใช้ Three.js สำหรับอนุภาคพื้นหลัง
 โลโก้แบรนด์ใช้ WebP แบบ lossless ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
-Rocket ใช้ rocket-thumb.webp ในรายการและเมื่อชี้เมาส์ โหลด rocket.webp เมื่อเปิดรายละเอียดเท่านั้น
+Rocket ใช้ rocket-entrance-thumb.webp ในรายการและเมื่อชี้เมาส์ เปิดรายละเอียดจึงโหลด WebP 4 ภาพ เริ่มด้วยทางเข้า Phothalai Bangkok (DSC06772) ต่อด้วยจุดลงทะเบียน บูธกิจกรรม และงานเลี้ยง เลื่อนได้ด้วยปุ่ม ปัดหน้าจอ ลากเมาส์ หรือลูกศรคีย์บอร์ด มีตัวนับและคำบรรยาย EN/TH
 เป้าหมาย Lighthouse Performance ≥ 85 ทั้ง Mobile และ Desktop
-เผยแพร่ผ่าน GitHub Pages จาก root ของ main ที่ https://sirapong-dotcom.github.io/portfolio/ ใช้ path รูปแบบ relative เช่น assets/rocket.webp
+เผยแพร่ผ่าน GitHub Pages จาก root ของ main ที่ https://sirapong-dotcom.github.io/portfolio/ ใช้ path รูปแบบ relative เช่น assets/rocket-entrance.webp
 แผนระยะยาวที่รอการตัดสินใจของเจ้าของคือ Next.js หรือ Astro + GSAP และแยกข้อความ en/th เป็น JSON
 ```
 
