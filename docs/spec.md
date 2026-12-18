@@ -37,7 +37,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    Employment: Trandar Acoustics, Allable (Online Marketing Specialist, ต.ค. 2025–ปัจจุบัน), Le Méridien Chiang Rai (Marcom intern, เม.ย.–พ.ค. 2024)
 04 Selected projects: แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว
    แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings)
-   - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 [ผลลัพธ์]
+   - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 ผลลัพธ์จริง: การแสดงผลต่อวันจาก ~50 เป็น ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR 3.7%, อันดับเฉลี่ย 8.3 (17 ธ.ค. 2568 – ธ.ค. 2569)
    - Social Media Traffic Growth (In progress): ดูแลช่องทาง FB/IG/TikTok/LINE OA/YouTube/เว็บไซต์, Facebook Ads, วิเคราะห์ผล [ผลลัพธ์]
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 [สถานะ]
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
@@ -69,6 +69,6 @@ Rocket ใช้ rocket-entrance-thumb.webp ในรายการและเ
 
 ## ข้อมูลที่ยังต้องเตรียม
 - รูปโปรไฟล์ และไฟล์ Resume PDF
-- รูปปกและรายละเอียดของ case study แต่ละชิ้น (โดยเฉพาะผลลัพธ์ SEO & AEO และ traffic โซเชียล)
+- รูปปกและรายละเอียดของ case study แต่ละชิ้น (โดยเฉพาะผลลัพธ์ traffic โซเชียล)
 - สถานะของ Movie Night #6 และ Store Campaign
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground

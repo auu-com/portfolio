@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · T-003 · ผลลัพธ์จริงของ Trandar SEO & AEO
+- ผู้ทำ: Claude
+- Section ที่แตะ: #work (`PJ.seo`), docs/spec.md, TASKS.md
+- เปลี่ยน: ใส่หัวข้อ 02 The challenge (ก่อนเริ่มงานมีการแสดงผลราว 50 ครั้งต่อวัน) และ 08 Results & impact ทั้ง EN/TH: การแสดงผลต่อวัน ~50 → ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR เฉลี่ย 3.7%, อันดับเฉลี่ย 8.3 จาก Google Search Console 17 ธ.ค. 2568 – ธ.ค. 2569
+- หมายเหตุ: ตัวเลขทั้งหมดมาจากเจ้าของ (ข้อความ + ภาพหน้าจอ Search Console) สถานะยังเป็น In progress เพราะงานยังดำเนินอยู่
+
 ## 2026-12-18 · v20 · T-047 · Crafted by Trandar
 - Codex เพิ่มวิดีโอใน `#playground` ของ `index.html` พร้อม `assets/playground/crafted.mp4` และ `crafted.webp` อัปเดต README, spec และ TASKS · [PR #34](https://github.com/auu-com/portfolio/pull/34)
 - คลิป 1300×720 H.264/AAC แบบ Fast Start ขนาด 6,021,029 ไบต์ ปก WebP 20,518 ไบต์ โหลด MP4 เมื่อกดเล่น จัดการ์ดวิดีโอสองใบให้เห็นพร้อมกันเมื่อกรองหมวด
