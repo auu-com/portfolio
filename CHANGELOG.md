@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · T-051 · เอาหมวด Playground ที่ไม่ใช้ออก
+- ผู้ทำ: Claude
+- Section ที่แตะ: #playground (`CATS`, ตัวอย่างการ์ด, ปุ่ม `#cats`), README.md, docs/spec.md, TASKS.md
+- เปลี่ยน: เอาหมวด Photography, Motion graphics, AI creative, Experimental และการ์ดตัวอย่างของหมวดเหล่านี้ออกตามที่เจ้าของสั่ง เหลือ All works, Graphic design, Video production, Social media content
+- หมายเหตุ: ใน `CATS` ตั้งเป็น `null` แทนการลบ เพื่อไม่ต้องเปลี่ยนเลข `WORKS[].c` ห้ามใส่หมวดเหล่านี้กลับ
+
 ## 2026-12-18 · v22 · T-049 · เพิ่มวิดีโอ Trandar 8 คลิป
 - Codex ปรับ #playground ใน index.html, assets/playground, README.md, docs/spec.md และ TASKS.md · [PR #37](https://github.com/auu-com/portfolio/pull/37)
 - เพิ่ม 6 คลิปแนวตั้งและ 2 คลิปแนวนอนพร้อมชื่อ EN/TH ลดขนาดรวมจาก 707.7 เป็น 105.7 MB ใช้ปก WebP รวม 118 KB ปิดเบอร์โทรท้าย HTW และประวัติการกันเสียงด้วยชื่อเว็บไซต์
