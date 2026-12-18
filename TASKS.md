@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-040 | วิดีโอใน Playground พรีวิวเต็มกรอบ | Claude | task/T-040-film-cover | 2026-12-18 | `#playground` (`.film`) |
 
 ## Backlog
 
