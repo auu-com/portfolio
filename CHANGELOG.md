@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · v21 · T-048 · ลดขนาดคลิปสนามยิงปืนพันระวัง
+- Codex แทนที่ `assets/playground/phan-rawang.mp4` ใน Video production และอัปเดต README, spec และ TASKS · [PR #36](https://github.com/auu-com/portfolio/pull/36)
+- เข้ารหัสจากต้นฉบับเป็น H.264/AAC แบบ Fast Start ลดจาก 38,286,495 เหลือ 20,405,871 ไบต์ คง 720p 30 fps ความยาว 1:32 และป้ายเว็บไซต์แทนเบอร์โทร
+- ทดสอบ Chrome บน localhost ที่ 1440 และ 375px ทั้ง EN/TH รวมโหมดลดการเคลื่อนไหว โหลดเมื่อกดเล่น เลื่อนไปวินาทีที่ 87 ได้ หยุดเมื่อปิด ไม่พบข้อผิดพลาดใน console
+
 ## 2026-12-18 · T-003 · ผลลัพธ์จริงของ Trandar SEO & AEO
 - ผู้ทำ: Claude
 - Section ที่แตะ: #work (`PJ.seo`), docs/spec.md, TASKS.md
