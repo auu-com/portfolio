@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-042 | ปกอัลบั้มเต็มกรอบ | Codex | `task/T-042-full-bleed` | 2026-12-18 13:14 | #playground, docs/spec, TASKS, CHANGELOG |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -35,6 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-042 | ปกอัลบั้มเต็มกรอบ | Codex | 2026-12-18 | [commit](https://github.com/sirapong-dotcom/portfolio/commit/4c68b86c67d74298249f4f7616205dd8290df523) |
 | T-041 | กราฟิก Trandar 6 ภาพ | Codex | 2026-12-18 | [PR #28](https://github.com/sirapong-dotcom/portfolio/pull/28) |
 | T-040 | วิดีโอใน Playground พรีวิวเต็มกรอบ | Claude | 2026-12-18 | [PR #27](https://github.com/sirapong-dotcom/portfolio/pull/27) |
 | T-039 | ตัวละครจิ๋ววิ่งตามหัวข้อในสารบัญ (ต่อจาก task/T-032-toc-walker) | Codex | 2026-12-18 | [PR #26](https://github.com/sirapong-dotcom/portfolio/pull/26) |
