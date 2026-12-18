@@ -246,6 +246,10 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .single #ring:has(.film){width:min(100%,680px)}
 .single .film{aspect-ratio:16/9}
 .single .film img{object-position:50% 50%}
+#ringWrap.pair #ring{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#ringWrap.pair .film{transform:none!important}
+.film img[src$="/crafted.webp"]{object-position:center}
+@media(max-width:700px){#ringWrap.pair #ring{grid-template-columns:1fr}}
 #filmView{width:min(1080px,calc(100vw - 20px));max-width:none}
 #filmView video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100dvh - 130px);background:#000}
 #filmView a:not([hidden]){display:block;padding:12px 20px;text-decoration:underline}
@@ -735,6 +739,9 @@ const WORKS=[{
   ['wat-klang-follow','Follow Trandar at www.trandar.com','ติดตาม Trandar ที่ www.trandar.com']
  ]
 },{
+ c:3,title:['Crafted by Trandar','Crafted by Trandar'],brand:'Trandar',duration:'0:26',
+ thumb:'assets/playground/crafted.webp',video:'assets/playground/crafted.mp4'
+},{
  c:3,title:['Phan Rawang Shooting Range','สนามยิงปืนพันระวัง'],brand:'Trandar Acoustics',duration:'1:32',
  thumb:'assets/playground/phan-rawang.webp',video:'assets/playground/phan-rawang.mp4'
 }];
@@ -945,7 +952,10 @@ function buildWorks(){
  const list=WORKS.filter(w=>cat===0||w.c===cat),n=list.length;
  ringA=ringV=0;
  $('#ring').style.transform='rotateX(-6deg)';
- ringWrap.classList.toggle('single',n===1);
+ // Two opposite cards on a zero-radius ring hide one another.
+ const pair=n===2&&list.every(w=>w.video);
+ ringWrap.classList.toggle('single',n===1||pair);
+ ringWrap.classList.toggle('pair',pair);
  workHint();
  const R=n<3?0:Math.max(240,Math.round(110/Math.tan(Math.PI/n)));
  ringR=R;ringFit();
