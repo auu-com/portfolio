@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v20)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v21)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -56,7 +56,8 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-v20 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+v21 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+วิดีโอสนามยิงปืนพันระวังใช้ MP4 แบบ Fast Start ขนาด 20.4 MB ภาพ H.264 1280×720 ที่ 30 fps เสียง AAC 112 kbps
 Video production เพิ่ม Crafted by Trandar (0:26) ก่อนคลิปสนามยิงปืน เมื่อกรองเหลือวิดีโอสองใบในโหมด 3D ให้แสดงคู่กันและเรียงแนวตั้งที่จอกว้างไม่เกิน 700px ใช้ปก WebP แบบ lazy และเริ่มโหลด MP4 เมื่อกดเล่นเท่านั้น
 เริ่มฉาก Hero หลัง DOM พร้อม และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
 ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL โหลด auu-walk.webp (4 เฟรม), auu-sit.webp, auu-sleep.webp, auu-jump.webp, auu-resist.webp และ auu-carry.webp หลังภาพท่ายืนเมื่อเปิดการเคลื่อนไหว ปรับตำแหน่งตามฟอนต์และพื้นที่แสดงชื่อ ใช้ Three.js สำหรับอนุภาคพื้นหลัง
