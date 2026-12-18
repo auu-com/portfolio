@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-046 | วงแหวน Playground พอดีกรอบ | Claude | task/T-046-ring-fit | 2026-12-18 14:25 | `#playground` JS |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -37,6 +37,7 @@
 |---|---|---|---|---|
 | T-045 | ปกและแกลเลอรี Harmony Rocket to the Star 2026 | Codex | 2026-12-18 | [5fc5ff4](https://github.com/sirapong-dotcom/portfolio/commit/5fc5ff44a01f55208a58d367fd1375341737e3ea) |
 | T-044 | แยกกราฟิก Trandar 6 ภาพเป็นผลงานเดี่ยว | Codex | 2026-12-18 | [e3da30a](https://github.com/sirapong-dotcom/portfolio/commit/e3da30af9151c6655a3258e6cdd880cd991dd583) |
+| T-046 | วงแหวน Playground พอดีกรอบ | Claude | 2026-12-18 | [PR #33](https://github.com/sirapong-dotcom/portfolio/pull/33) |
 | T-043 | การ์ด Playground ขนาดเท่ากัน | Claude | 2026-12-18 | [PR #30](https://github.com/sirapong-dotcom/portfolio/pull/30) |
 | T-042 | ปกอัลบั้มเต็มกรอบ | Codex | 2026-12-18 | [commit](https://github.com/sirapong-dotcom/portfolio/commit/4c68b86c67d74298249f4f7616205dd8290df523) |
 | T-041 | กราฟิก Trandar 6 ภาพ | Codex | 2026-12-18 | [PR #28](https://github.com/sirapong-dotcom/portfolio/pull/28) |
