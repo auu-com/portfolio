@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-041 | กราฟิก Trandar 6 ภาพ | Codex | `task/T-041-trandar-graphics` | 2026-12-18 12:08 | #playground, assets/playground, README, docs/spec, TASKS, CHANGELOG |
 
 ## Backlog
 
