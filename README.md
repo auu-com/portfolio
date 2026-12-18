@@ -66,7 +66,7 @@
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
 | 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ พร้อมปกตัวอักษร SEO&AEO และแกลเลอรี 4 ภาพใน Harmony Rocket to the Star 2026 |
-| 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีกราฟิกสินค้า Trandar แยก 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง Social media content ยังเป็นตัวอย่าง (มีแค่ 4 หมวด: All works, Graphic design, Video production, Social media content) |
+| 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีกราฟิกสินค้า Trandar แยก 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง มีแค่ 3 หมวด: All works, Graphic design, Video production |
 | 06 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
 | 07 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |
 | 08 | `#contact` | มืด | อีเมล (ปุ่มคัดลอก), LinkedIn, ที่อยู่ระดับเมือง |
@@ -81,7 +81,7 @@
 | `EX` | 6 ด้านความเชี่ยวชาญ + id ของ project ที่เกี่ยวข้อง |
 | `BR`, `TL` | การ์ดแบรนด์ (`BR[i][6]` = สีพิกเซลหลังโลโก้) และ timeline การทำงาน |
 | `ST`, `CAT`, `PJ`, `CSH` | สถานะโปรเจกต์, หมวด, ข้อมูล case study (`img` ปกเต็ม และ `thumb` รูปย่อ และ `gallery` สำหรับภาพเลื่อนดูพร้อมคำบรรยายและ alt EN/TH), หัวข้อ 9 ส่วนของ panel |
-| `CATS`, `WG`, `WORKS` | หมวด (`null` = หมวดที่เจ้าของสั่งเอาออก: Photography, Motion graphics, AI creative, Experimental ห้ามใส่กลับ) สีตัวอย่าง และผลงานใน Creative playground ชุดภาพใช้ `title` EN/TH, `thumb` และ `images` แต่ละรูปเก็บชื่อไฟล์ WebP โดยไม่รวมนามสกุลกับ alt EN/TH ใน `openAlbum()` งานภาพเดียวไม่มีแถบนำทาง ชุดภาพเปิดตาม `startIndex` หรือเริ่มที่ภาพแรก |
+| `CATS`, `WG`, `WORKS` | หมวด (`null` = หมวดที่เจ้าของสั่งเอาออก: Photography, Motion graphics, Social media content, AI creative, Experimental ห้ามใส่กลับ) สีตัวอย่าง และผลงานใน Creative playground ชุดภาพใช้ `title` EN/TH, `thumb` และ `images` แต่ละรูปเก็บชื่อไฟล์ WebP โดยไม่รวมนามสกุลกับ alt EN/TH ใน `openAlbum()` งานภาพเดียวไม่มีแถบนำทาง ชุดภาพเปิดตาม `startIndex` หรือเริ่มที่ภาพแรก |
 | `WORKS[].video` | งาน Video production ใช้ `c:3`, `title` EN/TH, `brand`, `duration`, `thumb` และ `video` (MP4 H.264/AAC) คลิปแนวตั้งใช้ `portrait:true` โหลดคลิปเมื่อกดการ์ดผ่าน `openFilm()` และหยุดเล่นเมื่อปิด `#filmView` |
 | `LOGO`, `TOOLS` | path SVG และสีแบรนด์ของโลโก้เครื่องมือ / การจัดกลุ่ม |
 | `AWARD`, `CTG`, `CERT` | เกียรตินิยม/รางวัล, ป้ายประเภท, ใบรับรองและหลักสูตร; `CERT[].img` / `AWARD[i][2]` = รูปใน `assets/certs/` เปิดใน `dialog#certView` (รูปต้องปิดรหัสนักศึกษา/เกรดก่อน) |
@@ -111,7 +111,7 @@
 - ไม่มี skill bar แบบเปอร์เซ็นต์
 - โปรเจกต์ที่ยังไม่เสร็จต้องแสดงสถานะ (Completed / In progress / Proposed / Status to confirm)
 - **ห้ามใส่เบอร์โทรศัพท์** ในเว็บ ใน repo หรือใน commit ใดๆ ข้อมูลติดต่อมีแค่อีเมล, LinkedIn และเมือง
-- ส่วนที่เจ้าของสั่งเอาออกแล้ว อย่าใส่กลับ: หมวด Photography/Motion graphics/AI creative/Experimental ใน Playground, Creative mode, ตัวเลข output + กราฟ, career path row, TMD 2024, before/after, testimonials, ฟอร์มติดต่อ, LINE/resume ในส่วน contact
+- ส่วนที่เจ้าของสั่งเอาออกแล้ว อย่าใส่กลับ: หมวด Photography/Motion graphics/Social media content/AI creative/Experimental ใน Playground, Creative mode, ตัวเลข output + กราฟ, career path row, TMD 2024, before/after, testimonials, ฟอร์มติดต่อ, LINE/resume ในส่วน contact
 
 ## วิธีรัน
 

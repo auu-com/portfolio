@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-18 · T-052 · เอาหมวด Social media content ออกจาก Playground
+- ผู้ทำ: Claude
+- Section ที่แตะ: #playground (`CATS`, การ์ดตัวอย่าง), README.md, docs/spec.md, TASKS.md
+- เปลี่ยน: เอาหมวด Social media content และการ์ดตัวอย่าง 2 ใบออกตามที่เจ้าของสั่ง เหลือ All works, Graphic design, Video production ตอนนี้ Playground ไม่มีการ์ดตัวอย่างแล้ว
+- หมายเหตุ: `WG` ไม่ได้ใช้สร้างการ์ดตัวอย่างแล้ว เก็บไว้เผื่อใช้ภายหลัง
+
 ## 2026-12-18 · T-051 · เอาหมวด Playground ที่ไม่ใช้ออก
 - ผู้ทำ: Claude
 - Section ที่แตะ: #playground (`CATS`, ตัวอย่างการ์ด, ปุ่ม `#cats`), README.md, docs/spec.md, TASKS.md
