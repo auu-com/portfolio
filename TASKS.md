@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-041 | กราฟิก Trandar 6 ภาพ | Codex | `task/T-041-trandar-graphics` | 2026-12-18 12:08 | #playground, assets/playground, README, docs/spec, TASKS, CHANGELOG |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -35,6 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-041 | กราฟิก Trandar 6 ภาพ | Codex | 2026-12-18 | [PR #28](https://github.com/sirapong-dotcom/portfolio/pull/28) |
 | T-040 | วิดีโอใน Playground พรีวิวเต็มกรอบ | Claude | 2026-12-18 | [PR #27](https://github.com/sirapong-dotcom/portfolio/pull/27) |
 | T-039 | ตัวละครจิ๋ววิ่งตามหัวข้อในสารบัญ (ต่อจาก task/T-032-toc-walker) | Codex | 2026-12-18 | [PR #26](https://github.com/sirapong-dotcom/portfolio/pull/26) |
 | T-038 | เพิ่ม YouTube, TikTok, LinkedIn, Website ในเครื่องมือ Marketing | Claude | 2026-12-17 | [PR #25](https://github.com/sirapong-dotcom/portfolio/pull/25) |
