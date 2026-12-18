@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-047 | Crafted by Trandar ใน Video production | Codex | `task/T-047-crafted-video` | 2026-12-18 21:16 ICT | `#playground` ใน `index.html`, `assets/playground/`, `README.md`, `docs/spec.md`, `TASKS.md`, `CHANGELOG.md` |
 
 ## Backlog
 
