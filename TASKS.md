@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-050 | ปกตัวอักษร SEO&AEO | Codex | task/T-050-seo-cover | 2026-12-18 22:05 ICT | #work, index.html, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
