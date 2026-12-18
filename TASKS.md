@@ -34,6 +34,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-052 | เอาหมวด Social media content ออกจาก Playground | Claude | 2026-12-18 | [PR #40](https://github.com/auu-com/portfolio/pull/40) |
 | T-051 | เอาหมวด Experimental, AI creative, Motion graphics, Photography ออกจาก Playground | Claude | 2026-12-18 | [PR #39](https://github.com/auu-com/portfolio/pull/39) |
 | T-050 | ปกตัวอักษร SEO&AEO | Codex | 2026-12-18 | [PR #38](https://github.com/auu-com/portfolio/pull/38) |
 | T-049 | เพิ่มวิดีโอ Trandar 8 คลิปและเลื่อนโหลดการ์ด | Codex | 2026-12-18 | [PR #37](https://github.com/auu-com/portfolio/pull/37) |
