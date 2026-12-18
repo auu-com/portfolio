@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-044 | แยกกราฟิก Trandar 6 ภาพเป็นผลงานเดี่ยว | Codex | `task/T-044-separate-graphics` | 2026-12-18 13:34 | `#playground`, `assets/playground`, README, spec, TASKS, CHANGELOG |
 
 ## Backlog
 
