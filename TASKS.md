@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-039 | ตัวละครพิกเซลวิ่งตามหัวข้อสารบัญ (ต่อจาก task/T-032-toc-walker) | Codex | `task/T-039-toc-runner` | 2026-12-18 11:38 ICT | `#toc` ใน `index.html`, `README.md`, `docs/spec.md`, `TASKS.md`, `CHANGELOG.md` |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -35,6 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-039 | ตัวละครจิ๋ววิ่งตามหัวข้อในสารบัญ (ต่อจาก task/T-032-toc-walker) | Codex | 2026-12-18 | [PR #26](https://github.com/sirapong-dotcom/portfolio/pull/26) |
 | T-038 | เพิ่ม YouTube, TikTok, LinkedIn, Website ในเครื่องมือ Marketing | Claude | 2026-12-17 | [PR #25](https://github.com/sirapong-dotcom/portfolio/pull/25) |
 | T-037 | ชื่อภาษาไทย "ศิรพงษ์" เมื่อเปลี่ยนเป็น TH | Claude | 2026-12-17 | [PR #24](https://github.com/sirapong-dotcom/portfolio/pull/24) |
 | T-036 | เล่นวิดีโอสนามยิงปืนพันระวังใน Video production | Codex | 2026-12-17 | [PR #23](https://github.com/sirapong-dotcom/portfolio/pull/23) |
