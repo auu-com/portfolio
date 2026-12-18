@@ -35,7 +35,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-040 | วิดีโอใน Playground พรีวิวเต็มกรอบ | Claude | 2026-12-18 | PR (pending) |
+| T-040 | วิดีโอใน Playground พรีวิวเต็มกรอบ | Claude | 2026-12-18 | [PR #27](https://github.com/sirapong-dotcom/portfolio/pull/27) |
 | T-039 | ตัวละครจิ๋ววิ่งตามหัวข้อในสารบัญ (ต่อจาก task/T-032-toc-walker) | Codex | 2026-12-18 | [PR #26](https://github.com/sirapong-dotcom/portfolio/pull/26) |
 | T-038 | เพิ่ม YouTube, TikTok, LinkedIn, Website ในเครื่องมือ Marketing | Claude | 2026-12-17 | [PR #25](https://github.com/sirapong-dotcom/portfolio/pull/25) |
 | T-037 | ชื่อภาษาไทย "ศิรพงษ์" เมื่อเปลี่ยนเป็น TH | Claude | 2026-12-17 | [PR #24](https://github.com/sirapong-dotcom/portfolio/pull/24) |
