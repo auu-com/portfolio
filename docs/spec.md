@@ -42,7 +42,8 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 [สถานะ]
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
 05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด คลิกเปิดดู
-   Things I made. → Graphic design มีกราฟิก Trandar 3 ชุด ชุดละ 2 ภาพ (ZIVANA กับ VOKE, dBphon และ FocusF กับ HEPLAR) ใช้ปก WebP กว้าง 480px เปิดที่ภาพแรก คงสัดส่วนต้นฉบับ มีคำบรรยาย EN/TH
+   Things I made. → Graphic design ปกอัลบั้มในวงแหวนและ Grid ปรับความสูงตามสัดส่วนภาพจริงโดยอัตโนมัติ ภาพเต็มกรอบ ไม่มีแถบขอบและไม่ตัดข้อความ
+   มีกราฟิก Trandar 3 ชุด ชุดละ 2 ภาพ (ZIVANA กับ VOKE, dBphon และ FocusF กับ HEPLAR) ใช้ปก WebP กว้าง 480px เปิดที่ภาพแรก คงสัดส่วนต้นฉบับ มีคำบรรยาย EN/TH
    ชุด Trandar ศาลาการเปรียญ วัดกลางบางปลาม้า ใช้ปลาม้า (4) เป็นปก
    แสดงรูปย่อ WebP 480×600 แบบ lazy เปิดแกลเลอรีแล้วจึงโหลดภาพเต็ม 1080×1350 เริ่มที่ภาพ (5) ต่อด้วย (6) และ (7) กลับไปดูปกเต็มได้ เลือกรูปย่อ ปัดซ้ายขวา กดปุ่มหรือลูกศรคีย์บอร์ด ปิดด้วย Esc ปุ่มปิด หรือแตะพื้นหลัง
    Things I made. → Video production แสดงการ์ดสนามยิงปืนพันระวังของ Trandar Acoustics ใช้เฟรมแรกเป็นปก WebP และระบุความยาว 1:32 กดแล้วเล่น MP4 720p ใน dialog ผ่าน video controls และ playsinline ใช้ได้ทั้ง 3D และ Grid หยุดและคืนทรัพยากรเมื่อปิด ใช้ไฟล์เว็บที่แทนเบอร์โทรท้ายคลิปด้วยเว็บไซต์แล้วเท่านั้น
