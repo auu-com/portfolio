@@ -877,7 +877,11 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('on
 /* playground */
 let ringA=0,ringV=0,drag=false,lx=0,dx0=0;
 const album=$('#albumView'),albumImage=$('#albumImage'),ringWrap=$('#ringWrap');
-let ringVisible=false;
+let ringVisible=false,worksReady=false;
+const worksObserver=new IntersectionObserver(([entry])=>{
+ if(entry.isIntersecting)buildWorks();
+},{rootMargin:'700px 0px'});
+worksObserver.observe($('#playground'));
 new IntersectionObserver(([entry])=>{ringVisible=entry.isIntersecting}).observe(ringWrap);
 function openAlbum(w){
  const images=w.images,n=images.length,prev=$('#albumPrev'),next=$('#albumNext');
@@ -976,6 +980,7 @@ function ringFit(){
 }
 addEventListener('resize',ringFit);
 function buildWorks(){
+ if(!worksReady){worksReady=true;worksObserver.disconnect()}
  const list=WORKS.filter(w=>cat===0||w.c===cat),n=list.length;
  ringA=ringV=0;
  $('#ring').style.transform='rotateX(-6deg)';
@@ -1039,7 +1044,7 @@ function render(){
  $('#tabs').innerHTML=[['all',[t('all'),t('all')]],...Object.entries(CAT)].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===pcat}">${L(...v)}<span>${cnt(k)}</span></button>`).join('');
  $('#pj').innerHTML=PJ.map((p,i)=>`<li><button type="button" data-p="${i}">${thumbnail(p)}<h3>${p.t}</h3><span class="c"><b>${L(...CAT[p.k])}</b>${LA(p.c)}</span>${st(p.s)}</button></li>`).join('');
  $('#cats').innerHTML=CATS.map((c,i)=>`<button type="button" data-c="${i}" aria-pressed="${i===cat}">${i===1?t('pg_graphic'):i===3?t('pg_video'):c}</button>`).join('');
- buildWorks();
+ if(worksReady)buildWorks();else workHint();
  const ico=n=>{const l=LOGO[n];return l[0]?`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="${l[0]}"/></svg>`:`<span class="mk" aria-hidden="true">${n[0]}</span>`};
  const SP=[3,3,6,6,6,12],nT=n=>`${n} ${lang==='en'&&n===1?'tool':t('tl_n')}`;
  $('#toolbox').innerHTML=`<p class="thint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg>${t('tl_h')}</p><div class="tcats">`+TOOLS.map((g,i)=>`<div class="trow" style="--sp:${SP[i]}"><h4>${g[0]}<small>${nT(g[1].length)}</small></h4><ul class="tgrid">${g[1].map(x=>`<li><button type="button" class="tk" data-h="1" style="--c:${LOGO[x][1]}" aria-label="${x}">${ico(x)}<span class="nm">${x}</span></button></li>`).join('')}</ul></div>`).join('')+`</div><div class="tcount"><span><b>${TOOLS.reduce((a,g)=>a+g[1].length,0)}</b>${t('tl_n')}</span><span><b>${TOOLS.length}</b>${t('tl_g')}</span></div>`;

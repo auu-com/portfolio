@@ -58,6 +58,7 @@ Footer: 4 ประโยค personal branding
 == เทคนิค ==
 v22 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 วิดีโอสนามยิงปืนพันระวังใช้ MP4 แบบ Fast Start ขนาด 20.4 MB ภาพ H.264 1280×720 ที่ 30 fps เสียง AAC 112 kbps
+เริ่มสร้างการ์ดผลงานเมื่ออยู่ห่างจากส่วน Playground ไม่เกิน 700px หรือเมื่อเลือกหมวด
 Video production มี 10 คลิปในวงแหวนและ Grid ใช้ปก WebP แบบ lazy เริ่มโหลด MP4 เมื่อกดเล่นและคืนทรัพยากรเมื่อปิด ตั้ง portrait:true เพื่อใช้กรอบ 9:16 สำหรับคลิปแนวตั้ง 6 คลิป ส่วน 4 คลิปแนวนอนใช้ 16:9 วิดีโอใหม่ใช้ Fast Start H.264/AAC แนวตั้ง 540×960 แนวนอน 1280×720
 เริ่มฉาก Hero หลัง DOM พร้อม และเคารพปุ่มลดการเคลื่อนไหวกับ prefers-reduced-motion
 ภาพตัวละครใช้ assets/sirapong-auu.webp พื้นหลังโปร่งใส โหลดทันทีและแสดงได้แม้ไม่มี WebGL โหลด auu-walk.webp (4 เฟรม), auu-sit.webp, auu-sleep.webp, auu-jump.webp, auu-resist.webp และ auu-carry.webp หลังภาพท่ายืนเมื่อเปิดการเคลื่อนไหว ปรับตำแหน่งตามฟอนต์และพื้นที่แสดงชื่อ ใช้ Three.js สำหรับอนุภาคพื้นหลัง
