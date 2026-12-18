@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-046 | วงแหวน Playground พอดีกรอบ | Claude | task/T-046-ring-fit | 2026-12-18 14:25 | `#playground` JS |
 
 ## Backlog
 
