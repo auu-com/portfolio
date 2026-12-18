@@ -170,6 +170,16 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .pj button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .pj .th{width:128px;aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .pj img.th{object-fit:cover}
+.seo-art{position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;background:#101010;color:white}
+#peek.seo-art,.cover.seo-art{padding:0}
+.seo-art::before,.seo-art::after{content:"";position:absolute;width:100%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle closest-side,transparent 0 4%,#ff5c00 4.1% 4.45%,transparent 4.6% 5%);z-index:-1}
+.pj .seo-art::before,.pj .seo-art::after{background:repeating-radial-gradient(circle closest-side,transparent 0 10%,#ff5c00 11% 12%,transparent 13% 14%)}
+.seo-art::before{left:29%;bottom:75%;transform:skewX(-32deg)}
+.seo-art::after{right:29%;top:75%;transform:skewX(-32deg)}
+.seo-art strong{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:700 18.8cqw/1 "Space Grotesk",Arial,sans-serif;letter-spacing:-.052em;padding-right:.052em}
+.seo-art em{font:italic bold 1em/1 Georgia,serif;color:var(--acc);margin:0 .055em 0 .025em}
+.seo-art svg{position:absolute;width:8%;right:6%;bottom:9%;fill:var(--acc)}
+.seo-art svg:first-child{left:6%;top:9%;fill:none;stroke:currentColor;stroke-width:2.5}
 .pj .th i{font:600 12px Inter,sans-serif;font-style:normal;color:#fff;border:1px dashed rgba(255,255,255,.7);padding:3px 8px;border-radius:99px}
 .pj h3{font-size:clamp(21px,2.8vw,36px);transition:color .2s}
 .pj .c{color:var(--mute);font-size:15px}
@@ -547,7 +557,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
   <ul class="pj" id="pj"></ul>
  </div>
 </section>
-<div id="peek"></div>
+<div id="peek" aria-hidden="true"></div>
 
 <section id="playground" class="band dark">
  <div class="wrap" id="pgw">
@@ -685,7 +695,7 @@ const TL=[['Oct 2025 – now','ต.ค. 2568 – ปัจจุบัน','Tran
 const ST={done:['Completed','เสร็จแล้ว'],prog:['In progress','กำลังดำเนินการ'],prop:['Proposed strategy','แผนที่เสนอ'],tbc:['Status to confirm','รอยืนยันสถานะ']};
 const CAT={seo:['SEO & AEO','SEO & AEO'],social:['Social traffic growth','เพิ่ม traffic โซเชียล'],event:['Event marketing','การตลาดอีเวนต์'],strat:['Strategy & campaigns','กลยุทธ์และแคมเปญ'],ai:['AI & automation','AI และ Automation']};
 const PJ=[
- {id:'seo',k:'seo',t:'Trandar SEO & AEO',c:['Organic search and AI answer visibility','เพิ่มการมองเห็นบน Google และคำตอบของ AI'],s:'prog',g:['#1a1a1a','#ff5c00'],
+ {id:'seo',k:'seo',typeCover:true,t:'Trandar SEO & AEO',c:['Organic search and AI answer visibility','เพิ่มการมองเห็นบน Google และคำตอบของ AI'],s:'prog',g:['#1a1a1a','#ff5c00'],
   d:{en:['Growing organic visibility for the Trandar website, both in search results and in answers from AI assistants (AEO).','Before this work, the Trandar website barely showed up on Google, with only about 50 impressions a day.',null,null,['Keyword research and content planning','Writing and publishing SEO articles','Structuring content so AI answer engines can quote it','Website content management','Tracking results in Google Search Console and GA4'],null,null,['Daily Google impressions grew from about 50 to about 3,000','5.98K clicks and 162K impressions (Google Search Console, 17 Dec 2025 – Dec 2026)','3.7% average CTR and 8.3 average position'],null],
      th:['เพิ่มการมองเห็นของเว็บไซต์ Trandar ทั้งในผลการค้นหาและในคำตอบของผู้ช่วย AI (AEO)','ก่อนเริ่มงานนี้ เว็บไซต์ Trandar แทบไม่ขึ้นบน Google มีการแสดงผลเพียงประมาณ 50 ครั้งต่อวัน',null,null,['วิจัยคีย์เวิร์ดและวางแผนคอนเทนต์','เขียนและเผยแพร่บทความ SEO','จัดโครงสร้างเนื้อหาให้ AI หยิบไปตอบได้','ดูแลเนื้อหาบนเว็บไซต์','ติดตามผลด้วย Google Search Console และ GA4'],null,null,['การแสดงผลบน Google ต่อวันเพิ่มจากประมาณ 50 เป็นประมาณ 3,000 ครั้ง','คลิก 5.98K ครั้ง และการแสดงผล 162K ครั้ง (Google Search Console, 17 ธ.ค. 2568 – ธ.ค. 2569)','CTR เฉลี่ย 3.7% และอันดับเฉลี่ย 8.3'],null]}},
  {id:'social',k:'social',t:'Social Media Traffic Growth',c:['Growing traffic from social channels','เพิ่มยอด traffic จากช่องทางโซเชียล'],s:'prog',g:['#ff5c00','#ffb347'],
@@ -797,7 +807,8 @@ const ph=s=>`<span class="ph">${s}</span>`;
 const st=s=>`<span class="st ${s}">${L(...ST[s])}</span>`;
 const grad=g=>`linear-gradient(135deg,${g[0]},${g[1]})`;
 const cover=(p,src=p.img)=>src?`url(${src}) center/cover no-repeat`:grad(p.g);
-const thumbnail=p=>p.img?`<img class="th" src="${p.thumb||p.img}" alt="" loading="lazy" decoding="async">`:`<span class="th" style="background:${grad(p.g)}"><i>IMG</i></span>`;
+const seoArt=`<svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg><strong>SEO<em>&amp;</em>AEO</strong><svg viewBox="0 0 24 24"><path d="M12 0Q13 11 24 12Q13 13 12 24Q11 13 0 12Q11 11 12 0"/></svg>`;
+const thumbnail=p=>p.typeCover?`<span class="th seo-art" aria-hidden="true">${seoArt}</span>`:p.img?`<img class="th" src="${p.thumb||p.img}" alt="" loading="lazy" decoding="async">`:`<span class="th" style="background:${grad(p.g)}"><i>IMG</i></span>`;
 
 $('#name').innerHTML='SIRAPONG.'.split('').map(c=>`<span aria-hidden="true">${c}</span>`).join('');
 let letters=$$('#name span');
@@ -826,7 +837,7 @@ function caseHTML(i){
   return `<div><h4>0${k+1} ${L(h[0],h[1])}</h4>${body}</div>`}).join('');
  return `<div class="top">${st(p.s)}<button id="close" type="button" aria-label="${t('close')}">×</button></div>
  <span class="small">${L(...CAT[p.k])}</span><h2 id="mT">${p.t}</h2><div class="tags">${LA(p.c)}</div>
- ${p.gallery?galleryHTML(p):`<div class="cover" style="background:${cover(p)}">${p.img?'':ph(L('Placeholder · add a cover photo','ตัวอย่าง · ใส่รูปปกโปรเจกต์'))}</div>`}
+ ${p.typeCover?`<div class="cover seo-art" aria-hidden="true">${seoArt}</div>`:p.gallery?galleryHTML(p):`<div class="cover" style="background:${cover(p)}">${p.img?'':ph(L('Placeholder · add a cover photo','ตัวอย่าง · ใส่รูปปกโปรเจกต์'))}</div>`}
  <div class="cs">${rows}</div>
  ${p.s==='prop'?`<p class="small" style="margin-top:16px">${L('Proposed strategy: goals are shown separately from real results.','แผนที่เสนอ: แยกเป้าหมายออกจากผลลัพธ์จริง')}</p>`:''}`;
 }
@@ -1066,7 +1077,7 @@ function render(){
  brResets.clear();$$('#br .lg').forEach((f,i)=>brPix(f,BR[i][6]));$('#br').setAttribute('aria-label',t('br_l'));$('#brP').setAttribute('aria-label',t('br_p'));$('#brN').setAttribute('aria-label',t('br_n'));brUpd();
  $$('#br>li').forEach(li=>{li.onpointerenter=()=>{$('#bbg').style.background=grad(BR[+li.dataset.b][5]);$('#bbg').classList.add('on')};li.onpointerleave=()=>$('#bbg').classList.remove('on')});
  $$('#tabs button').forEach(b=>b.onclick=()=>showProjects(b.dataset.k));
- $$('#pj button').forEach(b=>{const p=PJ[+b.dataset.p];b.onclick=()=>openCase(+b.dataset.p);b.onpointerenter=()=>{peek.style.background=cover(p,p.thumb);peek.textContent=p.img?'':L('Placeholder cover · ','ตัวอย่าง ภาพปก · ')+p.t;peek.classList.add('on')};b.onpointerleave=()=>peek.classList.remove('on')});
+ $$('#pj button').forEach(b=>{const p=PJ[+b.dataset.p];b.onclick=()=>openCase(+b.dataset.p);b.onpointerenter=()=>{peek.classList.toggle('seo-art',!!p.typeCover);peek.style.background=p.typeCover?'':cover(p,p.thumb);if(p.typeCover)peek.innerHTML=seoArt;else peek.textContent=p.img?'':L('Placeholder cover · ','ตัวอย่าง ภาพปก · ')+p.t;peek.classList.add('on')};b.onpointerleave=()=>peek.classList.remove('on')});
  $$('#cats button').forEach(b=>b.onclick=()=>{cat=+b.dataset.c;$$('#cats button').forEach(x=>x.setAttribute('aria-pressed',x===b));buildWorks()});
  $$('h2.t').forEach(h=>hObs.observe(h));
  showProjects(pcat,false);

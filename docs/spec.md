@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v22)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v23)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -35,7 +35,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    Marketing Strategy / Digital Marketing / Creative & Content / Website, SEO & AEO / Data & Analytics / AI & Automation
 03 Brands & experience: การ์ดโลโก้จริง 4 แบรนด์ เลื่อนแนวนอนได้ (ปุ่ม/ลาก/ปัด) (Trandar, Harmony Foundation, Allable, Le Méridien Chiang Rai Resort) พื้นหลังโลโก้เป็นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ hover แล้วการ์ดยกขึ้น โลโก้ขยาย
    Employment: Trandar Acoustics, Allable (Online Marketing Specialist, ต.ค. 2025–ปัจจุบัน), Le Méridien Chiang Rai (Marcom intern, เม.ย.–พ.ค. 2024)
-04 Selected projects: แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว
+04 Selected projects: ใช้ปกตัวอักษร SEO&AEO สีขาวและส้มบนพื้นดำในรายการ พรีวิว และรายละเอียด Trandar SEO & AEO โดยไม่โหลดไฟล์ภาพเพิ่ม · แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว
    แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings)
    - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 ผลลัพธ์จริง: การแสดงผลต่อวันจาก ~50 เป็น ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR 3.7%, อันดับเฉลี่ย 8.3 (17 ธ.ค. 2568 – ธ.ค. 2569)
    - Social Media Traffic Growth (In progress): ดูแลช่องทาง FB/IG/TikTok/LINE OA/YouTube/เว็บไซต์, Facebook Ads, วิเคราะห์ผล [ผลลัพธ์]
@@ -56,7 +56,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-v22 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+v23 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 วิดีโอสนามยิงปืนพันระวังใช้ MP4 แบบ Fast Start ขนาด 20.4 MB ภาพ H.264 1280×720 ที่ 30 fps เสียง AAC 112 kbps
 เริ่มสร้างการ์ดผลงานเมื่ออยู่ห่างจากส่วน Playground ไม่เกิน 700px หรือเมื่อเลือกหมวด
 Video production มี 10 คลิปในวงแหวนและ Grid ใช้ปก WebP แบบ lazy เริ่มโหลด MP4 เมื่อกดเล่นและคืนทรัพยากรเมื่อปิด ตั้ง portrait:true เพื่อใช้กรอบ 9:16 สำหรับคลิปแนวตั้ง 6 คลิป ส่วน 4 คลิปแนวนอนใช้ 16:9 วิดีโอใหม่ใช้ Fast Start H.264/AAC แนวตั้ง 540×960 แนวนอน 1280×720
