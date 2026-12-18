@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-049 | เพิ่มวิดีโอ 8 คลิปและปรับโหลด | Codex | task/T-049-video-library | 2026-12-18 21:49 ICT | #playground, index.html, assets/playground, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
