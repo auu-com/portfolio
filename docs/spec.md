@@ -36,7 +36,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 03 Brands & experience: การ์ดโลโก้จริง 4 แบรนด์ เลื่อนแนวนอนได้ (ปุ่ม/ลาก/ปัด) (Trandar, Harmony Foundation, Allable, Le Méridien Chiang Rai Resort) พื้นหลังโลโก้เป็นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ hover แล้วการ์ดยกขึ้น โลโก้ขยาย
    Employment: Trandar Acoustics, Allable (Online Marketing Specialist, ต.ค. 2025–ปัจจุบัน), Le Méridien Chiang Rai (Marcom intern, เม.ย.–พ.ค. 2024)
 04 Selected projects: ใช้ปกตัวอักษร SEO&AEO สีขาวและส้มบนพื้นดำในรายการ พรีวิว และรายละเอียด Trandar SEO & AEO โดยไม่โหลดไฟล์ภาพเพิ่ม · แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว
-   แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings)
+   แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings) หัวข้อ 08 Results & impact ที่มีข้อมูลจะเป็นกล่องสีส้มอ่อน มีแถบส้มด้านซ้าย ตัวอักษรใหญ่ขึ้น และตัวเลขเป็นตัวหนาสีส้ม (ไม่ทำกับวันที่ในวงเล็บ)
    ไม่แสดงป้ายสถานะ (Completed / In progress ฯลฯ) ทั้งในรายการและใน panel ตามที่เจ้าของสั่ง (T-054) สถานะในวงเล็บด้านล่างเป็นข้อมูลภายในเท่านั้น
    - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 ผลลัพธ์จริง: การแสดงผลต่อวันจาก ~50 เป็น ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR 3.7%, อันดับเฉลี่ย 8.3 (17 ธ.ค. 2568 – ธ.ค. 2569)
    - Social Media Traffic Growth (In progress): ดูแลโซเชียล 13+ ช่องทาง จาก 3 บริษัทในเครือ เน้น Facebook Trandar, Facebook Ads, วิเคราะห์ผล ผลลัพธ์: ยอดวิวเฉลี่ย/เดือนของ Facebook Trandar จาก ~3,000–4,000 เป็น ~11,000–13,000, ยอดวิว 184.3K (organic 170.1K) 1 ม.ค. – 18 ธ.ค. 2569 จาก Facebook Content overview
@@ -72,6 +72,6 @@ Rocket ใช้ rocket-entrance-thumb.webp ในรายการและเ
 
 ## ข้อมูลที่ยังต้องเตรียม
 - รูปโปรไฟล์ และไฟล์ Resume PDF
-- รูปปกและรายละเอียดของ case study แต่ละชิ้น (โดยเฉพาะผลลัพธ์ traffic โซเชียล)
+- รูปปกและรายละเอียดของ case study แต่ละชิ้น
 - สถานะของ Movie Night #6 และ Store Campaign
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
