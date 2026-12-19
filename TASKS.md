@@ -34,7 +34,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-054 | เอาป้ายสถานะโปรเจกต์ออก | Claude | 2026-12-19 | PR (branch `claude/project-thread-vhd36m`) |
+| T-054 | เอาป้ายสถานะโปรเจกต์ออก | Claude | 2026-12-19 | [PR #43](https://github.com/auu-com/portfolio/pull/43) |
 | T-053 | เพิ่ม Instagram ในเครื่องมือ Marketing | Claude | 2026-12-18 | [PR #41](https://github.com/auu-com/portfolio/pull/41) |
 | T-052 | เอาหมวด Social media content ออกจาก Playground | Claude | 2026-12-18 | [PR #40](https://github.com/auu-com/portfolio/pull/40) |
 | T-051 | เอาหมวด Experimental, AI creative, Motion graphics, Photography ออกจาก Playground | Claude | 2026-12-18 | [PR #39](https://github.com/auu-com/portfolio/pull/39) |
