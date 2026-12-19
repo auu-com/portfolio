@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-060 | เพิ่มไอคอน ElevenLabs และ MiniMax ในหมวด AI | Claude | `claude/project-thread-c6yg3w` | 2026-12-19 11:15 | `#tools` (`TOOLS`, `LOGO`) |
 
 ## Backlog
 
