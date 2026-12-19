@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-054 | เอาป้ายสถานะโปรเจกต์ (Completed / In progress ฯลฯ) ออก | Claude | claude/project-thread-vhd36m | 2026-12-19 09:57 | `#work` (รายการ + panel case study), README.md, docs/spec.md |
 
 ## Backlog
 
