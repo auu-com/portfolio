@@ -860,6 +860,22 @@ const CSH=[['Project overview','ภาพรวมโปรเจกต์'],['T
 const CATS=['All works','Graphic design',null,'Video production',null,null,null,null]; // null = category removed by the owner (T-051, T-052); keep indexes for WORKS[].c
 const WG=[['#ff5c00','#ffe14d'],['#1f3bff','#00c2a8'],['#3a3a3a','#ff5c00'],['#ff3d7f','#ffb347'],['#0a1f8f','#8ab4ff'],['#5a0f0f','#ff5c00'],['#00c2a8','#ffe14d']];
 const WORKS=[{
+ c:1,brand:'Harmony Foundation',title:['Harmony Foundation · Merry Christmas','Harmony Foundation · สุขสันต์วันคริสต์มาส'],
+ thumb:'assets/playground/poster-christmas-thumb.webp',
+ images:[['poster-christmas','Santa carrying glowing ornaments with Harmony Foundation and partner logos','ซานตาคลอสถือถุงลูกแก้วเรืองแสงที่มีโลโก้ Harmony Foundation และพันธมิตร']]
+},{
+ c:1,title:['Trandar · Six acoustic ceiling designs','Trandar · ฝ้าซับเสียงลายสวย 6 แบบ'],
+ thumb:'assets/playground/poster-ceilings-thumb.webp',
+ images:[['poster-ceilings','Trandar acoustic ceiling poster with interior photos and orange sound waves','โปสเตอร์ฝ้าซับเสียง 6 แบบ ใช้ภาพตกแต่งภายในและเส้นคลื่นสีส้ม']]
+},{
+ c:1,title:['Trandar · Happy Loy Krathong','Trandar · สุขสันต์วันลอยกระทง'],
+ thumb:'assets/playground/poster-loy-krathong-thumb.webp',
+ images:[['poster-loy-krathong','Candlelit krathongs and the Trandar mascot under a full moon','กระทงแสงเทียนและมาสคอต Trandar ใต้แสงจันทร์เต็มดวง']]
+},{
+ c:1,brand:'Trandar Store',title:['Trandar Store · Bestsellers for contractors','Trandar Store · สินค้าขายดีที่ช่างและผู้รับเหมาเลือกใช้'],
+ thumb:'assets/playground/poster-bestsellers-thumb.webp',
+ images:[['poster-bestsellers','Trandar Store poster featuring AMF Mercure, VOKE, ZIVANA and HEPLAR','โปสเตอร์สินค้าขายดีของ Trandar Store แสดง AMF Mercure, VOKE, ZIVANA และ HEPLAR']]
+},{
  c:1,title:['dBphon S50 · Wall insulation','dBphon S50 · ฉนวนในผนัง'],
  thumb:'assets/playground/dbphon-s50-thumb.webp',
  images:[['dbphon-s50','dBphon S50 insulation shown inside a cutaway wall','ภาพตัดผนังเผยให้เห็นฉนวนใยหิน dBphon S50 ภายใน']]
@@ -1057,7 +1073,7 @@ function openAlbum(w){
   const [file,en,th]=images[index];
   albumImage.alt=L(en,th);
   albumImage.src='assets/playground/'+file+'.webp';
-  $('#albumInfo').textContent=`Trandar · ${t('pg_graphic')}`+(n>1?` · ${index+1} / ${n}`:'');
+  $('#albumInfo').textContent=`${w.brand||'Trandar'} · ${t('pg_graphic')}`+(n>1?` · ${index+1} / ${n}`:'');
   thumbs.forEach((b,j)=>b.setAttribute('aria-pressed',j===index));
  }
  album.querySelectorAll('.preview').forEach(b=>b.remove());

@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v32 · T-063 · Graphic design posters
+- Codex เพิ่มการ์ดคริสต์มาส ฝ้าซับเสียง ลอยกระทง และสินค้าขายดีใน #playground พร้อมชื่อแบรนด์และ alt EN/TH ใน index.html, assets/playground/poster-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
+- ตรวจ Chrome 1440px EN และ 375px TH reduced motion ทั้ง 3D และ Grid เปิดภาพเดี่ยวครบ 4 ชิ้น คงสัดส่วน 4:5 และ 1:1 ไม่มี console error
+- Lighthouse ผ่าน HTTP ในเครื่อง 3 รอบ Performance มือถือ 77/76/90 มัธยฐาน 77 ไม่โหลดโปสเตอร์ตอนเปิดหน้า วัดแยกจากการทดสอบใช้งานซ้ำ 88/91/96 มัธยฐาน 91 เดสก์ท็อป 99/99/99 ผ่านเป้า 85
+
 ## 2026-12-19 · v31 · T-062 · แสดง 7 โปรเจคแรกพร้อมปุ่มดูทั้งหมด
 - ผู้ทำ: Claude
 - Section ที่แตะ: #work (`showProjects()`, `PJ_MAX`, `pjAll`, `#pjMore`, CSS `.pjm`, ข้อความ `pj_all`/`pj_less` ใน T.en/T.th), README.md, docs/spec.md, TASKS.md

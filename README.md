@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v30 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v32 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -32,7 +32,7 @@
 .
 ├── index.html        ← เว็บทั้งหมด (CSS อยู่ใน <style>, JS อยู่ใน <script> ท้ายไฟล์)
 ├── assets/
-│   ├── playground/        ← กราฟิกสินค้า Trandar ภาพชุดวัดกลางบางปลาม้าและปกวิดีโอ (WebP) พร้อมวิดีโอ 10 คลิป (MP4)
+│   ├── playground/        ← โปสเตอร์ Harmony Foundation และ Trandar กราฟิกสินค้า Trandar ภาพชุดวัดกลางบางปลาม้าและปกวิดีโอ (WebP) พร้อมวิดีโอ 10 คลิป (MP4)
 │   ├── auu-walk.webp      ← ภาพเดินสี่เฟรมเรียงแนวนอน
 │   ├── auu-sit.webp       ← ท่านั่งห้อยขา
 │   ├── auu-jump.webp      ← กระโดดชูกำปั้นและยกเข่าทั้งสองข้าง
@@ -72,7 +72,7 @@
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
 | 04 | `#work` | สว่าง | case studies กรองตามหมวด, แสดง 7 รายการแรก (`PJ_MAX`) ที่เหลือซ่อนไว้หลังปุ่มดูทั้งหมด, คลิกเปิด panel 9 หัวข้อ พร้อมปกตัวอักษร SEO&AEO และแกลเลอรี WAGC Golf (4 ภาพ), Harmony Movie Night #6 (5 ภาพ), Harmony Movie Night #5 (5 ภาพ), Harmony Movie Night #4 (4 ภาพ), Harmony Rocket to the Star 2026 (4 ภาพ) และ 2025 (5 ภาพ) |
-| 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีกราฟิกสินค้า Trandar แยก 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง มีแค่ 3 หมวด: All works, Graphic design, Video production |
+| 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีโปสเตอร์เทศกาลและสินค้า 4 ชิ้น กราฟิกสินค้า Trandar 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง มีแค่ 3 หมวด: All works, Graphic design, Video production |
 | 06 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
 | 07 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |
 | 08 | `#contact` | มืด | อีเมล (ปุ่มคัดลอก), LinkedIn, ที่อยู่ระดับเมือง |
