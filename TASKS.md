@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-061 | Harmony Rocket to the Star 2025 | Codex | task/T-061-rocket-2025 | 2026-12-19 11:25 ICT | #work, index.html, assets/rocket25-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -25,13 +25,14 @@
 
 - resume PDF
 - รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study
-- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Movie Night #4, #5, #6 และ WAGC Golf 2026
+- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Rocket to the Star 2025, Movie Night #4, #5, #6 และ WAGC Golf 2026
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
 ## Done
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-061 | Harmony Rocket to the Star 2025 | Codex | 2026-12-19 | [PR #51](https://github.com/auu-com/portfolio/pull/51) |
 | T-060 | เพิ่มไอคอน ElevenLabs และ MiniMax ในหมวด AI | Claude | 2026-12-19 | [PR #50](https://github.com/auu-com/portfolio/pull/50) |
 | T-059 | Harmony Movie Night #5 | Codex | 2026-12-19 | [PR #49](https://github.com/auu-com/portfolio/pull/49) |
 | T-058 | Harmony Movie Night #4 | Codex | 2026-12-19 | [PR #48](https://github.com/auu-com/portfolio/pull/48) |
