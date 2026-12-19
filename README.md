@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v26 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v27 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -46,6 +46,7 @@
 │   ├── logo-allable.webp
 │   ├── social-traffic*.webp  ← ปกและภาพย่อ Social Media Traffic Growth
 │   ├── wagc-*.webp ← ภาพย่อและแกลเลอรี Harmony & Friends WAGC Golf 2026
+│   ├── movie4-*.webp ← ปกและแกลเลอรี Harmony Movie Night #4
 │   ├── movie-night-*.webp ← ภาพย่อและภาพงาน Harmony Movie Night #6 จำนวน 5 ภาพ
 │   ├── rocket-entrance-thumb.webp  ← รูปย่อในรายการและภาพตัวอย่างเมื่อชี้เมาส์
 │   ├── rocket-*.webp      ← ปกทางเข้าและภาพลงทะเบียน บูธกิจกรรม งานเลี้ยงของ Harmony Rocket to the Star 2026
@@ -68,7 +69,7 @@
 | 01 | `#about` | สว่าง | ภาพชูสองนิ้วพื้นโปร่งใส (`assets/about-sirapong.webp`) บนพิกเซลสีขาวที่ตอบสนองต่อเมาส์และสัมผัส (`initAboutPixels`, canvas) + quote + 3 ย่อหน้า |
 | 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
-| 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ พร้อมปกตัวอักษร SEO&AEO และแกลเลอรี WAGC Golf (4 ภาพ), Harmony Movie Night #6 (5 ภาพ) และ Harmony Rocket to the Star 2026 (4 ภาพ) |
+| 04 | `#work` | สว่าง | case studies กรองตามหมวด, คลิกเปิด panel 9 หัวข้อ พร้อมปกตัวอักษร SEO&AEO และแกลเลอรี WAGC Golf (4 ภาพ), Harmony Movie Night #6 (5 ภาพ), Harmony Movie Night #4 (4 ภาพ) และ Harmony Rocket to the Star 2026 (4 ภาพ) |
 | 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีกราฟิกสินค้า Trandar แยก 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง มีแค่ 3 หมวด: All works, Graphic design, Video production |
 | 06 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
 | 07 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |

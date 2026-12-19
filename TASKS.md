@@ -25,13 +25,14 @@
 
 - resume PDF
 - รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study
-- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Movie Night #6 และ WAGC Golf 2026
+- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Movie Night #4, #6 และ WAGC Golf 2026
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
 ## Done
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-058 | Harmony Movie Night #4 | Codex | 2026-12-19 | [PR #48](https://github.com/auu-com/portfolio/pull/48) |
 | T-057 | Harmony & Friends WAGC Golf 2026 | Codex | 2026-12-19 | [PR #47](https://github.com/auu-com/portfolio/pull/47) |
 | T-005 | Harmony Movie Night #6 พร้อมแกลเลอรีและรายละเอียด CRM | Codex | 2026-12-19 | [PR #46](https://github.com/auu-com/portfolio/pull/46) |
 | T-056 | ปก Social Media Traffic Growth | Codex | 2026-12-19 | [PR #45](https://github.com/auu-com/portfolio/pull/45) |
