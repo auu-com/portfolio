@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v29 · T-060 · เพิ่มไอคอน ElevenLabs และ MiniMax
+- ผู้ทำ: Claude
+- Section ที่แตะ: #tools (`TOOLS`, `LOGO` ใน index.html), docs/spec.md, TASKS.md
+- เปลี่ยน: หมวด AI เพิ่ม ElevenLabs (โลโก้สองแท่ง สีแบรนด์ #000000) และ MiniMax (โลโก้คลื่นเสียง สีแบรนด์ #E73562) เป็น inline SVG จาก Simple Icons ตามรูปที่เจ้าของส่งมา หมวด AI มี 9 เครื่องมือ
+- ตรวจ Chromium 1280px และ 375px ไม่มี console error ไม่มี scroll แนวนอน hover เปลี่ยนสีแบรนด์ได้
+
 ## 2026-12-19 · v28 · T-059 · Harmony Movie Night #5
 - Codex เพิ่มเคส EN/TH ใน #work ระหว่าง #6 และ #4 ใน index.html พร้อม assets/movie5-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
 - วิดีโอแนะนำ 10 บริษัท การ์ดและบรอดแคสต์เฉพาะผู้ได้รับเชิญ ORIGAMI AI และไทม์ไลน์ 9 ก.ค. ถึง 5 ส.ค. รอข้อมูลผลลัพธ์และบทเรียน
