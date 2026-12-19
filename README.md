@@ -14,7 +14,7 @@
 |---|---|
 | เวอร์ชันล่าสุด | v32 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
-| เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
+| เว็บจริง | https://auu-com.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
 | งานที่ค้าง | ดู `TASKS.md` |
 
@@ -134,7 +134,7 @@ python3 -m http.server 8000   # แล้วเปิด http://localhost:8000
 ### Deploy
 
 - เว็บ deploy อัตโนมัติด้วย GitHub Pages จาก branch `main` โฟลเดอร์ root ทุกครั้งที่ push (รอ 1–2 นาที)
-- URL: https://sirapong-dotcom.github.io/portfolio/
+- URL: https://auu-com.github.io/portfolio/
 - repo เป็น **public**: ห้าม commit ข้อมูลลับ, เบอร์โทร, ไฟล์ส่วนตัว หรือ API key
 - `.nojekyll` ทำให้ GitHub เสิร์ฟไฟล์ตรงๆ ไม่ผ่าน Jekyll
 - ใช้ path แบบ relative เสมอ (`assets/...` ไม่ใช่ `/assets/...`) เพราะเว็บอยู่ใต้ `/portfolio/`
@@ -165,7 +165,7 @@ repo นี้อาจมี agent หลายตัว (Claude, ChatGPT, Curs
 2. ถ้าผ่าน → **merge เข้า `main` ได้เลย ไม่ต้องรอเจ้าของ** (แนะนำ squash merge) แล้วลบ branch
 3. ถ้ามีปัญหาเล็กน้อย → แก้ใน branch นั้นแล้ว merge, ถ้ามีปัญหาใหญ่หรือ conflict ที่ตัดสินใจไม่ได้ → คอมเมนต์ใน PR ว่าติดอะไร แล้วข้ามไป
 4. หลัง merge: ตรวจว่า PR นั้นเพิ่ม `CHANGELOG.md` และย้ายงานใน `TASKS.md` ไป Done แล้ว ถ้ายังให้เพิ่มให้ครบ
-5. merge เข้า `main` = เว็บจริงอัปเดตทันที ควรเปิด https://sirapong-dotcom.github.io/portfolio/ เช็กหลัง deploy
+5. merge เข้า `main` = เว็บจริงอัปเดตทันที ควรเปิด https://auu-com.github.io/portfolio/ เช็กหลัง deploy
 
 ### 1. ก่อนเริ่มงาน
 

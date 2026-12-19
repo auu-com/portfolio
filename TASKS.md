@@ -32,6 +32,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-064 | อัปเดตลิงก์ GitHub Pages | dot | 2026-12-19 | [PR #54](https://github.com/auu-com/portfolio/pull/54) |
 | T-063 | Graphic design posters | Codex | 2026-12-19 | [PR #53](https://github.com/auu-com/portfolio/pull/53) |
 | T-062 | แสดง 7 โปรเจคแรกพร้อมปุ่มดูทั้งหมด | Claude | 2026-12-19 | [PR #52](https://github.com/auu-com/portfolio/pull/52) |
 | T-061 | Harmony Rocket to the Star 2025 | Codex | 2026-12-19 | [PR #51](https://github.com/auu-com/portfolio/pull/51) |
