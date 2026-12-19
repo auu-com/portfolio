@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · T-004 · ผลลัพธ์จริงของ Social Media Traffic Growth
+- ผู้ทำ: Claude
+- Section ที่แตะ: #work (`PJ.social`), docs/spec.md, TASKS.md
+- เปลี่ยน: ใส่ข้อมูลจากเจ้าของ ดูแลโซเชียล 13+ ช่องทางจาก 3 บริษัทในเครือ เน้น Facebook Trandar, ก่อนเข้ามา ~3,000–4,000 วิว/เดือน หลังจัดระบบการลงคอนเทนต์ ~11,000–13,000 วิว/เดือน และตัวเลขจากภาพ Facebook Content overview ที่เจ้าของส่งมา (184.3K วิว, organic 170.1K, 1 ม.ค. – 18 ธ.ค. 2569) แก้ทั้ง EN/TH
+
 ## 2026-12-18 · T-053 · เพิ่ม Instagram ในเครื่องมือ Marketing
 - ผู้ทำ: Claude
 - Section ที่แตะ: #tools (`TOOLS`, `LOGO`), docs/spec.md, TASKS.md

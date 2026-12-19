@@ -16,7 +16,6 @@
 | ID | งาน | แตะ section/ไฟล์ | ต้องรอข้อมูลจากเจ้าของ? |
 |---|---|---|---|
 | T-002 | เชื่อมปุ่ม Download resume กับไฟล์ PDF จริง | `#hero`, `assets/` | ใช่ (resume PDF) |
-| T-004 | ใส่ผลลัพธ์จริงของ Social Media Traffic Growth | `#work` (`PJ.social`) | ใช่ (ตัวเลข) |
 | T-005 | กรอกรายละเอียด + สถานะ Harmony Movie Night #6 | `#work` (`PJ.movie`) | ใช่ |
 | T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
@@ -26,7 +25,7 @@
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
 
 - resume PDF
-- รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study (โดยเฉพาะ traffic โซเชียล)
+- รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study
 - สถานะ Movie Night #6 และ Store Campaign
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
@@ -34,6 +33,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-004 | ใส่ผลลัพธ์จริงของ Social Media Traffic Growth | Claude | 2026-12-19 | PR (ดูด้านล่าง) |
 | T-053 | เพิ่ม Instagram ในเครื่องมือ Marketing | Claude | 2026-12-18 | [PR #41](https://github.com/auu-com/portfolio/pull/41) |
 | T-052 | เอาหมวด Social media content ออกจาก Playground | Claude | 2026-12-18 | [PR #40](https://github.com/auu-com/portfolio/pull/40) |
 | T-051 | เอาหมวด Experimental, AI creative, Motion graphics, Photography ออกจาก Playground | Claude | 2026-12-18 | [PR #39](https://github.com/auu-com/portfolio/pull/39) |
