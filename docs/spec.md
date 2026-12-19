@@ -39,7 +39,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings)
    ไม่แสดงป้ายสถานะ (Completed / In progress ฯลฯ) ทั้งในรายการและใน panel ตามที่เจ้าของสั่ง (T-054) สถานะในวงเล็บด้านล่างเป็นข้อมูลภายในเท่านั้น
    - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 ผลลัพธ์จริง: การแสดงผลต่อวันจาก ~50 เป็น ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR 3.7%, อันดับเฉลี่ย 8.3 (17 ธ.ค. 2568 – ธ.ค. 2569)
-   - Social Media Traffic Growth (In progress): ดูแลช่องทาง FB/IG/TikTok/LINE OA/YouTube/เว็บไซต์, Facebook Ads, วิเคราะห์ผล [ผลลัพธ์]
+   - Social Media Traffic Growth (In progress): ดูแลโซเชียล 13+ ช่องทาง จาก 3 บริษัทในเครือ เน้น Facebook Trandar, Facebook Ads, วิเคราะห์ผล ผลลัพธ์: ยอดวิวเฉลี่ย/เดือนของ Facebook Trandar จาก ~3,000–4,000 เป็น ~11,000–13,000, ยอดวิว 184.3K (organic 170.1K) 1 ม.ค. – 18 ธ.ค. 2569 จาก Facebook Content overview
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 [สถานะ]
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
 05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด (All works / Graphic design / Video production) คลิกเปิดดู

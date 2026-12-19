@@ -16,6 +16,11 @@
 - เปลี่ยน: ไม่แสดงป้าย Completed / In progress / Proposed / Status to confirm ด้านขวาของแต่ละแถว และที่หัว panel แล้ว ตามที่เจ้าของสั่ง ตัด column `auto` ออกจาก grid ของ `.pj button`
 - หมายเหตุ: ค่า `p.s`, `ST`, `st()` และ CSS `.st` ยังอยู่ในโค้ด ถ้าเจ้าของอยากได้คืนให้ใส่ `${st(p.s)}` กลับที่เดิม
 
+## 2026-12-19 · T-004 · ผลลัพธ์จริงของ Social Media Traffic Growth
+- ผู้ทำ: Claude
+- Section ที่แตะ: #work (`PJ.social`), docs/spec.md, TASKS.md
+- เปลี่ยน: ใส่ข้อมูลจากเจ้าของ ดูแลโซเชียล 13+ ช่องทางจาก 3 บริษัทในเครือ เน้น Facebook Trandar, ก่อนเข้ามา ~3,000–4,000 วิว/เดือน หลังจัดระบบการลงคอนเทนต์ ~11,000–13,000 วิว/เดือน และตัวเลขจากภาพ Facebook Content overview ที่เจ้าของส่งมา (184.3K วิว, organic 170.1K, 1 ม.ค. – 18 ธ.ค. 2569) แก้ทั้ง EN/TH
+
 ## 2026-12-18 · T-053 · เพิ่ม Instagram ในเครื่องมือ Marketing
 - ผู้ทำ: Claude
 - Section ที่แตะ: #tools (`TOOLS`, `LOGO`), docs/spec.md, TASKS.md
