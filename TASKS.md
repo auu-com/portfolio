@@ -32,7 +32,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
-| T-060 | เพิ่มไอคอน ElevenLabs และ MiniMax ในหมวด AI | Claude | 2026-12-19 | PR (branch `claude/project-thread-c6yg3w`) |
+| T-060 | เพิ่มไอคอน ElevenLabs และ MiniMax ในหมวด AI | Claude | 2026-12-19 | [PR #50](https://github.com/auu-com/portfolio/pull/50) |
 | T-059 | Harmony Movie Night #5 | Codex | 2026-12-19 | [PR #49](https://github.com/auu-com/portfolio/pull/49) |
 | T-058 | Harmony Movie Night #4 | Codex | 2026-12-19 | [PR #48](https://github.com/auu-com/portfolio/pull/48) |
 | T-057 | Harmony & Friends WAGC Golf 2026 | Codex | 2026-12-19 | [PR #47](https://github.com/auu-com/portfolio/pull/47) |
