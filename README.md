@@ -109,7 +109,7 @@
 
 - **ห้ามแต่งตัวเลข KPI, ผลลัพธ์ หรือคำรับรอง (testimonial) ขึ้นเอง** ถ้ายังไม่มีข้อมูลจริงให้ใช้ placeholder (`.ph`) หรือสถานะ "Awaiting details"
 - ไม่มี skill bar แบบเปอร์เซ็นต์
-- โปรเจกต์ที่ยังไม่เสร็จต้องแสดงสถานะ (Completed / In progress / Proposed / Status to confirm)
+- ไม่แสดงป้ายสถานะโปรเจกต์ (Completed / In progress / Proposed / Status to confirm) บนหน้าเว็บแล้ว ตามที่เจ้าของสั่ง (T-054) ค่า `p.s` และ `ST` ยังเก็บไว้ในโค้ดเผื่อใช้ภายหลัง
 - **ห้ามใส่เบอร์โทรศัพท์** ในเว็บ ใน repo หรือใน commit ใดๆ ข้อมูลติดต่อมีแค่อีเมล, LinkedIn และเมือง
 - ส่วนที่เจ้าของสั่งเอาออกแล้ว อย่าใส่กลับ: หมวด Photography/Motion graphics/Social media content/AI creative/Experimental ใน Playground, Creative mode, ตัวเลข output + กราฟ, career path row, TMD 2024, before/after, testimonials, ฟอร์มติดต่อ, LINE/resume ในส่วน contact
 

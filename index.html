@@ -166,7 +166,7 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .pj li.hide{display:none}
 .pj li.in{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
-.pj button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:128px minmax(0,2.2fr) minmax(0,1.4fr) auto;gap:20px;align-items:center;padding:clamp(16px,2vw,24px) 4px;transition:padding .4s cubic-bezier(.2,.8,.2,1)}
+.pj button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:128px minmax(0,2.2fr) minmax(0,1.4fr);gap:20px;align-items:center;padding:clamp(16px,2vw,24px) 4px;transition:padding .4s cubic-bezier(.2,.8,.2,1)}
 .pj button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .pj .th{width:128px;aspect-ratio:4/3;border-radius:14px;display:grid;place-items:center;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
 .pj img.th{object-fit:cover}
@@ -458,7 +458,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
  .about,.edu,.ct{grid-template-columns:1fr}
  .photo{width:min(100%,380px);margin-inline:auto}
  .ex{grid-template-columns:1fr 1fr}
- .pj button{grid-template-columns:88px minmax(0,1fr)}.pj .th{width:88px}.pj .c,.pj .st{grid-column:2;justify-self:start}
+ .pj button{grid-template-columns:88px minmax(0,1fr)}.pj .th{width:88px}.pj .c{grid-column:2;justify-self:start}
  .cs div{grid-template-columns:1fr;gap:4px}
  #peek{display:none}
 }
@@ -834,7 +834,7 @@ function caseHTML(i){
  const rows=CSH.map((h,k)=>{let v=R?R[k]:(k===0?LA(p.c):null);
   const body=v==null?`<p class="wait">${t('wait')}</p>`:Array.isArray(v)?`<ul>${v.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${v}</p>`;
   return `<div><h4>0${k+1} ${L(h[0],h[1])}</h4>${body}</div>`}).join('');
- return `<div class="top">${st(p.s)}<button id="close" type="button" aria-label="${t('close')}">×</button></div>
+ return `<div class="top"><span></span><button id="close" type="button" aria-label="${t('close')}">×</button></div>
  <span class="small">${L(...CAT[p.k])}</span><h2 id="mT">${p.t}</h2><div class="tags">${LA(p.c)}</div>
  ${p.typeCover?`<div class="cover seo-art" aria-hidden="true">${seoArt}</div>`:p.gallery?galleryHTML(p):`<div class="cover" style="background:${cover(p)}">${p.img?'':ph(L('Placeholder · add a cover photo','ตัวอย่าง · ใส่รูปปกโปรเจกต์'))}</div>`}
  <div class="cs">${rows}</div>
@@ -1052,7 +1052,7 @@ function render(){
  $('#tl').innerHTML=TL.map(x=>`<li><span class="w">${L(x[0],x[1])}</span><b>${x[2]}</b><span>${x[3]}</span></li>`).join('');
  const cnt=k=>PJ.filter(p=>k==='all'||p.k===k).length;
  $('#tabs').innerHTML=[['all',[t('all'),t('all')]],...Object.entries(CAT)].map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===pcat}">${L(...v)}<span>${cnt(k)}</span></button>`).join('');
- $('#pj').innerHTML=PJ.map((p,i)=>`<li><button type="button" data-p="${i}">${thumbnail(p)}<h3>${p.t}</h3><span class="c"><b>${L(...CAT[p.k])}</b>${LA(p.c)}</span>${st(p.s)}</button></li>`).join('');
+ $('#pj').innerHTML=PJ.map((p,i)=>`<li><button type="button" data-p="${i}">${thumbnail(p)}<h3>${p.t}</h3><span class="c"><b>${L(...CAT[p.k])}</b>${LA(p.c)}</span></button></li>`).join('');
  $('#cats').innerHTML=CATS.map((c,i)=>c==null?'':`<button type="button" data-c="${i}" aria-pressed="${i===cat}">${i===1?t('pg_graphic'):i===3?t('pg_video'):c}</button>`).join('');
  if(worksReady)buildWorks();else workHint();
  const ico=n=>{const l=LOGO[n];return l[0]?`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="${l[0]}"/></svg>`:`<span class="mk" aria-hidden="true">${n[0]}</span>`};
