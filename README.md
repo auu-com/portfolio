@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v23 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v24 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://sirapong-dotcom.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -44,6 +44,7 @@
 │   ├── logo-trandar.webp
 │   ├── logo-harmony.webp
 │   ├── logo-allable.webp
+│   ├── social-traffic*.webp  ← ปกและภาพย่อ Social Media Traffic Growth
 │   ├── rocket-entrance-thumb.webp  ← รูปย่อในรายการและภาพตัวอย่างเมื่อชี้เมาส์
 │   ├── rocket-*.webp      ← ปกทางเข้าและภาพลงทะเบียน บูธกิจกรรม งานเลี้ยงของ Harmony Rocket to the Star 2026
 │   └── logo-*.png, rocket.jpg  ← ไฟล์ต้นฉบับ เก็บไว้สำหรับแปลงรูปครั้งต่อไป
