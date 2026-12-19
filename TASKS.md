@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-061 | Harmony Rocket to the Star 2025 | Codex | task/T-061-rocket-2025 | 2026-12-19 11:25 ICT | #work, index.html, assets/rocket25-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
