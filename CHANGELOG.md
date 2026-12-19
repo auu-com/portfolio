@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v26 · T-057 · Harmony & Friends WAGC Golf 2026
+- Codex เพิ่มเคส Event marketing ใน #work ของ index.html พร้อม assets/wagc-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md · [PR #47](https://github.com/auu-com/portfolio/pull/47)
+- เล่าการสื่อสารก่อนแข่ง วันงาน และหลังงานทั้ง EN/TH รอข้อมูลผลลัพธ์และบทเรียน ใช้ Pic-455 เป็นปก ตามด้วย 952, 1766 และ 2224
+- ตรวจตัวกรอง การโหลดภาพและแกลเลอรีบน Chrome 1440 และ 375px รวมโหมดลดการเคลื่อนไหว ไม่มี console error ค่ากลาง Lighthouse Performance บน localhost ใน Chrome headless 3 รอบ Mobile 87 Desktop 100
+
 ## 2026-12-19 · v25 · T-005 · Harmony Movie Night #6
 - Codex แก้ #work ใน index.html เพิ่ม assets/movie-night-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md · [PR #46](https://github.com/auu-com/portfolio/pull/46)
 - เพิ่มรายละเอียดงาน CRM สื่อออนไลน์และออฟไลน์ การแจ้งข้อมูลผ่าน LINE OA และการช่วยงานในวันจริงทั้ง EN/TH รอข้อมูลผลลัพธ์และบทเรียน
