@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-057 | Harmony & Friends WAGC Golf 2026 | Codex | task/T-057-wagc-golf | 2026-12-19 10:46 ICT | #work, index.html, assets/wagc-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
