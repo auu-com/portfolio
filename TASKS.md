@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-058 | Harmony Movie Night #4 | Codex | task/T-058-movie-night-4 | 2026-12-19 10:56 ICT | #work, index.html, assets/movie4-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
