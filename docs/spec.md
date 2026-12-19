@@ -76,7 +76,7 @@ Harmony Movie Night #6 ใช้ DSC08301 เป็นปก แสดง movie-
 Rocket 2025 ใช้ภาพเวที 251220-573 เป็นปกและ rocket25-thumb.webp เป็นภาพย่อ แกลเลอรี EN/TH มีภาพเวที โปสเตอร์พร้อมลิงก์ขนาดเต็ม ฉากถ่ายภาพ ช่วงมอบรางวัล และภาพหมู่
 Rocket 2026 ใช้ rocket-entrance-thumb.webp ในรายการและเมื่อชี้เมาส์ เปิดรายละเอียดจึงโหลด WebP 4 ภาพ เริ่มด้วยทางเข้า Phothalai Bangkok (DSC06772) ต่อด้วยจุดลงทะเบียน บูธกิจกรรม และงานเลี้ยง เลื่อนได้ด้วยปุ่ม ปัดหน้าจอ ลากเมาส์ หรือลูกศรคีย์บอร์ด มีตัวนับและคำบรรยาย EN/TH
 เป้าหมาย Lighthouse Performance ≥ 85 ทั้ง Mobile และ Desktop
-เผยแพร่ผ่าน GitHub Pages จาก root ของ main ที่ https://sirapong-dotcom.github.io/portfolio/ ใช้ path รูปแบบ relative เช่น assets/rocket-entrance.webp
+เผยแพร่ผ่าน GitHub Pages จาก root ของ main ที่ https://auu-com.github.io/portfolio/ ใช้ path รูปแบบ relative เช่น assets/rocket-entrance.webp
 แผนระยะยาวที่รอการตัดสินใจของเจ้าของคือ Next.js หรือ Astro + GSAP และแยกข้อความ en/th เป็น JSON
 ```
 

@@ -10,6 +10,11 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · T-064 · อัปเดตลิงก์ GitHub Pages
+- ผู้ทำ: dot · [PR #54](https://github.com/auu-com/portfolio/pull/54)
+- Section ที่แตะ: README.md, docs/spec.md, TASKS.md, CHANGELOG.md
+- เปลี่ยน: อัปเดตลิงก์เว็บจริงทั้ง 4 จุดใน README และสเปกให้เป็น https://auu-com.github.io/portfolio/ โดยไม่แก้หน้าเว็บ
+
 ## 2026-12-19 · v32 · T-063 · Graphic design posters
 - Codex เพิ่มการ์ดคริสต์มาส ฝ้าซับเสียง ลอยกระทง และสินค้าขายดีใน #playground พร้อมชื่อแบรนด์และ alt EN/TH ใน index.html, assets/playground/poster-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
 - ตรวจ Chrome 1440px EN และ 375px TH reduced motion ทั้ง 3D และ Grid เปิดภาพเดี่ยวครบ 4 ชิ้น คงสัดส่วน 4:5 และ 1:1 ไม่มี console error
