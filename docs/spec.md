@@ -1,4 +1,4 @@
-# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v27)
+# Prompt สำหรับสร้างเว็บพอร์ตโฟลิโอ (v28)
 
 คัดลอกทั้งหมดในกรอบด้านล่างไปใช้กับ AI ตัวไหนก็ได้ (Claude, ChatGPT, v0, Cursor ฯลฯ) อัปเดตข้อมูลที่มีเครื่องหมาย [ ] ก่อนส่ง
 
@@ -41,6 +41,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 ผลลัพธ์จริง: การแสดงผลต่อวันจาก ~50 เป็น ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR 3.7%, อันดับเฉลี่ย 8.3 (17 ธ.ค. 2568 – ธ.ค. 2569)
    - Social Media Traffic Growth (In progress): ดูแลโซเชียล 13+ ช่องทาง จาก 3 บริษัทในเครือ เน้น Facebook Trandar, Facebook Ads, วิเคราะห์ผล ผลลัพธ์: ยอดวิวเฉลี่ย/เดือนของ Facebook Trandar จาก ~3,000–4,000 เป็น ~11,000–13,000, ยอดวิว 184.3K (organic 170.1K) 1 ม.ค. – 18 ธ.ค. 2569 จาก Facebook Content overview
    - Harmony & Friends WAGC Golf 2026 (Completed) · สื่อก่อนแข่ง วันงาน และหลังงานสำหรับกิจกรรมของ 12 บริษัท
+   - Harmony Movie Night #5 (Completed) · วิดีโอ 10 บริษัทและบรอดแคสต์สำหรับผู้ได้รับเชิญ
    - Harmony Movie Night #4 (Completed) · ริชเมนู LINE โปสเตอร์บูธ และคอนเทนต์
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 (Completed) · สื่อออนไลน์และหน้างาน LINE OA และงานสตาฟสำหรับกิจกรรม CRM
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
@@ -59,7 +60,7 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
 Footer: 4 ประโยค personal branding
 
 == เทคนิค ==
-v27 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
+v28 ใช้ HTML, CSS และ JavaScript ใน index.html ข้อความ en/th อยู่ใน T โหลด Google Fonts โดยให้ข้อความแสดงได้ก่อนฟอนต์พร้อม และโหลด Three.js r128 ด้วย defer
 วิดีโอสนามยิงปืนพันระวังใช้ MP4 แบบ Fast Start ขนาด 20.4 MB ภาพ H.264 1280×720 ที่ 30 fps เสียง AAC 112 kbps
 เริ่มสร้างการ์ดผลงานเมื่ออยู่ห่างจากส่วน Playground ไม่เกิน 700px หรือเมื่อเลือกหมวด
 Video production มี 10 คลิปในวงแหวนและ Grid ใช้ปก WebP แบบ lazy เริ่มโหลด MP4 เมื่อกดเล่นและคืนทรัพยากรเมื่อปิด ตั้ง portrait:true เพื่อใช้กรอบ 9:16 สำหรับคลิปแนวตั้ง 6 คลิป ส่วน 4 คลิปแนวนอนใช้ 16:9 วิดีโอใหม่ใช้ Fast Start H.264/AAC แนวตั้ง 540×960 แนวนอน 1280×720
@@ -68,6 +69,7 @@ Video production มี 10 คลิปในวงแหวนและ Grid �
 โลโก้แบรนด์ใช้ WebP แบบ lossless Social Media Traffic Growth ใช้ภาพย่อ WebP ของ Facebook, Instagram, LINE, TikTok, YouTube และ LinkedIn ในรายการและพรีวิว เปิดรายละเอียดจึงโหลดปกเต็ม
 ภาพย่อโปรเจกต์และโลโก้ใช้ lazy loading และถอดรหัสแบบ async
 WAGC Golf ใช้ Pic-455 เป็นปกและภาพย่อ wagc-thumb.webp เปิดรายละเอียดจึงโหลดแกลเลอรี WebP 455, 952, 1766, 2224 พร้อมคำบรรยาย EN/TH
+Harmony Movie Night #5 ใช้ Pic_2 เป็นปกและ movie5-thumb.webp เป็นภาพย่อ แกลเลอรี EN/TH แสดง Pic_2, โปสเตอร์ Spider-Man พร้อมลิงก์ขนาดเต็ม, Pic_88, Pic_33 และ Pic_542
 Harmony Movie Night #4 ใช้ 251217-505 เป็นปกและภาพย่อ movie4-thumb.webp เปิดรายละเอียดจึงโหลดแกลเลอรี WebP 505, 328, 150, 189 พร้อมคำบรรยาย EN/TH
 Harmony Movie Night #6 ใช้ DSC08301 เป็นปก แสดง movie-night-thumb.webp ในรายการและพรีวิว เปิดรายละเอียดจึงโหลดภาพปกและภาพบรรยากาศ 48, 159, 169, 186 ตามลำดับ พร้อมคำบรรยาย EN/TH
 Rocket ใช้ rocket-entrance-thumb.webp ในรายการและเมื่อชี้เมาส์ เปิดรายละเอียดจึงโหลด WebP 4 ภาพ เริ่มด้วยทางเข้า Phothalai Bangkok (DSC06772) ต่อด้วยจุดลงทะเบียน บูธกิจกรรม และงานเลี้ยง เลื่อนได้ด้วยปุ่ม ปัดหน้าจอ ลากเมาส์ หรือลูกศรคีย์บอร์ด มีตัวนับและคำบรรยาย EN/TH
