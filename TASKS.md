@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-055 | ปก Social Media Traffic Growth | Codex | task/T-055-social-cover | 2026-12-19 10:19 ICT | #work, index.html, assets/social-traffic*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
