@@ -163,7 +163,15 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .tabs span{opacity:.6;margin-left:6px;font-size:13px}
 .pj{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .pj li{border-bottom:1px solid var(--line);transition:opacity .35s,transform .35s}
-.pj li.hide{display:none}
+.pj li.hide,.pj li.more{display:none}
+.pjm{display:flex;justify-content:center;margin-top:28px}
+.pjm[hidden]{display:none}
+.pjm button{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:99px;padding:0 24px;min-height:48px;cursor:pointer;font:500 15px Inter,'IBM Plex Sans Thai',sans-serif;transition:background .2s,color .2s}
+.pjm button:hover{background:var(--ink);color:#fff}
+.pjm button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.pjm button span{opacity:.6;font-size:13px}
+.pjm svg{width:16px;height:16px;transition:transform .3s}
+.pjm button[aria-expanded=true] svg{transform:rotate(180deg)}
 .pj li.in{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}
 .pj button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:128px minmax(0,2.2fr) minmax(0,1.4fr);gap:20px;align-items:center;padding:clamp(16px,2vw,24px) 4px;transition:padding .4s cubic-bezier(.2,.8,.2,1)}
@@ -562,6 +570,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
   <h2 class="t" data-i="pj_t"></h2>
   <div class="tabs" id="tabs" role="group" aria-label="Project categories"></div>
   <ul class="pj" id="pj"></ul>
+  <div class="pjm" id="pjMore" hidden><button type="button" aria-expanded="false" aria-controls="pj"></button></div>
  </div>
 </section>
 <div id="peek" aria-hidden="true"></div>
@@ -659,7 +668,7 @@ s1:'About me',portraitAlt:'Sirapong Wuttiattasarn smiling and making a peace sig
 a_p1:'I am a digital marketer interested in where consumer behaviour, business strategy and creativity meet.',
 a_p2:'Working across construction materials, technology and architecture events, I have handled marketing from planning and content production to managing digital channels and analysing data to improve performance.',
 a_p3:'I am now building my skills in marketing strategy, business analysis and AI marketing to drive growth more effectively.',
-s2:'My expertise',ex_t:'Six areas, each backed by real work.',ex_go:'See related work →',ex_none:'Click an area to see the work behind it.',ex_rel:'Related work:',
+s2:'My expertise',ex_t:'Six areas, each backed by real work.',ex_go:'See related work →',ex_none:'Click an area to see the work behind it.',ex_rel:'Related work:',pj_all:'View all projects',pj_less:'Show fewer projects',
 s3:'Brands & experience',br_t:'Who I have worked with.',br_h:'Drag or swipe to see more',br_p:'Previous brands',br_n:'Next brands',br_l:'Brands, scroll sideways',emp:'Employment',
 s4:'Selected projects',pj_photos:'Project photos',pj_t:'Case studies.',all:'All',
 s5:'Creative playground',pg_t:'Things I made.',pg_hint:'Drag to spin.',pg_open:'Select a piece to view it.',pg_images:'images',pg_graphic:'Graphic design',
@@ -675,7 +684,7 @@ s1:'เกี่ยวกับผม',portraitAlt:'ภาพผมสวมส�
 a_p1:'ผมเป็นนักการตลาดดิจิทัลที่สนใจความสัมพันธ์ระหว่างพฤติกรรมผู้บริโภค กลยุทธ์ทางธุรกิจ และความคิดสร้างสรรค์',
 a_p2:'ด้วยประสบการณ์การทำงานในธุรกิจวัสดุก่อสร้าง เทคโนโลยี และกิจกรรมทางสถาปัตยกรรม ผมมีโอกาสดูแลการตลาดตั้งแต่การวางแผน การผลิตคอนเทนต์ การบริหารช่องทางดิจิทัล ไปจนถึงการวิเคราะห์ข้อมูลเพื่อพัฒนาประสิทธิภาพทางการตลาด',
 a_p3:'ปัจจุบันผมกำลังพัฒนาทักษะด้าน Marketing Strategy, Business Analysis และ AI Marketing เพื่อสร้างการเติบโตให้กับธุรกิจอย่างมีประสิทธิภาพมากขึ้น',
-s2:'ความเชี่ยวชาญ',ex_t:'6 ด้าน ที่มีผลงานจริงรองรับ',ex_go:'ดูผลงานที่เกี่ยวข้อง →',ex_none:'กดที่แต่ละด้านเพื่อดูผลงานที่เกี่ยวข้อง',ex_rel:'ผลงานที่เกี่ยวข้อง:',
+s2:'ความเชี่ยวชาญ',ex_t:'6 ด้าน ที่มีผลงานจริงรองรับ',ex_go:'ดูผลงานที่เกี่ยวข้อง →',ex_none:'กดที่แต่ละด้านเพื่อดูผลงานที่เกี่ยวข้อง',ex_rel:'ผลงานที่เกี่ยวข้อง:',pj_all:'ดูโปรเจคทั้งหมด',pj_less:'แสดงน้อยลง',
 s3:'แบรนด์และประสบการณ์',br_t:'แบรนด์ที่เคยร่วมงาน',br_h:'ลากหรือปัดเพื่อดูเพิ่ม',br_p:'แบรนด์ก่อนหน้า',br_n:'แบรนด์ถัดไป',br_l:'แบรนด์ เลื่อนด้านข้างได้',emp:'ประวัติการทำงาน',
 s4:'ผลงานเด่น',pj_photos:'ภาพบรรยากาศโครงการ',pj_t:'Case studies',all:'ทั้งหมด',
 s5:'Creative playground',pg_t:'งานสร้างสรรค์อื่นๆ',pg_hint:'ลากเพื่อหมุน',pg_open:'กดที่ชิ้นงานเพื่อเปิดดู',pg_images:'ภาพ',pg_graphic:'กราฟิกดีไซน์',
@@ -930,7 +939,7 @@ const TOCS=[['hero','toc_h'],['story','st_lab'],['about','s1'],['expertise','s2'
 const words=(html,cls)=>html.split(/(<b>.*?<\/b>)/).map(p=>{const b=/^<b>/.test(p),tx=p.replace(/<\/?b>/g,'');const sg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter(lang,{granularity:'word'}).segment(tx)].map(x=>x.segment):tx.split(/(\s+)/);return sg.map(x=>!x||/^\s+$/.test(x)?x:`<span class="${cls}${b?' a':''}">${x}</span>`).join('')}).join('');
 const MOTTO=[['Think like a <b>strategist.</b>','คิดอย่าง<b>นักกลยุทธ์</b>'],['Create like a <b>designer.</b>','สร้างสรรค์อย่าง<b>นักออกแบบ</b>'],['Measure like an <b>analyst.</b>','วัดผลอย่าง<b>นักวิเคราะห์</b>'],['Grow like a <b>business owner.</b>','มองการเติบโตอย่าง<b>เจ้าของธุรกิจ</b>']];
 
-let lang='en',cat=0,pcat='all',calm=matchMedia('(prefers-reduced-motion: reduce)').matches,moved=false,lastFocus=null;
+let lang='en',cat=0,pcat='all',pjAll=false,calm=matchMedia('(prefers-reduced-motion: reduce)').matches,moved=false,lastFocus=null;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const t=k=>T[lang][k]??k;
 const L=(en,th)=>lang==='en'?en:th;
@@ -1166,12 +1175,16 @@ $('#vG').onclick=()=>{$('#pgw').classList.add('grid');$('#vG').setAttribute('ari
 /* workflow map */
 
 /* projects filter */
-function showProjects(k,animate=true){pcat=k;$$('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
- const rows=$$('#pj li');
- rows.forEach((li,i)=>{li.classList.toggle('hide',k!=='all'&&PJ[i].k!==k);li.classList.remove('in')});
+const PJ_MAX=7;
+function showProjects(k,animate=true){if(k!==pcat)pjAll=false;pcat=k;$$('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+ const rows=$$('#pj li');let n=0;
+ rows.forEach((li,i)=>{const h=k!=='all'&&PJ[i].k!==k;li.classList.toggle('hide',h);li.classList.toggle('more',!h&&!pjAll&&n++>=PJ_MAX);if(!h&&pjAll)n++;li.classList.remove('in')});
+ const mb=$('#pjMore button');$('#pjMore').hidden=n<=PJ_MAX;mb.setAttribute('aria-expanded',pjAll);
+ mb.innerHTML=(pjAll?t('pj_less'):`${t('pj_all')}<span>${n}</span>`)+'<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
  if(!animate||calm)return;
  void $('#pj').offsetWidth;
- rows.forEach((li,i)=>{if(!li.classList.contains('hide')){li.style.animationDelay=(i*.04)+'s';li.classList.add('in')}})}
+ rows.forEach((li,i)=>{if(!li.classList.contains('hide')&&!li.classList.contains('more')){li.style.animationDelay=(i*.04)+'s';li.classList.add('in')}})}
+$('#pjMore button').onclick=()=>{const wasAll=pjAll;pjAll=!pjAll;showProjects(pcat,false);if(wasAll)$('#work').scrollIntoView({behavior:calm?'auto':'smooth'})};
 
 /* headings underline */
 const hObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('seen');hObs.unobserve(en.target)}}),{threshold:.6});
