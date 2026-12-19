@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-005 | Harmony Movie Night #6 | Codex | task/T-005-movie-night | 2026-12-19 10:36 ICT | #work, index.html, assets/movie-night*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -18,20 +18,21 @@
 | T-002 | เชื่อมปุ่ม Download resume กับไฟล์ PDF จริง | `#hero`, `assets/` | ใช่ (resume PDF) |
 | T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
-| T-008 | รูปปก case study ที่ยังไม่มี (ยกเว้น Rocket, Trandar SEO & AEO และ Social Media Traffic Growth) | `#work`, `assets/` | ใช่ |
+| T-008 | รูปปก case study ที่ยังไม่มี (ยกเว้น Movie Night, Rocket, Trandar SEO & AEO และ Social Media Traffic Growth) | `#work`, `assets/` | ใช่ |
 | T-015 | (ระยะยาว) ย้ายไป Next.js/Astro + GSAP, แยก i18n เป็น JSON | ทั้งโปรเจกต์ | ต้องให้เจ้าของอนุมัติก่อน |
 
 ## Waiting on owner (ข้อมูลที่ต้องขอจากเจ้าของ)
 
 - resume PDF
 - รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study
-- สถานะ Movie Night #6 และ Store Campaign
+- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Movie Night #6
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
 ## Done
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-005 | Harmony Movie Night #6 พร้อมแกลเลอรีและรายละเอียด CRM | Codex | 2026-12-19 | [PR #46](https://github.com/auu-com/portfolio/pull/46) |
 | T-056 | ปก Social Media Traffic Growth | Codex | 2026-12-19 | [PR #45](https://github.com/auu-com/portfolio/pull/45) |
 | T-055 | ทำให้ Results & impact เด่นขึ้น | Claude | 2026-12-19 | [PR #44](https://github.com/auu-com/portfolio/pull/44) |
 | T-054 | เอาป้ายสถานะโปรเจกต์ออก | Claude | 2026-12-19 | [PR #43](https://github.com/auu-com/portfolio/pull/43) |
