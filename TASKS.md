@@ -32,6 +32,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-062 | แสดง 7 โปรเจคแรกพร้อมปุ่มดูทั้งหมด | Claude | 2026-12-19 | branch `claude/project-thread-qqhvio` |
 | T-061 | Harmony Rocket to the Star 2025 | Codex | 2026-12-19 | [PR #51](https://github.com/auu-com/portfolio/pull/51) |
 | T-060 | เพิ่มไอคอน ElevenLabs และ MiniMax ในหมวด AI | Claude | 2026-12-19 | [PR #50](https://github.com/auu-com/portfolio/pull/50) |
 | T-059 | Harmony Movie Night #5 | Codex | 2026-12-19 | [PR #49](https://github.com/auu-com/portfolio/pull/49) |

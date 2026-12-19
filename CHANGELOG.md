@@ -10,6 +10,13 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v31 · T-062 · แสดง 7 โปรเจคแรกพร้อมปุ่มดูทั้งหมด
+- ผู้ทำ: Claude
+- Section ที่แตะ: #work (`showProjects()`, `PJ_MAX`, `pjAll`, `#pjMore`, CSS `.pjm`, ข้อความ `pj_all`/`pj_less` ใน T.en/T.th), README.md, docs/spec.md, TASKS.md
+- เปลี่ยน: รายการ case studies แสดงแค่ 7 รายการแรกของหมวดที่เลือก ที่เหลือซ่อนไว้ ปุ่ม "View all projects / ดูโปรเจคทั้งหมด" พร้อมจำนวนอยู่ใต้รายการ กดแล้วแสดงทั้งหมดและปุ่มเปลี่ยนเป็น "Show fewer projects / แสดงน้อยลง" (กดแล้วย่อกลับและเลื่อนกลับหัว section) ปุ่มซ่อนเองเมื่อหมวดมีไม่เกิน 7 รายการ สลับแท็บแล้วกลับเป็นแบบย่อ
+- ตรวจ Chromium 1280px และ 375px EN/TH ไม่มี console error (นอกจาก CDN ที่ sandbox บล็อก) ไม่มี scroll แนวนอน
+- หมายเหตุ: ปรับจำนวนได้ที่ `PJ_MAX` ใน index.html
+
 ## 2026-12-19 · v30 · T-061 · Harmony Rocket to the Star 2025
 - Codex เพิ่มเคส EN/TH ใน #work ถัดจากปี 2026 ใน index.html พร้อม assets/rocket25-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
 - การ์ดและโปสเตอร์ ตาราง LINE Broadcast บิลบอร์ดเพิ่มเพื่อน ฟุตเทจ ภาพนิ่ง วิดีโอ และงานสตาฟ รอข้อมูลผลลัพธ์และบทเรียน
