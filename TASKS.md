@@ -9,14 +9,13 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-005 | Harmony Movie Night #6 | Codex | task/T-005-movie-night | 2026-12-19 10:36 ICT | #work, index.html, assets/movie-night*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
 | ID | งาน | แตะ section/ไฟล์ | ต้องรอข้อมูลจากเจ้าของ? |
 |---|---|---|---|
 | T-002 | เชื่อมปุ่ม Download resume กับไฟล์ PDF จริง | `#hero`, `assets/` | ใช่ (resume PDF) |
-| T-005 | กรอกรายละเอียด + สถานะ Harmony Movie Night #6 | `#work` (`PJ.movie`) | ใช่ |
 | T-006 | กรอกรายละเอียด + สถานะ Trandar Store Campaign | `#work` (`PJ.store`) | ใช่ |
 | T-007 | รายละเอียด Trandar Marketing Plan 2027 และ AI Marketing Workflow | `#work` (`PJ.plan`, `PJ.ai`) | ใช่ |
 | T-008 | รูปปก case study ที่ยังไม่มี (ยกเว้น Rocket, Trandar SEO & AEO และ Social Media Traffic Growth) | `#work`, `assets/` | ใช่ |
