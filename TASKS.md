@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-064 | อัปเดตลิงก์ GitHub Pages | dot | `task/T-064-portfolio-url` | 2026-12-19 22:43 | README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
