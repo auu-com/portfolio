@@ -220,6 +220,13 @@ header.nav.solid{background:rgba(246,246,244,.9);backdrop-filter:blur(10px);-web
 .cs p,.cs ul{margin:0;font-size:16px}
 .cs ul{padding-left:18px}
 .cs .wait{color:#7a7a7a;font-style:italic}
+.cs div.res{position:relative;margin:14px 0;padding:22px 22px 22px 24px;border:0;border-radius:16px;background:linear-gradient(135deg,#fff3ea,#ffe2cf);box-shadow:inset 4px 0 0 var(--acc)}
+.cs div.res h4{color:#0a0a0a;font-size:17px}
+.cs div.res h4::after{content:'';display:block;width:28px;height:3px;margin-top:8px;border-radius:2px;background:var(--acc)}
+.cs div.res li{font-size:17px;font-weight:500;color:#0a0a0a;margin-bottom:8px}
+.cs div.res li:last-child{margin-bottom:0}
+.cs div.res li::marker{color:var(--acc)}
+.cs div.res strong{color:var(--acct);font-weight:700}
 #close{border:1px solid var(--line);background:var(--card);border-radius:99px;min-width:46px;min-height:46px;cursor:pointer;font-size:20px}
 
 /* playground */
@@ -832,8 +839,9 @@ const modal=$('#modal'),sheet=$('#sheet');
 function caseHTML(i){
  const p=PJ[i],R=p.d?p.d[lang]:null;
  const rows=CSH.map((h,k)=>{let v=R?R[k]:(k===0?LA(p.c):null);
-  const body=v==null?`<p class="wait">${t('wait')}</p>`:Array.isArray(v)?`<ul>${v.map(x=>`<li>${x}</li>`).join('')}</ul>`:`<p>${v}</p>`;
-  return `<div><h4>0${k+1} ${L(h[0],h[1])}</h4>${body}</div>`}).join('');
+  const res=k===7&&v!=null,hl=x=>res?x.replace(/(\([^)]*\))|(\d[\d,.]*K?(?:\s?[–-]\s?\d[\d,.]*K?)?%?)/g,(m,par,num)=>par||`<strong>${num}</strong>`):x; // T-055: emphasise numbers in Results, but not dates inside brackets
+  const body=v==null?`<p class="wait">${t('wait')}</p>`:Array.isArray(v)?`<ul>${v.map(x=>`<li>${hl(x)}</li>`).join('')}</ul>`:`<p>${hl(v)}</p>`;
+  return `<div${res?' class="res"':''}><h4>0${k+1} ${L(h[0],h[1])}</h4>${body}</div>`}).join('');
  return `<div class="top"><span></span><button id="close" type="button" aria-label="${t('close')}">×</button></div>
  <span class="small">${L(...CAT[p.k])}</span><h2 id="mT">${p.t}</h2><div class="tags">${LA(p.c)}</div>
  ${p.typeCover?`<div class="cover seo-art" aria-hidden="true">${seoArt}</div>`:p.gallery?galleryHTML(p):`<div class="cover" style="background:${cover(p)}">${p.img?'':ph(L('Placeholder · add a cover photo','ตัวอย่าง · ใส่รูปปกโปรเจกต์'))}</div>`}
