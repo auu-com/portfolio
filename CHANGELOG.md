@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v25 · T-005 · Harmony Movie Night #6
+- Codex แก้ #work ใน index.html เพิ่ม assets/movie-night-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md · [PR #46](https://github.com/auu-com/portfolio/pull/46)
+- เพิ่มรายละเอียดงาน CRM สื่อออนไลน์และออฟไลน์ การแจ้งข้อมูลผ่าน LINE OA และการช่วยงานในวันจริงทั้ง EN/TH รอข้อมูลผลลัพธ์และบทเรียน
+- แสดงภาพย่อ DSC08301 ในรายการและพรีวิว เมื่อเปิดแกลเลอรีเริ่มที่ DSC08301 ตามด้วยภาพ 48, 159, 169 และ 186
+- ทดสอบ Chrome 1440 และ 375px รวมโหมดลดการเคลื่อนไหว ไม่มี console error ค่ากลาง Lighthouse Performance บน localhost ใน Chrome headless 3 รอบ Mobile 93 Desktop 99
+
 ## 2026-12-19 · v24 · T-056 · ปก Social Media Traffic Growth
 - Codex ปรับ #work ใน index.html, assets/social-traffic*.webp, README.md, docs/spec.md และ TASKS.md · [PR #45](https://github.com/auu-com/portfolio/pull/45) เปลี่ยนเลขงานจาก T-055 ที่ซ้ำกับ PR #44
 - ใช้ภาพ 3D หกแพลตฟอร์ม ภาพย่อ 20 KB ในรายการและพรีวิว เปิดรายละเอียดจึงโหลดปกเต็ม 73 KB
