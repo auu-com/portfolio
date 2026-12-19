@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v28 · T-059 · Harmony Movie Night #5
+- Codex เพิ่มเคส EN/TH ใน #work ระหว่าง #6 และ #4 ใน index.html พร้อม assets/movie5-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
+- วิดีโอแนะนำ 10 บริษัท การ์ดและบรอดแคสต์เฉพาะผู้ได้รับเชิญ ORIGAMI AI และไทม์ไลน์ 9 ก.ค. ถึง 5 ส.ค. รอข้อมูลผลลัพธ์และบทเรียน
+- ตรวจ Chrome 1440px EN และ 375px TH reduced motion ภาพย่อ แกลเลอรี 5 ภาพ ลิงก์โปสเตอร์ขนาดเต็ม คีย์บอร์ดและสัมผัส ผ่าน ไม่มี console error
+- Lighthouse ผ่าน HTTP ในเครื่อง 3 รอบ Performance มือถือ 88/95/84 มัธยฐาน 88 เดสก์ท็อป 99/99/100 มัธยฐาน 99 ผ่านเป้า 85
+
 ## 2026-12-19 · v27 · T-058 · Harmony Movie Night #4
 - Codex เพิ่มเคส EN/TH ใน #work ถัดจาก #6 ใน index.html พร้อม assets/movie4-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
 - อธิบายงานดูแล LINE สื่อหน้างาน โปสเตอร์บูธ โปรโมตผ่าน Facebook และเตรียมโพสต์หลังงาน รอข้อมูลผลลัพธ์และบทเรียน

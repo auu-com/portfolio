@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| T-059 | Harmony Movie Night #5 | Codex | task/T-059-movie-night-5 | 2026-12-19 11:03 ICT | #work, index.html, assets/movie5-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
+| – | (ว่าง) | | | | |
 
 ## Backlog
 
@@ -25,13 +25,14 @@
 
 - resume PDF
 - รูปปก รายละเอียด และผลลัพธ์ของแต่ละ case study
-- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Movie Night #4, #6 และ WAGC Golf 2026
+- สถานะ Store Campaign และข้อมูลผลลัพธ์กับบทเรียนของ Movie Night #4, #5, #6 และ WAGC Golf 2026
 - ไฟล์ผลงานเพิ่มเติมสำหรับหมวดอื่นใน Creative playground
 
 ## Done
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-059 | Harmony Movie Night #5 | Codex | 2026-12-19 | [PR #49](https://github.com/auu-com/portfolio/pull/49) |
 | T-058 | Harmony Movie Night #4 | Codex | 2026-12-19 | [PR #48](https://github.com/auu-com/portfolio/pull/48) |
 | T-057 | Harmony & Friends WAGC Golf 2026 | Codex | 2026-12-19 | [PR #47](https://github.com/auu-com/portfolio/pull/47) |
 | T-005 | Harmony Movie Night #6 พร้อมแกลเลอรีและรายละเอียด CRM | Codex | 2026-12-19 | [PR #46](https://github.com/auu-com/portfolio/pull/46) |
