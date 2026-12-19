@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-059 | Harmony Movie Night #5 | Codex | task/T-059-movie-night-5 | 2026-12-19 11:03 ICT | #work, index.html, assets/movie5-*.webp, README.md, docs/spec.md, TASKS.md, CHANGELOG.md |
 
 ## Backlog
 
