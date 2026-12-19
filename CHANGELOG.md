@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-19 · v30 · T-061 · Harmony Rocket to the Star 2025
+- Codex เพิ่มเคส EN/TH ใน #work ถัดจากปี 2026 ใน index.html พร้อม assets/rocket25-*.webp และอัปเดต README.md, docs/spec.md, TASKS.md
+- การ์ดและโปสเตอร์ ตาราง LINE Broadcast บิลบอร์ดเพิ่มเพื่อน ฟุตเทจ ภาพนิ่ง วิดีโอ และงานสตาฟ รอข้อมูลผลลัพธ์และบทเรียน
+- ตรวจ Chrome 1440px EN และ 375px TH reduced motion ภาพย่อ แกลเลอรี 5 ภาพ ลิงก์โปสเตอร์ขนาดเต็ม คีย์บอร์ดและสัมผัส ผ่าน ไม่มี console error
+- Lighthouse ผ่าน HTTP ในเครื่อง 3 รอบ Performance มือถือ 90/86/88 มัธยฐาน 88 เดสก์ท็อป 97/99/100 มัธยฐาน 99 ผ่านเป้า 85
+
 ## 2026-12-19 · v29 · T-060 · เพิ่มไอคอน ElevenLabs และ MiniMax
 - ผู้ทำ: Claude
 - Section ที่แตะ: #tools (`TOOLS`, `LOGO` ใน index.html), docs/spec.md, TASKS.md
