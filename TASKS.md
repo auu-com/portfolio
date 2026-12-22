@@ -9,7 +9,7 @@
 
 | ID | งาน | เจ้าของ | Branch | จองเมื่อ | แตะ section/ไฟล์ |
 |---|---|---|---|---|---|
-| – | (ว่าง) | | | | |
+| T-065 | ย้าย Expertise จากลำดับ 4 ไป 8 ในสารบัญ | Claude | `claude/project-thread-nsfw36` | 2026-12-22 13:41 | `#expertise` และเลขลำดับ `#brands` `#work` `#playground` `#tools`, `TOCS`, เมนูบน |
 
 ## Backlog
 
