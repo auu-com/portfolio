@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| เวอร์ชันล่าสุด | v32 (ดู `CHANGELOG.md`) |
+| เวอร์ชันล่าสุด | v33 (ดู `CHANGELOG.md`) |
 | สถานะ | Mockup ใช้ข้อมูลจริงบางส่วน ยังมี placeholder (ผลลัพธ์ case study, ผลงาน playground) |
 | เว็บจริง | https://auu-com.github.io/portfolio/ (GitHub Pages จาก branch `main` / root, repo เป็น public) |
 | แหล่งความจริง | **repo นี้คือที่เดียวที่ใช้ทำเว็บ** AI ทุกเจ้า (Claude, ChatGPT/Codex, Gemini, Cursor, Copilot ฯลฯ) ทำงานที่นี่ ห้ามแก้สำเนาที่อื่นแล้วไม่ push กลับ |
@@ -69,11 +69,11 @@
 | – | `#hero` | มืด | ชื่อใหญ่ตัวอักษรหนีเมาส์, คำหมุน Marketing/Strategy/Creative/Technology, ตัวละครพิกเซลเดิน นั่ง และนอนบนชื่อ สลับกับยืนถือบัตร auu. คลิก แตะ หรือใช้คีย์บอร์ดเพื่อกระโดดทักทายที่เดิม ลากเพื่อยื้อและหิ้ว ปล่อยเพื่อตกกลับบนชื่อ, marquee สีส้ม |
 | – | `#story` | มืด | quote ของ Aidan Cramer (key `mani`, อังกฤษทั้งสองภาษา) คำสว่างทีละคำ "keep moving" อยู่ใน `mark.mhl` ไฮไลต์ม่วงกวาดตามการเลื่อน (`--hp` ใน `storyScroll()`) |
 | 01 | `#about` | สว่าง | ภาพชูสองนิ้วพื้นโปร่งใส (`assets/about-sirapong.webp`) บนพิกเซลสีขาวที่ตอบสนองต่อเมาส์และสัมผัส (`initAboutPixels`, canvas) + quote + 3 ย่อหน้า |
-| 02 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
-| 03 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
-| 04 | `#work` | สว่าง | case studies กรองตามหมวด, แสดง 7 รายการแรก (`PJ_MAX`) ที่เหลือซ่อนไว้หลังปุ่มดูทั้งหมด, คลิกเปิด panel 9 หัวข้อ พร้อมปกตัวอักษร SEO&AEO และแกลเลอรี WAGC Golf (4 ภาพ), Harmony Movie Night #6 (5 ภาพ), Harmony Movie Night #5 (5 ภาพ), Harmony Movie Night #4 (4 ภาพ), Harmony Rocket to the Star 2026 (4 ภาพ) และ 2025 (5 ภาพ) |
-| 05 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีโปสเตอร์เทศกาลและสินค้า 4 ชิ้น กราฟิกสินค้า Trandar 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง มีแค่ 3 หมวด: All works, Graphic design, Video production |
-| 06 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
+| 02 | `#brands` | สว่าง | การ์ดเลื่อนแนวนอน (ปุ่ม ←/→, ลาก, ปัด, ลูกศรคีย์บอร์ด) โลโก้จริง Trandar / Harmony Foundation / Allable / Le Méridien Chiang Rai Resort บนพื้นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ (`brPix`) + ประวัติการทำงาน |
+| 03 | `#work` | สว่าง | case studies กรองตามหมวด, แสดง 7 รายการแรก (`PJ_MAX`) ที่เหลือซ่อนไว้หลังปุ่มดูทั้งหมด, คลิกเปิด panel 9 หัวข้อ พร้อมปกตัวอักษร SEO&AEO และแกลเลอรี WAGC Golf (4 ภาพ), Harmony Movie Night #6 (5 ภาพ), Harmony Movie Night #5 (5 ภาพ), Harmony Movie Night #4 (4 ภาพ), Harmony Rocket to the Star 2026 (4 ภาพ) และ 2025 (5 ภาพ) |
+| 04 | `#playground` | มืด | Things I made. สลับวงแหวน 3D กับ Grid ได้ หมวด Graphic design มีโปสเตอร์เทศกาลและสินค้า 4 ชิ้น กราฟิกสินค้า Trandar 6 ชิ้น และชุดวัดกลางบางปลาม้า 4 ภาพ ส่วน Video production เล่นได้ 10 คลิป ทั้งแนวนอนและแนวตั้ง มีแค่ 3 หมวด: All works, Graphic design, Video production |
+| 05 | `#tools` | สว่าง | โลโก้เครื่องมือ (inline SVG) แบบ bento, ขยายและเปลี่ยนสีแบรนด์ตามเมาส์ |
+| 06 | `#expertise` | สว่าง | การ์ด 6 ด้าน เอียงตามเมาส์ คลิกแล้วลิงก์ไป case study |
 | 07 | `#education` | สว่าง | มช. BBA Marketing 2021–2025 เกียรตินิยมอันดับสอง + รางวัล (`AWARD`) + ใบรับรอง 7 ใบ (`CERT`) |
 | 08 | `#contact` | มืด | อีเมล (ปุ่มคัดลอก), LinkedIn, ที่อยู่ระดับเมือง |
 

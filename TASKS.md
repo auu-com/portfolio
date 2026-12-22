@@ -32,6 +32,7 @@
 
 | ID | งาน | ผู้ทำ | เสร็จเมื่อ | อ้างอิง |
 |---|---|---|---|---|
+| T-065 | ย้าย Expertise ไปลำดับที่ 8 ในสารบัญ | Claude | 2026-12-22 | [PR #55](https://github.com/auu-com/portfolio/pull/55) |
 | T-064 | อัปเดตลิงก์ GitHub Pages | dot | 2026-12-19 | [PR #54](https://github.com/auu-com/portfolio/pull/54) |
 | T-063 | Graphic design posters | Codex | 2026-12-19 | [PR #53](https://github.com/auu-com/portfolio/pull/53) |
 | T-062 | แสดง 7 โปรเจคแรกพร้อมปุ่มดูทั้งหมด | Claude | 2026-12-19 | [PR #52](https://github.com/auu-com/portfolio/pull/52) |

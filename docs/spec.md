@@ -31,11 +31,9 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    ตัวละครจิ๋ววิ่งตามหัวข้อปัจจุบันด้วย auu-walk.webp 4 เฟรม แล้วกลับมายืนบนขีดสีส้มด้วย sirapong-auu.webp โหมดลดการเคลื่อนไหวเปลี่ยนตำแหน่งทันทีโดยไม่วิ่ง
    มือถือแสดงตัวละครบนปุ่มสารบัญมุมซ้ายล่าง เมื่อแตะเปิดรายการจะแสดงตัวละครที่หัวข้อปัจจุบัน เลื่อนรายการให้เห็นหัวข้อนั้นแม้จอเตี้ย แตะชื่อแล้วปิดเอง กด Esc หรือแตะข้างนอกเพื่อปิด
 01 About: ภาพถ่ายสวมสูทสีดำชูสองนิ้วในกรอบ 10:11 ใช้ WebP โปร่งใส โหลดเมื่อใกล้ถึงจอ ภาพบุคคลอยู่กับที่ พื้นหลังพิกเซลสีขาวแยกตัวตามเมาส์หรือสัมผัสแล้วกลับที่เดิมเมื่อเลื่อนออกหรือปล่อย หยุดขยับในโหมดลดการเคลื่อนไหว + quote "I believe great marketing starts with understanding people." + 3 ย่อหน้า
-02 Expertise: การ์ด 6 ด้าน เอียง 3D ตามเมาส์และมีแสงส้มตามเคอร์เซอร์ คลิกแล้วแสดงลิงก์ case study ที่เกี่ยวข้อง
-   Marketing Strategy / Digital Marketing / Creative & Content / Website, SEO & AEO / Data & Analytics / AI & Automation
-03 Brands & experience: การ์ดโลโก้จริง 4 แบรนด์ เลื่อนแนวนอนได้ (ปุ่ม/ลาก/ปัด) (Trandar, Harmony Foundation, Allable, Le Méridien Chiang Rai Resort) พื้นหลังโลโก้เป็นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ hover แล้วการ์ดยกขึ้น โลโก้ขยาย
+02 Brands & experience: การ์ดโลโก้จริง 4 แบรนด์ เลื่อนแนวนอนได้ (ปุ่ม/ลาก/ปัด) (Trandar, Harmony Foundation, Allable, Le Méridien Chiang Rai Resort) พื้นหลังโลโก้เป็นพิกเซลสีตามโลโก้ที่ขยับตามเมาส์ hover แล้วการ์ดยกขึ้น โลโก้ขยาย
    Employment: Trandar Acoustics, Allable (Online Marketing Specialist, ต.ค. 2025–ปัจจุบัน), Le Méridien Chiang Rai (Marcom intern, เม.ย.–พ.ค. 2024)
-04 Selected projects: ใช้ปกตัวอักษร SEO&AEO สีขาวและส้มบนพื้นดำในรายการ พรีวิว และรายละเอียด Trandar SEO & AEO โดยไม่โหลดไฟล์ภาพเพิ่ม · แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว · แสดงแค่ 7 รายการแรกของหมวด ที่เหลือซ่อนไว้ ปุ่ม "ดูโปรเจคทั้งหมด (จำนวน)" ใต้รายการกดเพื่อแสดงทั้งหมด/แสดงน้อยลง
+03 Selected projects: ใช้ปกตัวอักษร SEO&AEO สีขาวและส้มบนพื้นดำในรายการ พรีวิว และรายละเอียด Trandar SEO & AEO โดยไม่โหลดไฟล์ภาพเพิ่ม · แท็บหมวด (ทั้งหมด / SEO & AEO / เพิ่ม traffic โซเชียล / การตลาดอีเวนต์ / กลยุทธ์และแคมเปญ / AI) กรองแล้วรายการเลื่อนขึ้นทีละแถว · แสดงแค่ 7 รายการแรกของหมวด ที่เหลือซ่อนไว้ ปุ่ม "ดูโปรเจคทั้งหมด (จำนวน)" ใต้รายการกดเพื่อแสดงทั้งหมด/แสดงน้อยลง
    แต่ละแถวมีรูปย่อ hover แล้วรูปลอยตามเมาส์ คลิกเปิด panel case study (รูปปก + 9 หัวข้อ: Overview, Challenge, Objectives, Audience, Role, Strategy, Execution, Results, Learnings) หัวข้อ 08 Results & impact ที่มีข้อมูลจะเป็นกล่องสีส้มอ่อน มีแถบส้มด้านซ้าย ตัวอักษรใหญ่ขึ้น และตัวเลขเป็นตัวหนาสีส้ม (ไม่ทำกับวันที่ในวงเล็บ)
    ไม่แสดงป้ายสถานะ (Completed / In progress ฯลฯ) ทั้งในรายการและใน panel ตามที่เจ้าของสั่ง (T-054) สถานะในวงเล็บด้านล่างเป็นข้อมูลภายในเท่านั้น
    - Trandar SEO & AEO (In progress): keyword research, บทความ SEO, จัดเนื้อหาให้ AI หยิบไปตอบ (AEO), Search Console/GA4 ผลลัพธ์จริง: การแสดงผลต่อวันจาก ~50 เป็น ~3,000, คลิก 5.98K, การแสดงผล 162K, CTR 3.7%, อันดับเฉลี่ย 8.3 (17 ธ.ค. 2568 – ธ.ค. 2569)
@@ -46,15 +44,17 @@ Story (แถบมืด ต่อจาก marquee): quote "Success isn’t li
    - Harmony Rocket to the Star 2025 (Completed) · การ์ด LINE Broadcast ป้ายเพิ่มเพื่อน และภาพถ่ายหน้างาน
    - Harmony Rocket to the Star 2026 (Completed) · Harmony Movie Night #6 (Completed) · สื่อออนไลน์และหน้างาน LINE OA และงานสตาฟสำหรับกิจกรรม CRM
    - Trandar Marketing Plan 2027 (Proposed) · Trandar Store Campaign [สถานะ] · AI Marketing Workflow (In progress)
-05 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด (All works / Graphic design / Video production) คลิกเปิดดู
+04 Creative playground (แถบมืด): ผลงานเรียงเป็นวงแหวน 3D ลากหมุนได้ มีแรงเฉื่อย สลับ Grid ได้ กรองตามหมวด (All works / Graphic design / Video production) คลิกเปิดดู
    Things I made. → การ์ดทุกใบในวงแหวนและ Grid ขนาดเท่ากัน (4:5) ปกอัลบั้มแสดงภาพเต็มไม่ตัดข้อความ ส่วนที่เหลือของกรอบเติมด้วยภาพเดียวกันแบบเบลอ (T-043)
    Graphic design แสดงการ์ดเดี่ยว 10 ใบตามลำดับ คริสต์มาส Harmony Foundation, ฝ้าซับเสียง 6 แบบ, ลอยกระทง, สินค้าขายดี Trandar Store, dBphon S50, ZIVANA, VOKE, dBphon บรรจุภัณฑ์ใหม่, HEPLAR และ FocusF ใช้ภาพย่อ WebP กว้าง 480px กดดูภาพเต็มทีละชิ้นตามสัดส่วนต้นฉบับ มีชื่อและคำบรรยาย EN/TH ไม่มีตัวนับหรือแถบเลื่อนภาพ
    ชุด Trandar ศาลาการเปรียญ วัดกลางบางปลาม้า ใช้ปลาม้า (4) เป็นปก
    แสดงรูปย่อ WebP 480×600 แบบ lazy เปิดแกลเลอรีแล้วจึงโหลดภาพเต็ม 1080×1350 เริ่มที่ภาพ (5) ต่อด้วย (6) และ (7) กลับไปดูปกเต็มได้ เลือกรูปย่อ ปัดซ้ายขวา กดปุ่มหรือลูกศรคีย์บอร์ด ปิดด้วย Esc ปุ่มปิด หรือแตะพื้นหลัง
    Things I made. → Video production แสดงการ์ดสนามยิงปืนพันระวังของ Trandar Acoustics ใช้เฟรมแรกเป็นปก WebP และระบุความยาว 1:32 กดแล้วเล่น MP4 720p ใน dialog ผ่าน video controls และ playsinline ใช้ได้ทั้ง 3D และ Grid หยุดและคืนทรัพยากรเมื่อปิด ใช้ไฟล์เว็บที่แทนเบอร์โทรท้ายคลิปด้วยเว็บไซต์แล้วเท่านั้น
-06 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads, YouTube, TikTok, Instagram, LinkedIn, Website ·
+05 Tools: Design: Canva · Video: CapCut · Marketing: Facebook Ads, LINE OA, Meta Business Suite, Google Ads, YouTube, TikTok, Instagram, LinkedIn, Website ·
    Analytics: GA4, Search Console, Semrush · Productivity: Word, Excel, PowerPoint ·
    AI: ChatGPT, Gemini, Claude, Grok, Gemini Notebook, Magnific, Reve, ElevenLabs, MiniMax  (แสดงเป็นโลโก้แอปแบบ inline SVG ในการ์ดหมวดแบบ bento; โลโก้ใกล้เมาส์ขยาย ขยับเข้าหาเมาส์ และเปลี่ยนเป็นสีแบรนด์; hover/แตะขึ้นชื่อแอป; คลิกแล้วหมุน; Magnific ใช้โลโก้ M ของ Magnific)
+06 Expertise: การ์ด 6 ด้าน เอียง 3D ตามเมาส์และมีแสงส้มตามเคอร์เซอร์ คลิกแล้วแสดงลิงก์ case study ที่เกี่ยวข้อง
+   Marketing Strategy / Digital Marketing / Creative & Content / Website, SEO & AEO / Data & Analytics / AI & Automation
 07 Education & certificates: มหาวิทยาลัยเชียงใหม่ BBA Marketing, minor Mass Communication, GPAX 3.27 ปี 2021–2025 เกียรตินิยมอันดับสอง + รางวัลเรียนดี 2566/2567 + ใบรับรอง 7 ใบ (Marriotternship, CMU MOOC 4 วิชา, ภาษาจีนกลาง 30 ชม., CMU-eGrad A2) · ทุกการ์ดกดดูรูปใบประกาศได้ (dialog, รูปปิดรหัสนักศึกษา/เกรดแล้ว)
 08 Contact (แถบมืด): LET'S CREATE / WHAT'S NEXT. — แสดงเฉพาะข้อมูล: อีเมล Sirapong.wutt@gmail.com (ปุ่มคัดลอก),
    LinkedIn https://www.linkedin.com/in/sirapong-wuttiattasarn-a1ba7a335/, Bangkok, Thailand · open to relocate (ไม่มีฟอร์ม ไม่แสดงเบอร์โทร)
