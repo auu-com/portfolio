@@ -10,6 +10,12 @@
 > - หมายเหตุ: <สิ่งที่ agent ถัดไปควรรู้ (ถ้ามี)>
 > ```
 
+## 2026-12-22 · v33 · T-065 · ย้าย Expertise ไปลำดับที่ 8 ในสารบัญ
+- ผู้ทำ: Claude
+- Section ที่แตะ: #expertise, เลขหัวข้อของ #brands #work #playground #tools, `TOCS`, เมนูบน, README.md, docs/spec.md, TASKS.md
+- เปลี่ยน: ย้าย #expertise จากลำดับ 04 ไป 08 ในสารบัญ (หลัง Tools ก่อน Education) หัวข้ออื่นเลื่อนขึ้น เลขบนหน้าเป็น Brands 02, Projects 03, Playground 04, Tools 05, Expertise 06 และเมนูบนสลับเป็น About, Work, Expertise, Contact
+- ตรวจ Chromium 1280px EN/TH และ 375px TH: ลิงก์สารบัญไปถูกหัวข้อ ไม่มี JS error ไม่มี scroll แนวนอน (Three.js จาก CDN โหลดไม่ได้ใน sandbox)
+
 ## 2026-12-19 · T-064 · อัปเดตลิงก์ GitHub Pages
 - ผู้ทำ: dot · [PR #54](https://github.com/auu-com/portfolio/pull/54)
 - Section ที่แตะ: README.md, docs/spec.md, TASKS.md, CHANGELOG.md

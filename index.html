@@ -487,7 +487,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 <header class="nav" id="nav">
  <a class="logo" href="#hero"><span id="logoN">SIRAPONG</span><i>.</i></a>
  <ul>
-  <li><a href="#about" data-i="n1">About</a></li><li><a href="#expertise" data-i="n2">Expertise</a></li><li><a href="#work" data-i="n3">Work</a></li><li><a href="#contact" data-i="n5">Contact ↗</a></li>
+  <li><a href="#about" data-i="n1">About</a></li><li><a href="#work" data-i="n3">Work</a></li><li><a href="#expertise" data-i="n2">Expertise</a></li><li><a href="#contact" data-i="n5">Contact ↗</a></li>
  </ul>
  <div class="ctrl">
   <div class="seg" role="group" aria-label="Language"><button id="lEn" type="button" aria-pressed="true">EN</button><button id="lTh" type="button" aria-pressed="false">TH</button></div>
@@ -541,19 +541,10 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
  </div>
 </section>
 
-<section id="expertise" class="band">
- <div class="wrap">
-  <div class="sec"><b>02</b><span data-i="s2"></span></div>
-  <h2 class="t" data-i="ex_t"></h2>
-  <div class="ex" id="ex"></div>
-  <div id="exOut" aria-live="polite"></div>
- </div>
-</section>
-
 <section id="brands" class="band">
  <div id="bbg"></div>
  <div class="wrap">
-  <div class="sec"><b>03</b><span data-i="s3"></span></div>
+  <div class="sec"><b>02</b><span data-i="s3"></span></div>
   <h2 class="t" data-i="br_t"></h2>
   <div class="brx">
    <div class="brnav"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><b data-i="br_h"></b></span><button type="button" id="brP"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="brN"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -566,7 +557,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 
 <section id="work" class="band">
  <div class="wrap">
-  <div class="sec"><b>04</b><span data-i="s4"></span></div>
+  <div class="sec"><b>03</b><span data-i="s4"></span></div>
   <h2 class="t" data-i="pj_t"></h2>
   <div class="tabs" id="tabs" role="group" aria-label="Project categories"></div>
   <ul class="pj" id="pj"></ul>
@@ -577,7 +568,7 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 
 <section id="playground" class="band dark">
  <div class="wrap" id="pgw">
-  <div class="sec"><b style="background:var(--acc);color:#0a0a0a">05</b><span data-i="s5"></span></div>
+  <div class="sec"><b style="background:var(--acc);color:#0a0a0a">04</b><span data-i="s5"></span></div>
   <h2 class="t" data-i="pg_t"></h2>
   <div class="pg-bar">
    <div class="chips" id="cats"></div>
@@ -608,9 +599,18 @@ footer{background:var(--dk);color:#f5f5f5;border-top:1px solid #2a2a2a;padding:c
 
 <section id="tools" class="band">
  <div class="wrap">
-  <div class="sec"><b>06</b><span data-i="s7"></span></div>
+  <div class="sec"><b>05</b><span data-i="s7"></span></div>
   <h2 class="t" data-i="tl_t"></h2>
   <div class="tbox" id="toolbox"></div>
+ </div>
+</section>
+
+<section id="expertise" class="band">
+ <div class="wrap">
+  <div class="sec"><b>06</b><span data-i="s2"></span></div>
+  <h2 class="t" data-i="ex_t"></h2>
+  <div class="ex" id="ex"></div>
+  <div id="exOut" aria-live="polite"></div>
  </div>
 </section>
 
@@ -951,7 +951,7 @@ const CERT=[
  {img:['mooc-charts-report'],k:'course',t:['Charts and Advanced Report in Excel','การสร้างกราฟและการทำรายงานขั้นสูง'],o:['CMU MOOC · Faculty of Science, Chiang Mai University','CMU MOOC · คณะวิทยาศาสตร์ มหาวิทยาลัยเชียงใหม่'],d:['Aug 2025','ส.ค. 2568']},
  {img:['chinese-tourism'],k:'train',t:['Chinese for Tourism and Services (30 hours)','ภาษาจีนกลางเพื่อการท่องเที่ยวและบริการ (30 ชั่วโมง)'],o:['Department of Skill Development, Ministry of Labour','กรมพัฒนาฝีมือแรงงาน กระทรวงแรงงาน'],d:['May 2025','พ.ค. 2568']},
  {img:['cmu-egrad'],k:'lang',t:['CMU-eGrad English Proficiency · CEFR A2','CMU-eGrad ภาษาอังกฤษ · CEFR A2'],o:['Chiang Mai University','มหาวิทยาลัยเชียงใหม่'],d:['Sep 2024','ก.ย. 2567']}];
-const TOCS=[['hero','toc_h'],['story','st_lab'],['about','s1'],['expertise','s2'],['brands','s3'],['work','s4'],['playground','s5'],['tools','s7'],['education','s8'],['contact','s9']];let tocI=-1;
+const TOCS=[['hero','toc_h'],['story','st_lab'],['about','s1'],['brands','s3'],['work','s4'],['playground','s5'],['tools','s7'],['expertise','s2'],['education','s8'],['contact','s9']];let tocI=-1;
 const words=(html,cls)=>html.split(/(<b>.*?<\/b>)/).map(p=>{const b=/^<b>/.test(p),tx=p.replace(/<\/?b>/g,'');const sg=window.Intl&&Intl.Segmenter?[...new Intl.Segmenter(lang,{granularity:'word'}).segment(tx)].map(x=>x.segment):tx.split(/(\s+)/);return sg.map(x=>!x||/^\s+$/.test(x)?x:`<span class="${cls}${b?' a':''}">${x}</span>`).join('')}).join('');
 const MOTTO=[['Think like a <b>strategist.</b>','คิดอย่าง<b>นักกลยุทธ์</b>'],['Create like a <b>designer.</b>','สร้างสรรค์อย่าง<b>นักออกแบบ</b>'],['Measure like an <b>analyst.</b>','วัดผลอย่าง<b>นักวิเคราะห์</b>'],['Grow like a <b>business owner.</b>','มองการเติบโตอย่าง<b>เจ้าของธุรกิจ</b>']];
 
